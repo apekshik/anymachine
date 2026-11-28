@@ -19,6 +19,16 @@ with a person choosing the design and approving each stage.
 Video: [`stilt/renders/stilt_reference_to_model.mp4`](stilt/renders/stilt_reference_to_model.mp4) (the build, then
 the references beside what was built). Model: [`stilt/stilt.glb`](stilt/stilt.glb).
 
+## New: a whole shot, in its own repository
+
+[![A police spinner in the hover over a wet street, jets down, smoke over the road](https://raw.githubusercontent.com/apekshik/blade-runner-2099-spinner/main/docs/liftoff.jpg)](https://github.com/apekshik/blade-runner-2099-spinner)
+
+[**blade-runner-2099-spinner**](https://github.com/apekshik/blade-runner-2099-spinner): the Blade Runner 2099 police
+spinner lifting off from a street. The car is modelled the same way as the objects below
+([PIPELINE.md, part 2](PIPELINE.md#part-2-complicated-static-objects)), with a full cabin and doors and pods on real
+pivots. That repository adds the street, a Houdini simulation for the lift jets and the smoke, the renders and the
+sound mix, and ships the finished model.
+
 ## New: complicated objects, modelled part by part
 
 | Reference sheet | Built (clay above, baked below) |
