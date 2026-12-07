@@ -233,6 +233,28 @@ lifeboat's making-of film is rendered as independent frame ranges, one range per
 the model, what in the level is in the way, what has not been checked in the engine. The helicopter's folder has
 its proposed collision boxes; its notes say it has not been loaded in the game.
 
+### Controlled-Density Hard-Surface Contract (`hs_ops.py`)
+
+Flat primitives and boolean-cut plates (`prism`, `box`, `faceted_loft`) carry zero interior vertices across wide spans,
+while angle-based bevels and fasteners carry sub-4 mm edges (`>25,000x` edge-length span). Never run uniform Catmull-Clark
+Subsurf or Voxel Remesh on mixed-scale assemblies: reaching 5 mm resolution uniformly multiplies tiny bevels into
+millions or billions of faces.
+
+Instead, use `hardsurface/hs_ops.py` in this exact order on deformable hero panels:
+
+1. **Mark structural seams first** (`mark_structural_seams(bm)`): tag `bevel_weight_edge` and `hs_seam` before any
+   subdivision or denting so interior dent curvature is never confused with a panel seam or bevel edge.
+2. **Controlled quad-grid dicing** (`dice_bmesh(bm, cell=0.015..0.025, boxelize=True)`): slices uniform `bisect_plane`
+   cuts strictly across large faces (`face_filter`) with automatic `PolyBudget` clamping (`max_result_tris`, global budget),
+   leaving fasteners and micro-bevels untouched.
+3. **Localized dent/damage dicing** (`deform_dent` / `deform_crease` / `deform_edge_chip` -> `dice_local`): tests
+   face AABB-to-sphere overlap (catching 500 mm plates cleanly) and dices a `4-6 mm` tangent quad patch only around each impact.
+4. **Solidify + weight-limited bevel + weighted normal** (`tag_solidify_rim_seams` -> `add_weight_bevel` -> `add_weighted_normal`):
+   uses `limit_method='WEIGHT'` so only marked structural corners and solidify rims catch bevels.
+5. **Preserve a live `*_source.blend`** before `smart_apply()` / UV packing / joining so artists can open individual named
+   parts, live modifiers, and `Cutters` in Blender. Assert `measure_mesh_health()` (`tris`, `edge_mm_p95`,
+   `sliver_pct`) on hero parts before export.
+
 ## What it costs, and what it does not give you
 
 The helicopter is ten sheets, about 950 lines of Python, three texture sets and some forty comparison stills. The

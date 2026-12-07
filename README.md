@@ -47,6 +47,26 @@ They are still simpler and flatter than their sheets in places, and the notes sa
 [PIPELINE.md, part 2](PIPELINE.md#part-2-complicated-static-objects) is the method;
 [`hardsurface/`](hardsurface/NOTES.md) has the scripts, sheets and comparisons.
 
+## New: a hard-surface toolkit for the build scripts
+
+[`hardsurface/hs_ops.py`](hardsurface/hs_ops.py) is a library for the hard-surface steps that the part-by-part
+method leans on. It is plain headless Blender Python, needs no add-ons, and every operation is a function call with
+explicit arguments, so a build script gets the same result on every run.
+
+- **Density where it is needed.** Wide flat panels are diced into a quad grid, inside a triangle budget, and bolts
+  and small bevels are left alone. Running subdivision over a whole assembly to get the same panel resolution turns
+  the small bevels into millions of faces.
+- **Dents, creases and edge chips** that dice a fine patch around each impact only.
+- **Bevels on marked seams only.** Structural seams are marked before any dicing or denting, so a dent is never
+  bevelled as if it were a panel edge. Five bevel profiles are included.
+- **Booleans that stay editable.** Cutters are filed in their own collection, booleans that cut nothing are removed,
+  and a Geometry Nodes boolean group is built in script.
+- **Mesh checks** (triangle count, edge lengths, sliver faces) that a build can assert before export.
+
+None of the objects in this repository has been rebuilt with it yet, so it is tested by its unit tests, not by a
+finished model here. [PIPELINE.md](PIPELINE.md#controlled-density-hard-surface-contract-hs_opspy) gives the order to
+call it in; [`hardsurface/NOTES.md`](hardsurface/NOTES.md#the-hard-surface-toolkit-hs_opspy) lists what is in it.
+
 ## Three ways in
 
 **From reference sheets, for static objects with a lot on them.** Above, and
@@ -121,6 +141,12 @@ blender -b --factory-startup --python equipment/xmas_tree/build.py -- --size 512
 ```
 
 See [`hardsurface/NOTES.md`](hardsurface/NOTES.md) for what is and is not in the repo.
+
+The toolkit's unit tests run headless and need nothing but Blender:
+
+```
+blender -b --factory-startup --python hardsurface/tests/test_hs_ops.py
+```
 
 **Generated-mesh experiments** (Blender 5.0). A fresh checkout includes references, demo GIFs, stills and
 check reports. To rebuild a rig, supply the corresponding generated mesh. The cached source meshes and rebuilt
