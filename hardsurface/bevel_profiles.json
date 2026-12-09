@@ -1,0 +1,58 @@
+{
+  "format": "anymachine-bevel-profile/1",
+  "about": "AnyMachine bevel profile presets. Coordinates are in the Bevel modifier's custom-profile square: the profile runs from (1, 0) on one face to (0, 1) on the other, (1, 1) is the original sharp corner and (0, 0) points into the material. A point is [x, y] or [x, y, handle], handle being AUTO (default), VECTOR, FREE or ALIGN; the end points always keep AUTO handles.",
+  "profiles": {
+    "round": {
+      "description": "Quarter-circle fillet; the general-purpose rounded edge.",
+      "segments": 4,
+      "points": [
+        [1.0, 0.0],
+        [0.9239, 0.3827],
+        [0.7071, 0.7071],
+        [0.3827, 0.9239],
+        [0.0, 1.0]
+      ]
+    },
+    "chamfer": {
+      "description": "Flat 45 degree cut; machined and cast edges.",
+      "segments": 1,
+      "points": [
+        [1.0, 0.0],
+        [0.0, 1.0]
+      ]
+    },
+    "double_step": {
+      "description": "Two square steps cut into the corner; machined trim and armour lips.",
+      "segments": 4,
+      "sample_straight_edges": true,
+      "points": [
+        [1.0, 0.0],
+        [0.5, 0.0, "VECTOR"],
+        [0.5, 0.5, "VECTOR"],
+        [0.0, 0.5, "VECTOR"],
+        [0.0, 1.0]
+      ]
+    },
+    "soft_shoulder": {
+      "description": "Mostly flat chamfer with rounded shoulders where it meets each face; pressed sheet metal.",
+      "segments": 6,
+      "points": [
+        [1.0, 0.0],
+        [0.92, 0.3],
+        [0.3, 0.92],
+        [0.0, 1.0]
+      ]
+    },
+    "tight_radius": {
+      "description": "Small-radius round that keeps the corner full; crisp but not razor-sharp edges.",
+      "segments": 6,
+      "points": [
+        [1.0, 0.0],
+        [0.98, 0.55],
+        [0.88, 0.88],
+        [0.55, 0.98],
+        [0.0, 1.0]
+      ]
+    }
+  }
+}

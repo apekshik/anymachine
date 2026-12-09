@@ -118,3 +118,30 @@ here. The review scripts expect the sheets as `.png`; they are stored as `.jpg` 
 generators need `FAL_KEY` in the environment and the manifest's reference photographs, which are not included, so
 treat them as a record of how the sheets were asked for. The rifle scripts need the asset pack and will not run
 without it.
+
+## The hard-surface toolkit, `hs_ops.py`
+
+`hs_ops.py` is AnyMachine's own hard-surface library. It is plain headless `bpy`/BMesh, needs no add-ons, and every
+operation is a function call with explicit arguments, so a build script gets the same result on every run:
+
+- **Why headless and script-driven:** interactive modelling tools work through viewport mouse drags and modal
+  operators, which need a window (`bpy.context.area` is `None` under `--background`), lose millimetre precision, and
+  cannot be replayed from a build script. Booleans alone also leave large n-gons that will not take a clean dent.
+- **What it does:**
+  1. **Grid dicing** via `bmesh.ops.bisect_plane()` (`dice_bmesh`, and `dice_local` around a single impact), with
+     `PolyBudget` caps so a part never blows past its triangle allowance.
+  2. **Structural seam marking and weight-limited bevels** (`mark_structural_seams`, `add_weight_bevel`), with five
+     bundled bevel profile presets (`round`, `chamfer`, `double_step`, `soft_shoulder`, `tight_radius`, kept in
+     `bevel_profiles.json`) loaded by `load_bevel_profile`, which also takes a JSON file in the same simple format.
+  3. **Canonical modifier order and context-free apply** (`sort_modifiers`; `smart_apply` via the evaluated depsgraph
+     and `new_from_object`), Blender 5.2 `'FLOAT'` boolean solver support, and **booleans with a cutter collection**
+     (`smart_boolean` files cutters in `Cutters`; `add_boolean_nodes_modifier` uses the `AM_Boolean` Geometry Nodes
+     group that `ensure_boolean_nodegroup` builds in script, cutting with one object or a whole collection).
+  4. **Pruning of no-op booleans** (`prune_noop_booleans` compares the evaluated mesh with each boolean muted) and
+     **mesh health checks** (`measure_mesh_health`, `assert_mesh_health`).
+
+Run the `hs_ops.py` unit test suite in Blender 5.2 headless:
+
+```
+blender -b --factory-startup --python hardsurface/tests/test_hs_ops.py
+```
