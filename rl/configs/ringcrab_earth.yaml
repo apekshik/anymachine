@@ -1,0 +1,87 @@
+# Ring crab, Earth gravity. Every value here can be overridden per job: --set rewards.weights.slip=-40 --set seed=3
+seed: 1
+num_envs: 4096
+iterations: 1500
+env:
+  gravity: 9.81            # m/s^2
+  actuator_scale: 1.0      # multiplies kp, kd and the torque limits in the model file
+  substeps: 10             # physics steps (model timestep 1/480 s) per control step -> 48 Hz control
+  episode_seconds: 20
+  action_scale: 0.4        # rad of joint target per unit action, around the standing targets
+  target_filter: 0.7       # low-pass on joint targets per control step (0 = none)
+  contact_tol: 0.012       # m above rest height that still counts as a planted foot
+  pad_radius: 0.05         # m, foot contact radius for the support polygon (same as the hand-made check)
+  max_tilt_deg: 40
+  min_hull_z: 0.6
+  min_body_z: 0.12
+  stance_shift: [0.30, 0.0, 0.0]   # m: standing pose with the hull this far forward over the feet (centre of mass sits 0.315 m behind the feet's centre)
+gait:                      # crawl: one foot at a time, three always down
+  period: 4.0              # s per cycle
+  swing_fraction: 0.15     # of the cycle each foot is in the air
+  clearance: 0.15          # m
+  phase_offsets: {FR: 0.0, RR: 0.25, FL: 0.5, RL: 0.75}
+commands:
+  vx: 0.20                 # m/s forward/back
+  vy: 0.25                 # m/s sideways
+  wz: 0.15                 # rad/s
+  deadband: 0.04
+  stand: 0.15              # share of standing commands
+  single_axis: 0.45
+  resample: [6.0, 12.0]
+  track_tau: 2.0           # s, running mean of hull velocity that is tracked
+randomise:
+  friction: [0.6, 1.1]
+  joint_noise: 0.05
+  push_interval: [6.0, 14.0]
+  push_impulse: 3000.0     # N s on the hull
+  push_seconds: 0.2
+rewards:
+  track_sigma: [0.15, 0.12]
+  slip_clip: 0.1           # (m/s)^2: slip penalty per planted foot stops growing here
+  margin_target: 0.10      # m the centre of mass should stay inside the support polygon
+  height_offset: 0.0
+  weights:                 # per second, except fall (once)
+    track_lin: 3.0
+    track_yaw: 2.5
+    track_now: 0.5
+    upright: -3.0
+    height: -20.0
+    hull_vz: -1.0
+    hull_wxy: -0.5
+    hull_acc: -0.01
+    action_rate: -0.3
+    action_acc: -0.1
+    joint_vel: -0.01
+    joint_acc: -0.00002
+    torque: -0.05
+    joint_limit: -20.0
+    slip: -15.0
+    slip_lin: 0.0            # used in the fine-tune stage (see README): -6
+    swing_contact: -2.0
+    stance: 1.0
+    swing: 4.0
+    unsched_air: -1.5
+    touchdown: -2.0
+    com_margin: -5.0
+    pose: -1.0
+    stand_still: -5.0
+    fall: -20.0
+ppo:
+  steps_per_iter: 48
+  epochs: 5
+  minibatches: 4
+  gamma: 0.995
+  lam: 0.95
+  clip: 0.2
+  lr: 0.0003
+  target_kl: 0.01
+  entropy: 0.004
+  min_log_std: -1.9      # action noise never below 0.15
+  value_coef: 1.0
+  hidden: [256, 256, 128]
+  init_std: 0.4
+rollouts:                  # recorded with the final policy; saved at 24 fps
+  sideways: {seconds: 10, cmd: [0.0, 0.25, 0.0]}
+  forward:  {seconds: 10, cmd: [0.20, 0.0, 0.0]}
+  turn:     {seconds: 8,  cmd: [0.0, 0.0, 0.15]}
+  shove:    {seconds: 8,  cmd: [0.0, 0.0, 0.0], push: {at: 2.0, impulse: [0.0, 12000.0, 0.0], seconds: 0.2}}

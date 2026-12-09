@@ -1,0 +1,602 @@
+{
+ "hand": {},
+ "rl": {
+  "forward": {
+   "planted_frames": 755,
+   "planted_slip_max_mm_per_frame": 0.001,
+   "planted_slip_mean_mm_per_s": 0.006,
+   "planted_spin_max_deg_per_frame": 0.0,
+   "planted_height_error_max_mm": 0.0,
+   "below_ground_max_mm": 0.0,
+   "joint_past_limit_max_deg": 0.0,
+   "frames": 240,
+   "seconds": 10.0,
+   "frames_foot_up": 200,
+   "frames_com_outside": 6,
+   "frames_com_outside_foot_up": 6,
+   "min_margin_m": -0.043,
+   "slip_max_mm_per_frame": 19.93,
+   "slip_mean_mm_per_s": 0.65,
+   "slip_held_max_mm_per_frame": 0.0,
+   "slip_held_mean_mm_per_s": 0.01,
+   "sink_max_mm": 0.0,
+   "step_period_s": 4.0,
+   "stride_m": 0.621,
+   "steps": 9,
+   "foot_lift_max_m": [
+    0.134,
+    0.142,
+    0.142,
+    0.164
+   ],
+   "hull_height_range_m": 0.08,
+   "hull_height_std_m": 0.0199,
+   "hull_height_mean_m": 1.067,
+   "travel_xy_m": [
+    1.59,
+    -0.082
+   ],
+   "speed_m_s": 0.16,
+   "yaw_deg": 3.0,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -35.0,
+     33.6,
+     -35,
+     35
+    ],
+    "thigh": [
+     -22.0,
+     15.0,
+     -22,
+     30
+    ],
+    "shin": [
+     -39.3,
+     29.9,
+     -40,
+     40
+    ],
+    "lower": [
+     -23.2,
+     23.3,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 33.6,
+   "cylinder_worst": "knee.RR short",
+   "line_pulled_tight_mm": 0.0,
+   "rig_vs_sim_foot_mm": 49.55,
+   "sim_frames_com_outside": 6,
+   "warnings": []
+  },
+  "shove": {
+   "planted_frames": 713,
+   "planted_slip_max_mm_per_frame": 0.001,
+   "planted_slip_mean_mm_per_s": 0.005,
+   "planted_spin_max_deg_per_frame": 0.0,
+   "planted_height_error_max_mm": 0.0,
+   "below_ground_max_mm": 0.0,
+   "joint_past_limit_max_deg": 0.0,
+   "frames": 192,
+   "seconds": 8.0,
+   "frames_foot_up": 27,
+   "frames_com_outside": 23,
+   "frames_com_outside_foot_up": 23,
+   "min_margin_m": -9.0,
+   "slip_max_mm_per_frame": 76.95,
+   "slip_mean_mm_per_s": 2.62,
+   "slip_held_max_mm_per_frame": 0.0,
+   "slip_held_mean_mm_per_s": 0.01,
+   "sink_max_mm": 0.0,
+   "step_period_s": null,
+   "stride_m": null,
+   "steps": 3,
+   "foot_lift_max_m": [
+    0.0,
+    0.261,
+    0.023,
+    0.335
+   ],
+   "hull_height_range_m": 0.286,
+   "hull_height_std_m": 0.067,
+   "hull_height_mean_m": 1.13,
+   "travel_xy_m": [
+    0.077,
+    0.568
+   ],
+   "speed_m_s": 0.072,
+   "yaw_deg": -4.1,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -29.7,
+     24.5,
+     -35,
+     35
+    ],
+    "thigh": [
+     -13.9,
+     13.4,
+     -22,
+     30
+    ],
+    "shin": [
+     -16.3,
+     32.4,
+     -40,
+     40
+    ],
+    "lower": [
+     -13.1,
+     23.7,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 20.0,
+   "cylinder_worst": "knee.FL long",
+   "line_pulled_tight_mm": 0.0,
+   "rig_vs_sim_foot_mm": 337.4,
+   "sim_frames_com_outside": 23,
+   "warnings": []
+  },
+  "sideways": {
+   "planted_frames": 739,
+   "planted_slip_max_mm_per_frame": 0.001,
+   "planted_slip_mean_mm_per_s": 0.006,
+   "planted_spin_max_deg_per_frame": 0.0,
+   "planted_height_error_max_mm": 0.0,
+   "below_ground_max_mm": 0.0,
+   "joint_past_limit_max_deg": 0.0,
+   "frames": 240,
+   "seconds": 10.0,
+   "frames_foot_up": 202,
+   "frames_com_outside": 20,
+   "frames_com_outside_foot_up": 20,
+   "min_margin_m": -0.096,
+   "slip_max_mm_per_frame": 15.24,
+   "slip_mean_mm_per_s": 1.77,
+   "slip_held_max_mm_per_frame": 0.0,
+   "slip_held_mean_mm_per_s": 0.01,
+   "sink_max_mm": 0.0,
+   "step_period_s": 3.59,
+   "stride_m": 0.673,
+   "steps": 10,
+   "foot_lift_max_m": [
+    0.145,
+    0.144,
+    0.139,
+    0.146
+   ],
+   "hull_height_range_m": 0.113,
+   "hull_height_std_m": 0.0253,
+   "hull_height_mean_m": 1.09,
+   "travel_xy_m": [
+    0.13,
+    1.765
+   ],
+   "speed_m_s": 0.178,
+   "yaw_deg": 5.0,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -28.7,
+     25.6,
+     -35,
+     35
+    ],
+    "thigh": [
+     -22.0,
+     27.2,
+     -22,
+     30
+    ],
+    "shin": [
+     -38.2,
+     31.6,
+     -40,
+     40
+    ],
+    "lower": [
+     -23.0,
+     23.5,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 33.0,
+   "cylinder_worst": "lift.FL long",
+   "line_pulled_tight_mm": 0.0,
+   "rig_vs_sim_foot_mm": 27.91,
+   "sim_frames_com_outside": 22,
+   "warnings": []
+  },
+  "turn": {
+   "planted_frames": 601,
+   "planted_slip_max_mm_per_frame": 0.001,
+   "planted_slip_mean_mm_per_s": 0.006,
+   "planted_spin_max_deg_per_frame": 0.0,
+   "planted_height_error_max_mm": 0.0,
+   "below_ground_max_mm": 0.0,
+   "joint_past_limit_max_deg": 0.0,
+   "frames": 192,
+   "seconds": 8.0,
+   "frames_foot_up": 158,
+   "frames_com_outside": 3,
+   "frames_com_outside_foot_up": 3,
+   "min_margin_m": -0.029,
+   "slip_max_mm_per_frame": 5.75,
+   "slip_mean_mm_per_s": 0.86,
+   "slip_held_max_mm_per_frame": 0.0,
+   "slip_held_mean_mm_per_s": 0.01,
+   "sink_max_mm": 0.0,
+   "step_period_s": 4.03,
+   "stride_m": 0.656,
+   "steps": 7,
+   "foot_lift_max_m": [
+    0.164,
+    0.149,
+    0.148,
+    0.154
+   ],
+   "hull_height_range_m": 0.084,
+   "hull_height_std_m": 0.0204,
+   "hull_height_mean_m": 1.089,
+   "travel_xy_m": [
+    -0.065,
+    -0.009
+   ],
+   "speed_m_s": 0.008,
+   "yaw_deg": 56.1,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -35.0,
+     15.2,
+     -35,
+     35
+    ],
+    "thigh": [
+     -22.0,
+     17.6,
+     -22,
+     30
+    ],
+    "shin": [
+     -22.9,
+     29.9,
+     -40,
+     40
+    ],
+    "lower": [
+     -22.9,
+     22.1,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 33.1,
+   "cylinder_worst": "lift.FL long",
+   "line_pulled_tight_mm": 0.0,
+   "rig_vs_sim_foot_mm": 53.15,
+   "sim_frames_com_outside": 3,
+   "warnings": []
+  }
+ },
+ "checks": {
+  "rest_worst_mm": 0.0,
+  "rest_worst_bone": "wh_tail_2_6",
+  "bones_missing": 0
+ },
+ "rl_raw": {
+  "forward": {
+   "planted_frames": 755,
+   "planted_slip_max_mm_per_frame": 15.536,
+   "planted_slip_mean_mm_per_s": 21.176,
+   "planted_spin_max_deg_per_frame": 0.941,
+   "planted_height_error_max_mm": 11.802,
+   "below_ground_max_mm": 4.086,
+   "joint_past_limit_max_deg": 0.079,
+   "frames": 240,
+   "seconds": 10.0,
+   "frames_foot_up": 200,
+   "frames_com_outside": 6,
+   "frames_com_outside_foot_up": 6,
+   "min_margin_m": -0.049,
+   "slip_max_mm_per_frame": 15.54,
+   "slip_mean_mm_per_s": 21.18,
+   "slip_held_max_mm_per_frame": 4.63,
+   "slip_held_mean_mm_per_s": 16.83,
+   "sink_max_mm": 4.09,
+   "step_period_s": 4.0,
+   "stride_m": 0.623,
+   "steps": 9,
+   "foot_lift_max_m": [
+    0.134,
+    0.142,
+    0.142,
+    0.164
+   ],
+   "hull_height_range_m": 0.08,
+   "hull_height_std_m": 0.0199,
+   "hull_height_mean_m": 1.067,
+   "travel_xy_m": [
+    1.59,
+    -0.082
+   ],
+   "speed_m_s": 0.16,
+   "yaw_deg": 3.0,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -34.9,
+     33.4,
+     -35,
+     35
+    ],
+    "thigh": [
+     -22.1,
+     14.9,
+     -22,
+     30
+    ],
+    "shin": [
+     -34.2,
+     29.9,
+     -40,
+     40
+    ],
+    "lower": [
+     -23.1,
+     23.3,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 33.5,
+   "cylinder_worst": "lift.FL long",
+   "line_pulled_tight_mm": 0.0
+  },
+  "shove": {
+   "planted_frames": 713,
+   "planted_slip_max_mm_per_frame": 53.554,
+   "planted_slip_mean_mm_per_s": 31.943,
+   "planted_spin_max_deg_per_frame": 1.158,
+   "planted_height_error_max_mm": 13.411,
+   "below_ground_max_mm": 7.798,
+   "joint_past_limit_max_deg": 0.0,
+   "frames": 192,
+   "seconds": 8.0,
+   "frames_foot_up": 26,
+   "frames_com_outside": 23,
+   "frames_com_outside_foot_up": 23,
+   "min_margin_m": -9.0,
+   "slip_max_mm_per_frame": 53.55,
+   "slip_mean_mm_per_s": 29.91,
+   "slip_held_max_mm_per_frame": 49.71,
+   "slip_held_mean_mm_per_s": 19.34,
+   "sink_max_mm": 7.8,
+   "step_period_s": null,
+   "stride_m": null,
+   "steps": 4,
+   "foot_lift_max_m": [
+    0.013,
+    0.261,
+    0.023,
+    0.335
+   ],
+   "hull_height_range_m": 0.286,
+   "hull_height_std_m": 0.067,
+   "hull_height_mean_m": 1.13,
+   "travel_xy_m": [
+    0.077,
+    0.568
+   ],
+   "speed_m_s": 0.072,
+   "yaw_deg": -4.1,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -29.4,
+     24.1,
+     -35,
+     35
+    ],
+    "thigh": [
+     -13.1,
+     13.4,
+     -22,
+     30
+    ],
+    "shin": [
+     -14.5,
+     34.2,
+     -40,
+     40
+    ],
+    "lower": [
+     -13.2,
+     23.7,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 17.0,
+   "cylinder_worst": "knee.FR long",
+   "line_pulled_tight_mm": 0.0
+  },
+  "sideways": {
+   "planted_frames": 739,
+   "planted_slip_max_mm_per_frame": 11.653,
+   "planted_slip_mean_mm_per_s": 19.738,
+   "planted_spin_max_deg_per_frame": 1.43,
+   "planted_height_error_max_mm": 11.229,
+   "below_ground_max_mm": 3.504,
+   "joint_past_limit_max_deg": 0.06,
+   "frames": 240,
+   "seconds": 10.0,
+   "frames_foot_up": 205,
+   "frames_com_outside": 21,
+   "frames_com_outside_foot_up": 21,
+   "min_margin_m": -0.11,
+   "slip_max_mm_per_frame": 11.65,
+   "slip_mean_mm_per_s": 19.93,
+   "slip_held_max_mm_per_frame": 4.94,
+   "slip_held_mean_mm_per_s": 15.65,
+   "sink_max_mm": 3.5,
+   "step_period_s": 3.57,
+   "stride_m": 0.67,
+   "steps": 10,
+   "foot_lift_max_m": [
+    0.145,
+    0.144,
+    0.139,
+    0.146
+   ],
+   "hull_height_range_m": 0.113,
+   "hull_height_std_m": 0.0253,
+   "hull_height_mean_m": 1.09,
+   "travel_xy_m": [
+    0.13,
+    1.765
+   ],
+   "speed_m_s": 0.178,
+   "yaw_deg": 5.0,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -28.7,
+     25.6,
+     -35,
+     35
+    ],
+    "thigh": [
+     -22.1,
+     26.7,
+     -22,
+     30
+    ],
+    "shin": [
+     -36.5,
+     31.1,
+     -40,
+     40
+    ],
+    "lower": [
+     -23.2,
+     23.5,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 33.4,
+   "cylinder_worst": "lift.FL long",
+   "line_pulled_tight_mm": 0.0
+  },
+  "turn": {
+   "planted_frames": 601,
+   "planted_slip_max_mm_per_frame": 40.03,
+   "planted_slip_mean_mm_per_s": 21.793,
+   "planted_spin_max_deg_per_frame": 1.086,
+   "planted_height_error_max_mm": 10.429,
+   "below_ground_max_mm": 4.451,
+   "joint_past_limit_max_deg": 0.067,
+   "frames": 192,
+   "seconds": 8.0,
+   "frames_foot_up": 160,
+   "frames_com_outside": 3,
+   "frames_com_outside_foot_up": 3,
+   "min_margin_m": -0.029,
+   "slip_max_mm_per_frame": 40.03,
+   "slip_mean_mm_per_s": 22.0,
+   "slip_held_max_mm_per_frame": 4.38,
+   "slip_held_mean_mm_per_s": 15.34,
+   "sink_max_mm": 4.45,
+   "step_period_s": 4.0,
+   "stride_m": 0.654,
+   "steps": 7,
+   "foot_lift_max_m": [
+    0.164,
+    0.149,
+    0.148,
+    0.154
+   ],
+   "hull_height_range_m": 0.084,
+   "hull_height_std_m": 0.0204,
+   "hull_height_mean_m": 1.089,
+   "travel_xy_m": [
+    -0.065,
+    -0.009
+   ],
+   "speed_m_s": 0.008,
+   "yaw_deg": 56.1,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -35.0,
+     15.4,
+     -35,
+     35
+    ],
+    "thigh": [
+     -22.1,
+     17.5,
+     -22,
+     30
+    ],
+    "shin": [
+     -22.3,
+     30.0,
+     -40,
+     40
+    ],
+    "lower": [
+     -22.9,
+     22.1,
+     -40,
+     40
+    ]
+   },
+   "cylinder_past_sized_travel_mm": 33.4,
+   "cylinder_worst": "lift.FL long",
+   "line_pulled_tight_mm": 0.0
+  }
+ },
+ "lock": {
+  "forward": {
+   "max_pin_offset_mm": 50.25,
+   "max_joint_change_deg": 5.3,
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_air_max_mm": 0.0,
+   "stances": 13,
+   "pins_moved_for_reach": 2,
+   "frames_on_joint_stop": 0,
+   "raised_in_air_mm": 0.0
+  },
+  "shove": {
+   "max_pin_offset_mm": 339.874,
+   "max_joint_change_deg": 12.571,
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_air_max_mm": 0.0,
+   "stances": 7,
+   "pins_moved_for_reach": 0,
+   "frames_on_joint_stop": 0,
+   "raised_in_air_mm": 0.0
+  },
+  "sideways": {
+   "max_pin_offset_mm": 28.745,
+   "max_joint_change_deg": 3.358,
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_air_max_mm": 0.0,
+   "stances": 14,
+   "pins_moved_for_reach": 0,
+   "frames_on_joint_stop": 0,
+   "raised_in_air_mm": 0.0
+  },
+  "turn": {
+   "max_pin_offset_mm": 53.132,
+   "max_joint_change_deg": 1.977,
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_air_max_mm": 0.0,
+   "stances": 11,
+   "pins_moved_for_reach": 1,
+   "frames_on_joint_stop": 0,
+   "raised_in_air_mm": 0.0
+  }
+ }
+}

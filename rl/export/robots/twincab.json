@@ -1,0 +1,42 @@
+{
+ "name": "twincab",
+ "source": "D:/Developer/anymachine/.claude/worktrees/robot-twincab/twincab, branch claude/robot-twincab",
+ "commit": "8060cd7",
+ "src": "src/twincab",
+ "blend": "twincab.blend",
+ "rig_module": "tc_rig",
+ "hull_bone": "pelvis",
+ "sides": ["L", "R"],
+ "leg_chain": ["hip_ab", "thigh", "shank", "shin", "foot", "foot_roll"],
+ "coupled": {"shin": ["shank", -1.0]},
+ "passive": ["foot_roll"],
+ "mirror_right": [],
+ "foot": {"body": "foot_roll", "sole_tol": 0.03},
+ "mass": {
+  "materials": {"prop": "orig_mats"},
+  "default": {"type": "shell", "t": 0.005, "rho": 7850, "k": 1.3},
+  "rules": {
+   "M_Hull": {"type": "shell", "t": 0.005, "rho": 7850, "k": 1.3}, "M_Pale": {"type": "shell", "t": 0.005, "rho": 7850, "k": 1.3},
+   "M_Red": {"type": "shell", "t": 0.005, "rho": 7850, "k": 1.3}, "M_Blue": {"type": "shell", "t": 0.005, "rho": 7850, "k": 1.3},
+   "M_TC_Paint": {"type": "shell", "t": 0.005, "rho": 7850, "k": 1.3},
+   "M_Steel": {"type": "solid", "rho": 3925}, "M_Dark": {"type": "solid", "rho": 3925},
+   "M_Chrome": {"type": "solid", "rho": 7850}, "M_Brass": {"type": "solid", "rho": 8500},
+   "M_Rubber": {"type": "solid", "rho": 1100}, "M_Glass": {"type": "solid", "rho": 2500}, "M_Lens": {"type": "solid", "rho": 2500}
+  },
+  "sign": "object_material",
+  "lumps": [
+   {"bone": "pod.L", "kg": 1800, "at": "bone_centroid"}, {"bone": "pod.R", "kg": 1800, "at": "bone_centroid"},
+   {"bone": "body", "kg": 3000, "at": "bone_centroid"}, {"bone": "pelvis", "kg": 600, "at": "bone_centroid"}
+  ],
+  "source": "mass_twincab.py: painted plate = half the area x 10 mm steel x 1.3; M_Steel/M_Dark volume x 7850 x 0.5; chrome, brass, rubber, glass solid; allowances at each bone's own centroid"
+ },
+ "ref": {"total_kg": 36363, "com": [-0.235, 0.021, 3.22], "from": "NOTES.md round 3 (mass 36,363 kg) and gen/mass.json of the same build"},
+ "fk_poses": [
+  {"name": "rest", "joints": {}},
+  {"name": "crouch_lean", "joints": {"hip_ab.L": 8, "hip_ab.R": 8, "thigh.L": -20, "shank.L": 30, "foot.L": 10, "foot_roll.L": -8, "thigh.R": 15, "shank.R": -20, "foot.R": -5, "foot_roll.R": -8}},
+  {"name": "stride", "joints": {"hip_ab.L": -6, "hip_ab.R": 10, "thigh.L": 35, "shank.L": -40, "foot.L": -25, "foot_roll.L": 12, "thigh.R": -30, "shank.R": 45, "foot.R": 30, "foot_roll.R": -10}}
+ ],
+ "action": "A_TC_Walk",
+ "action_frames": [1, 13, 31],
+ "slide_bones": []
+}

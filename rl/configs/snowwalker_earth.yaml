@@ -1,0 +1,90 @@
+# snowwalker, Earth gravity. Written by export/export_robot.py from export/robots/snowwalker.json (commit 6a5f71b). NOT trained yet:
+# the gait, command and reward numbers are the ring crab's, scaled by hip height (3.85 m) and mass (6320 kg); expect to tune them.
+seed: 1
+num_envs: 4096
+iterations: 1500
+env:
+  gravity: 9.81            # m/s^2
+  actuator_scale: 1.0      # multiplies kp, kd and the torque limits in the model file
+  substeps: 10             # physics steps (model timestep 1/480 s) per control step -> 48 Hz control
+  episode_seconds: 20
+  action_scale: 0.40       # rad of joint target per unit action, around the standing targets
+  target_filter: 0.7
+  contact_tol: 0.033       # m above rest height that still counts as a planted foot (site at the sole centre)
+  pad_radius: 0.28         # m: the trainer treats a foot as a point with this radius; here the sole's half width (the real sole is 1.55 x 0.56 m)
+  max_tilt_deg: 30
+  min_hull_z: 2.31         # hull origin (rig bone "pelvis") stands at 3.85 m
+  min_body_z: 0.18         # every leg body's origin must stay above this; the lowest (ankle) rests at 0.40 m
+  stance_shift: [0.0, 0.0, 0.0]   # leave at zero; the trainer's stance shift solves each joint on its own and would fight the leg linkage
+  nconmax: 32              # four corner contacts per flat foot
+  njmax: 128
+gait:
+  period: 4.3              # s per cycle
+  swing_fraction: 0.30     # of the cycle each foot is in the air
+  clearance: 0.23          # m
+  phase_offsets: {L: 0.0, R: 0.5}
+commands:
+  vx: 0.61                 # m/s forward/back
+  vy: 0.30                 # m/s sideways
+  wz: 0.10                 # rad/s
+  deadband: 0.12
+  stand: 0.15              # share of standing commands
+  single_axis: 0.45
+  resample: [6.0, 12.0]
+  track_tau: 2.0           # s, running mean of hull velocity that is tracked
+randomise:
+  friction: [0.6, 1.1]
+  joint_noise: 0.03
+  push_interval: [6.0, 14.0]
+  push_impulse: 3565     # N s on the hull (ring crab: 3000 N s at 2659 kg, scaled by mass, halved for two legs)
+  push_seconds: 0.2
+rewards:
+  track_sigma: [0.46, 0.12]
+  slip_clip: 0.1
+  margin_target: 0.00      # m the centre of mass should stay inside the support (feet are points + pad_radius in the trainer)
+  height_offset: 0.0
+  weights:                 # per second, except fall (once)
+    track_lin: 3
+    track_yaw: 2.5
+    track_now: 0.5
+    upright: -3
+    height: -20
+    hull_vz: -1
+    hull_wxy: -0.5
+    hull_acc: -0.01
+    action_rate: -0.3
+    action_acc: -0.1
+    joint_vel: -0.01
+    joint_acc: -0.00002
+    torque: -0.05
+    joint_limit: -20
+    slip: -15
+    slip_lin: 0.0
+    swing_contact: -2
+    stance: 1
+    swing: 4
+    unsched_air: -1.5
+    touchdown: -2
+    com_margin: 0.0
+    pose: -1
+    stand_still: -5
+    fall: -20
+ppo:
+  steps_per_iter: 48
+  epochs: 5
+  minibatches: 4
+  gamma: 0.995
+  lam: 0.95
+  clip: 0.2
+  lr: 0.0003
+  target_kl: 0.01
+  entropy: 0.004
+  min_log_std: -1.9
+  value_coef: 1.0
+  hidden: [256, 256, 128]
+  init_std: 0.4
+rollouts:                  # recorded with the final policy; saved at 24 fps
+  forward:  {seconds: 10, cmd: [0.61, 0.0, 0.0]}
+  sideways: {seconds: 10, cmd: [0.0, 0.30, 0.0]}
+  turn:     {seconds: 8,  cmd: [0.0, 0.0, 0.10]}
+  shove:    {seconds: 8,  cmd: [0.0, 0.0, 0.0], push: {at: 2.0, impulse: [0.0, 7130, 0.0], seconds: 0.2}}

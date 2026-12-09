@@ -1,0 +1,5 @@
+pipebot: 126525 kg (notes 126439, +0.1 %), com [-0.668 -0.044  6.321] (notes [-0.6669, -0.0445, 6.3199])
+  bodies 25, hinges 24, actuators 24; sole 3.02 x 0.88 m at z -0.005; unknown materials {'M_R3Arm': 3, 'M_R3Warn': 15, 'M_R3Bay': 5}; inertia repaired []
+  standing torque (N m): {'hip_ab': 279209, 'thigh': 465887, 'shin': 468382, 'ankle': 393521, 'foot_roll': 93632, 'foot': 13927}
+  torque limits (N m):   {'hip_ab': 1606890, 'thigh': 1639110, 'shin': 1405150, 'ankle': 1180560, 'foot_roll': 311480, 'foot': 475550}
+  rule: {'hip_ab': 'sideways-force floor', 'thigh': 'sideways-force floor', 'shin': '3.0 x standing', 'ankle': '3.0 x standing', 'foot_roll': 'sideways-force floor', 'foot': 'sideways-force floor'}

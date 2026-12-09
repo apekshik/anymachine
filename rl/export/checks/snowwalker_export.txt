@@ -1,0 +1,6 @@
+snowwalker: 6320 kg (notes 6298, +0.3 %), com [0.038 0.006 3.404] (notes [0.039, 0.006, 3.396])
+  bodies 13, hinges 12, actuators 12; sole 1.55 x 0.56 m at z -0.001; unknown materials {}; inertia repaired []
+  standing torque (N m): {'hip_ab': 3562, 'thigh': 1232, 'shank': 11646, 'foot': 6057, 'foot_roll': 40}
+  one-foot hold (N m):   {'hip_ab': 37375, 'thigh': 2388, 'shank': 27128, 'foot': 12914, 'foot_roll': 57997}
+  torque limits (N m):   {'hip_ab': 109440, 'thigh': 109620, 'shank': 87790, 'foot': 29030, 'foot_roll': 40230}
+  rule: {'hip_ab': 'sideways-force floor', 'thigh': 'sideways-force floor', 'shank': 'sideways-force floor', 'foot': 'sideways-force floor', 'foot_roll': 'ground-reaction cap (1.5 x one-foot hold asked for more)'}

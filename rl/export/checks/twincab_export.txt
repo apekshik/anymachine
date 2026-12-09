@@ -1,0 +1,6 @@
+twincab: 36363 kg (notes 36363, -0.0 %), com [-0.237  0.021  3.214] (notes [-0.235, 0.021, 3.22])
+  bodies 13, hinges 12, actuators 12; sole 1.74 x 0.80 m at z 0.000; unknown materials {}; inertia repaired ['hip_ab.L', 'hip_ab.R']
+  standing torque (N m): {'hip_ab': 67648, 'thigh': 164092, 'shank': 232529, 'foot': 88407, 'foot_roll': 18358}
+  one-foot hold (N m):   {'hip_ab': 314695, 'thigh': 341411, 'shank': 488326, 'foot': 179626, 'foot_roll': 504740}
+  torque limits (N m):   {'hip_ab': 472040, 'thigh': 512120, 'shank': 732490, 'foot': 269440, 'foot_roll': 205470}
+  rule: {'hip_ab': '1.5 x one-foot hold', 'thigh': '1.5 x one-foot hold', 'shank': '1.5 x one-foot hold', 'foot': '1.5 x one-foot hold', 'foot_roll': 'ground-reaction cap (1.5 x one-foot hold asked for more)'}

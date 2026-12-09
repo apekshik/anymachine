@@ -1,0 +1,7673 @@
+{
+ "tris": 180814,
+ "bbox_rest": [
+  [
+   -2.07,
+   -2.099,
+   0.0
+  ],
+  [
+   1.075,
+   2.099,
+   3.354
+  ]
+ ],
+ "bones": 330,
+ "parts": 327,
+ "leg": {
+  "thigh": 0.827,
+  "shin": 0.597,
+  "lower": 0.936,
+  "hip_height": 1.1,
+  "splay_deg": 25.0
+ },
+ "ring": {
+  "radius": 0.644,
+  "centre": [
+   -0.6140000224113464,
+   1.3980000019073486,
+   2.3239998817443848
+  ],
+  "tube": 0.0738
+ },
+ "walk": {
+  "frames": 120,
+  "stride": 0.4,
+  "duty": 0.89,
+  "speed": 0.08,
+  "lift": 0.16,
+  "direction": "+Y (sideways, to its left)"
+ },
+ "cylinders": {
+  "lift.FL": {
+   "travel": [
+    0.421,
+    0.574
+   ],
+   "full_travel": [
+    0.41,
+    0.574
+   ],
+   "barrel": 0.36,
+   "rod": 0.284,
+   "telescopes": true
+  },
+  "knee.FL": {
+   "travel": [
+    0.441,
+    0.535
+   ],
+   "full_travel": [
+    0.407,
+    0.535
+   ],
+   "barrel": 0.357,
+   "rod": 0.248,
+   "telescopes": true
+  },
+  "ank.FL": {
+   "travel": [
+    0.447,
+    0.567
+   ],
+   "full_travel": [
+    0.377,
+    0.583
+   ],
+   "barrel": 0.327,
+   "rod": 0.326,
+   "telescopes": true
+  },
+  "lift.FR": {
+   "travel": [
+    0.421,
+    0.6
+   ],
+   "full_travel": [
+    0.41,
+    0.6
+   ],
+   "barrel": 0.36,
+   "rod": 0.31,
+   "telescopes": true
+  },
+  "knee.FR": {
+   "travel": [
+    0.444,
+    0.546
+   ],
+   "full_travel": [
+    0.407,
+    0.546
+   ],
+   "barrel": 0.357,
+   "rod": 0.26,
+   "telescopes": true
+  },
+  "ank.FR": {
+   "travel": [
+    0.434,
+    0.553
+   ],
+   "full_travel": [
+    0.377,
+    0.583
+   ],
+   "barrel": 0.327,
+   "rod": 0.326,
+   "telescopes": true
+  },
+  "lift.RL": {
+   "travel": [
+    0.469,
+    0.562
+   ],
+   "full_travel": [
+    0.41,
+    0.562
+   ],
+   "barrel": 0.36,
+   "rod": 0.273,
+   "telescopes": true
+  },
+  "knee.RL": {
+   "travel": [
+    0.429,
+    0.526
+   ],
+   "full_travel": [
+    0.407,
+    0.527
+   ],
+   "barrel": 0.357,
+   "rod": 0.24,
+   "telescopes": true
+  },
+  "ank.RL": {
+   "travel": [
+    0.451,
+    0.567
+   ],
+   "full_travel": [
+    0.377,
+    0.583
+   ],
+   "barrel": 0.327,
+   "rod": 0.326,
+   "telescopes": true
+  },
+  "lift.RR": {
+   "travel": [
+    0.471,
+    0.577
+   ],
+   "full_travel": [
+    0.41,
+    0.577
+   ],
+   "barrel": 0.36,
+   "rod": 0.288,
+   "telescopes": true
+  },
+  "knee.RR": {
+   "travel": [
+    0.434,
+    0.536
+   ],
+   "full_travel": [
+    0.407,
+    0.536
+   ],
+   "barrel": 0.357,
+   "rod": 0.25,
+   "telescopes": true
+  },
+  "ank.RR": {
+   "travel": [
+    0.446,
+    0.553
+   ],
+   "full_travel": [
+    0.377,
+    0.583
+   ],
+   "barrel": 0.327,
+   "rod": 0.326,
+   "telescopes": true
+  },
+  "claw.L": {
+   "travel": [
+    0.361,
+    0.436
+   ],
+   "full_travel": [
+    0.303,
+    0.458
+   ],
+   "barrel": 0.253,
+   "rod": 0.275,
+   "telescopes": true
+  },
+  "pinc.L": {
+   "travel": [
+    0.46,
+    0.497
+   ],
+   "full_travel": [
+    0.454,
+    0.612
+   ],
+   "barrel": 0.404,
+   "rod": 0.278,
+   "telescopes": true
+  },
+  "claw.R": {
+   "travel": [
+    0.366,
+    0.436
+   ],
+   "full_travel": [
+    0.303,
+    0.458
+   ],
+   "barrel": 0.253,
+   "rod": 0.275,
+   "telescopes": true
+  },
+  "pinc.R": {
+   "travel": [
+    0.46,
+    0.497
+   ],
+   "full_travel": [
+    0.454,
+    0.612
+   ],
+   "barrel": 0.404,
+   "rod": 0.278,
+   "telescopes": true
+  },
+  "mast": {
+   "travel": [
+    0.27,
+    0.375
+   ],
+   "full_travel": [
+    0.27,
+    0.375
+   ],
+   "barrel": 0.22,
+   "rod": 0.225,
+   "telescopes": true
+  },
+  "louvre": {
+   "travel": [
+    0.253,
+    0.285
+   ],
+   "full_travel": [
+    0.253,
+    0.285
+   ],
+   "barrel": 0.203,
+   "rod": 0.152,
+   "telescopes": true
+  },
+  "louvre_tie": {
+   "travel": [
+    0.224,
+    0.224
+   ],
+   "full_travel": [
+    0.224,
+    0.224
+   ],
+   "barrel": 0.174,
+   "rod": 0.12,
+   "telescopes": true
+  },
+  "rack.L": {
+   "travel": [
+    0.844,
+    1.031
+   ],
+   "full_travel": [
+    0.844,
+    1.041
+   ],
+   "barrel": 0.794,
+   "rod": 0.317,
+   "telescopes": true
+  },
+  "rack.R": {
+   "travel": [
+    0.844,
+    1.031
+   ],
+   "full_travel": [
+    0.844,
+    1.041
+   ],
+   "barrel": 0.794,
+   "rod": 0.317,
+   "telescopes": true
+  },
+  "chin": {
+   "travel": [
+    0.172,
+    0.179
+   ],
+   "full_travel": [
+    0.171,
+    0.179
+   ],
+   "barrel": 0.121,
+   "rod": 0.128,
+   "telescopes": true
+  }
+ },
+ "lines": {
+  "ring_feed.L": {
+   "length": 0.418,
+   "longest_reach": 0.387,
+   "longest_in_actions": 0.342,
+   "spare": 0.031
+  },
+  "ring_sense.L": {
+   "length": 0.285,
+   "longest_reach": 0.235,
+   "longest_in_actions": 0.232,
+   "spare": 0.049
+  },
+  "claw_hose_1.L": {
+   "length": 0.296,
+   "longest_reach": 0.265,
+   "longest_in_actions": 0.249,
+   "spare": 0.031
+  },
+  "claw_hose_2.L": {
+   "length": 0.296,
+   "longest_reach": 0.265,
+   "longest_in_actions": 0.249,
+   "spare": 0.031
+  },
+  "head_cable.L": {
+   "length": 0.295,
+   "longest_reach": 0.273,
+   "longest_in_actions": 0.254,
+   "spare": 0.022
+  },
+  "ring_feed.R": {
+   "length": 0.418,
+   "longest_reach": 0.387,
+   "longest_in_actions": 0.342,
+   "spare": 0.031
+  },
+  "ring_sense.R": {
+   "length": 0.285,
+   "longest_reach": 0.235,
+   "longest_in_actions": 0.233,
+   "spare": 0.049
+  },
+  "claw_hose_1.R": {
+   "length": 0.296,
+   "longest_reach": 0.265,
+   "longest_in_actions": 0.249,
+   "spare": 0.031
+  },
+  "claw_hose_2.R": {
+   "length": 0.296,
+   "longest_reach": 0.265,
+   "longest_in_actions": 0.249,
+   "spare": 0.031
+  },
+  "head_cable.R": {
+   "length": 0.295,
+   "longest_reach": 0.273,
+   "longest_in_actions": 0.255,
+   "spare": 0.022
+  },
+  "hip_hose_1.FL": {
+   "length": 0.634,
+   "longest_reach": 0.563,
+   "longest_in_actions": 0.52,
+   "spare": 0.071
+  },
+  "hip_hose_2.FL": {
+   "length": 0.774,
+   "longest_reach": 0.688,
+   "longest_in_actions": 0.634,
+   "spare": 0.086
+  },
+  "knee_hose.FL": {
+   "length": 0.437,
+   "longest_reach": 0.401,
+   "longest_in_actions": 0.373,
+   "spare": 0.036
+  },
+  "ank_cable.FL": {
+   "length": 0.52,
+   "longest_reach": 0.423,
+   "longest_in_actions": 0.42,
+   "spare": 0.097
+  },
+  "hip_hose_1.FR": {
+   "length": 0.634,
+   "longest_reach": 0.563,
+   "longest_in_actions": 0.537,
+   "spare": 0.071
+  },
+  "hip_hose_2.FR": {
+   "length": 0.774,
+   "longest_reach": 0.688,
+   "longest_in_actions": 0.654,
+   "spare": 0.086
+  },
+  "knee_hose.FR": {
+   "length": 0.437,
+   "longest_reach": 0.401,
+   "longest_in_actions": 0.371,
+   "spare": 0.036
+  },
+  "ank_cable.FR": {
+   "length": 0.52,
+   "longest_reach": 0.423,
+   "longest_in_actions": 0.416,
+   "spare": 0.097
+  },
+  "hip_hose_1.RL": {
+   "length": 0.634,
+   "longest_reach": 0.563,
+   "longest_in_actions": 0.545,
+   "spare": 0.071
+  },
+  "hip_hose_2.RL": {
+   "length": 0.774,
+   "longest_reach": 0.688,
+   "longest_in_actions": 0.665,
+   "spare": 0.086
+  },
+  "knee_hose.RL": {
+   "length": 0.437,
+   "longest_reach": 0.401,
+   "longest_in_actions": 0.383,
+   "spare": 0.036
+  },
+  "ank_cable.RL": {
+   "length": 0.52,
+   "longest_reach": 0.423,
+   "longest_in_actions": 0.42,
+   "spare": 0.097
+  },
+  "hip_hose_1.RR": {
+   "length": 0.634,
+   "longest_reach": 0.563,
+   "longest_in_actions": 0.54,
+   "spare": 0.071
+  },
+  "hip_hose_2.RR": {
+   "length": 0.774,
+   "longest_reach": 0.688,
+   "longest_in_actions": 0.659,
+   "spare": 0.086
+  },
+  "knee_hose.RR": {
+   "length": 0.437,
+   "longest_reach": 0.401,
+   "longest_in_actions": 0.38,
+   "spare": 0.036
+  },
+  "ank_cable.RR": {
+   "length": 0.52,
+   "longest_reach": 0.423,
+   "longest_in_actions": 0.416,
+   "spare": 0.097
+  },
+  "rack_hose.L": {
+   "length": 0.2,
+   "longest_reach": 0.165,
+   "longest_in_actions": 0.16,
+   "spare": 0.035
+  },
+  "rack_hose.R": {
+   "length": 0.2,
+   "longest_reach": 0.165,
+   "longest_in_actions": 0.16,
+   "spare": 0.035
+  },
+  "mast_cable": {
+   "length": 0.33,
+   "longest_reach": 0.29,
+   "longest_in_actions": 0.29,
+   "spare": 0.04
+  },
+  "waist_line_1": {
+   "length": 0.464,
+   "longest_reach": 0.428,
+   "longest_in_actions": 0.424,
+   "spare": 0.036
+  },
+  "waist_line_2": {
+   "length": 0.464,
+   "longest_reach": 0.428,
+   "longest_in_actions": 0.424,
+   "spare": 0.036
+  },
+  "waist_line_3": {
+   "length": 0.463,
+   "longest_reach": 0.425,
+   "longest_in_actions": 0.423,
+   "spare": 0.038
+  }
+ },
+ "whips": {
+  "aerial_out_L": {
+   "kind": "stiff",
+   "length": 1.193,
+   "segments": 5
+  },
+  "aerial_out_R": {
+   "kind": "stiff",
+   "length": 1.193,
+   "segments": 5
+  },
+  "aerial_mid_1": {
+   "kind": "stiff",
+   "length": 0.812,
+   "segments": 4
+  },
+  "aerial_mid_2": {
+   "kind": "stiff",
+   "length": 0.812,
+   "segments": 4
+  },
+  "tail_1": {
+   "kind": "hang",
+   "length": 0.682,
+   "segments": 6
+  },
+  "tail_2": {
+   "kind": "hang",
+   "length": 0.682,
+   "segments": 6
+  },
+  "hose_FL_1": {
+   "kind": "hang",
+   "length": 0.14,
+   "segments": 3
+  },
+  "hose_FL_2": {
+   "kind": "hang",
+   "length": 0.16,
+   "segments": 3
+  },
+  "hose_FL_3": {
+   "kind": "hang",
+   "length": 0.12,
+   "segments": 3
+  },
+  "hose_FR_1": {
+   "kind": "hang",
+   "length": 0.14,
+   "segments": 3
+  },
+  "hose_FR_2": {
+   "kind": "hang",
+   "length": 0.16,
+   "segments": 3
+  },
+  "hose_FR_3": {
+   "kind": "hang",
+   "length": 0.12,
+   "segments": 3
+  },
+  "hose_RL_1": {
+   "kind": "hang",
+   "length": 0.14,
+   "segments": 3
+  },
+  "hose_RL_2": {
+   "kind": "hang",
+   "length": 0.16,
+   "segments": 3
+  },
+  "hose_RL_3": {
+   "kind": "hang",
+   "length": 0.12,
+   "segments": 3
+  },
+  "hose_RR_1": {
+   "kind": "hang",
+   "length": 0.14,
+   "segments": 3
+  },
+  "hose_RR_2": {
+   "kind": "hang",
+   "length": 0.16,
+   "segments": 3
+  },
+  "hose_RR_3": {
+   "kind": "hang",
+   "length": 0.12,
+   "segments": 3
+  }
+ },
+ "checks": {
+  "A_RC_Walk": {
+   "limits": {
+    "waist": [
+     -1.5,
+     1.5,
+     -30,
+     30
+    ],
+    "head_pan": [
+     16.0,
+     28.0,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -1.3,
+     1.3,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     -30.0,
+     30.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -4.0,
+     4.0,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -0.99,
+     0.99,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     43.87,
+     45.78,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     30.0,
+     30.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -8.73,
+     7.78,
+     -35,
+     35
+    ],
+    "thigh": [
+     -12.38,
+     -1.3,
+     -22,
+     30
+    ],
+    "shin": [
+     -17.04,
+     24.06,
+     -40,
+     40
+    ],
+    "lower": [
+     -22.04,
+     9.56,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.000860290166853154,
+   "com": {
+    "min_margin_m": -0.121,
+    "worst_frame": 30,
+    "frames_outside": 26,
+    "frames": 120,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": -0.121,
+    "com_height_m": [
+     1.522,
+     1.588
+    ]
+   }
+  },
+  "A_RC_Scan": {
+   "limits": {
+    "waist": [
+     -20.25,
+     20.38,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -45.47,
+     46.05,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -8.16,
+     8.16,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     2.12,
+     0,
+     3
+    ],
+    "stubs": [
+     -80.0,
+     80.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -16.82,
+     4.84,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -10.29,
+     10.21,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     45.0,
+     45.0,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     30.0,
+     30.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -2.81,
+     2.93,
+     -35,
+     35
+    ],
+    "thigh": [
+     -9.16,
+     4.09,
+     -22,
+     30
+    ],
+    "shin": [
+     -4.09,
+     9.16,
+     -40,
+     40
+    ],
+    "lower": [
+     -10.07,
+     6.67,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.712,
+    "worst_frame": 168,
+    "frames_outside": 0,
+    "frames": 168,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.635,
+     1.694
+    ]
+   }
+  },
+  "A_RC_Threat": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     0.0,
+     0.0,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -9.13,
+     0.18,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     2.53,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -21.5,
+     1.13,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -12.69,
+     1.0,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     -0.4,
+     10.51,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     44.66,
+     51.45,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     28.51,
+     81.45,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     -1.27,
+     8.76,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -8.52,
+     8.52,
+     -35,
+     35
+    ],
+    "thigh": [
+     -1.38,
+     21.32,
+     -22,
+     30
+    ],
+    "shin": [
+     -13.32,
+     1.4,
+     -40,
+     40
+    ],
+    "lower": [
+     -8.18,
+     3.42,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.628,
+    "worst_frame": 44,
+    "frames_outside": 0,
+    "frames": 144,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.673,
+     1.755
+    ]
+   }
+  },
+  "A_RC_Idle": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -29.08,
+     29.08,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -5.12,
+     5.12,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     2.02,
+     0,
+     3
+    ],
+    "stubs": [
+     -44.95,
+     44.95,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -14.5,
+     2.5,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -3.51,
+     3.51,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     41.81,
+     48.19,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     30.0,
+     30.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     0.96,
+     9.04,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -1.68,
+     1.6,
+     -35,
+     35
+    ],
+    "thigh": [
+     -4.36,
+     1.35,
+     -22,
+     30
+    ],
+    "shin": [
+     -1.35,
+     4.36,
+     -40,
+     40
+    ],
+    "lower": [
+     -5.3,
+     4.21,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.714,
+    "worst_frame": 30,
+    "frames_outside": 0,
+    "frames": 96,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.65,
+     1.684
+    ]
+   }
+  },
+  "A_RC_Deploy": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -35.7,
+     35.78,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -0.07,
+     6.06,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     -70.0,
+     69.94,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -20.26,
+     1.73,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -6.09,
+     6.39,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     45.0,
+     53.84,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     30.0,
+     30.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     90.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     69.93,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -1.85,
+     1.85,
+     -35,
+     35
+    ],
+    "thigh": [
+     -4.53,
+     0.0,
+     -22,
+     30
+    ],
+    "shin": [
+     -0.0,
+     4.53,
+     -40,
+     40
+    ],
+    "lower": [
+     -3.35,
+     0.54,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.715,
+    "worst_frame": 166,
+    "frames_outside": 0,
+    "frames": 192,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.629,
+     1.694
+    ]
+   }
+  },
+  "A_RC_StartStop": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -0.57,
+     28.57,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -1.09,
+     1.23,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -6.56,
+     0.56,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -0.64,
+     0.64,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     44.5,
+     50.47,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     30.0,
+     30.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -8.13,
+     8.37,
+     -35,
+     35
+    ],
+    "thigh": [
+     -17.75,
+     0.0,
+     -22,
+     30
+    ],
+    "shin": [
+     -13.28,
+     23.86,
+     -40,
+     40
+    ],
+    "lower": [
+     -13.12,
+     6.61,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": -0.168,
+    "worst_frame": 81,
+    "frames_outside": 55,
+    "frames": 192,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": -0.168,
+    "com_height_m": [
+     1.528,
+     1.694
+    ]
+   }
+  },
+  "A_RC_Turn": {
+   "limits": {
+    "waist": [
+     0.0,
+     7.4,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -0.56,
+     30.61,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -1.04,
+     1.1,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -8.75,
+     8.75,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -0.64,
+     0.64,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     44.47,
+     45.17,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     30.0,
+     30.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -12.22,
+     14.75,
+     -35,
+     35
+    ],
+    "thigh": [
+     -16.33,
+     0.0,
+     -22,
+     30
+    ],
+    "shin": [
+     -2.49,
+     20.67,
+     -40,
+     40
+    ],
+    "lower": [
+     -15.91,
+     1.86,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": -0.123,
+    "worst_frame": 123,
+    "frames_outside": 66,
+    "frames": 192,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": -0.123,
+    "com_height_m": [
+     1.529,
+     1.694
+    ]
+   }
+  },
+  "A_RC_Hit": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -45.2,
+     0.66,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -1.5,
+     1.58,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     1.72,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -11.55,
+     0.39,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -8.62,
+     8.62,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     44.49,
+     60.75,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     29.55,
+     62.57,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     0.98,
+     9.63,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -4.36,
+     7.23,
+     -35,
+     35
+    ],
+    "thigh": [
+     -9.27,
+     0.29,
+     -22,
+     30
+    ],
+    "shin": [
+     -16.61,
+     11.66,
+     -40,
+     40
+    ],
+    "lower": [
+     -7.96,
+     10.08,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": -0.149,
+    "worst_frame": 89,
+    "frames_outside": 21,
+    "frames": 144,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": -0.149,
+    "com_height_m": [
+     1.57,
+     1.695
+    ]
+   }
+  },
+  "A_RC_Salvo": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     0.0,
+     0.0,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -0.31,
+     8.31,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -15.75,
+     1.29,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -0.88,
+     0.88,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     -1.33,
+     19.65,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     45.0,
+     45.0,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     27.56,
+     74.51,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     90.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     70.0,
+     0,
+     70
+    ],
+    "lid": [
+     0.0,
+     95.0,
+     0,
+     95
+    ],
+    "rack": [
+     0.0,
+     63.85,
+     0,
+     66
+    ],
+    "latch": [
+     0.0,
+     60.0,
+     0,
+     60
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -3.79,
+     3.7,
+     -35,
+     35
+    ],
+    "thigh": [
+     -11.49,
+     0.0,
+     -22,
+     30
+    ],
+    "shin": [
+     -0.0,
+     11.49,
+     -40,
+     40
+    ],
+    "lower": [
+     -8.5,
+     0.45,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.655,
+    "worst_frame": 148,
+    "frames_outside": 0,
+    "frames": 288,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.546,
+     1.694
+    ]
+   }
+  },
+  "A_RC_Charge": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     -2.41,
+     42.66,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -0.95,
+     0.36,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -18.37,
+     13.8,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -12.39,
+     12.39,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     27.39,
+     56.79,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     29.31,
+     57.16,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -11.24,
+     7.28,
+     -35,
+     35
+    ],
+    "thigh": [
+     -20.67,
+     2.66,
+     -22,
+     30
+    ],
+    "shin": [
+     -18.59,
+     26.19,
+     -40,
+     40
+    ],
+    "lower": [
+     -13.58,
+     9.49,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": -1.535,
+    "worst_frame": 44,
+    "frames_outside": 77,
+    "frames": 204,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": -1.535,
+    "com_height_m": [
+     1.421,
+     1.723
+    ]
+   }
+  },
+  "A_RC_Slam": {
+   "limits": {
+    "waist": [
+     0.0,
+     0.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     0.0,
+     0.0,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     -8.27,
+     9.41,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     1.1,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -8.94,
+     1.43,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     -4.91,
+     4.91,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     0.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     33.82,
+     65.33,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     27.33,
+     62.69,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     1.0,
+     1.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -1.43,
+     1.47,
+     -35,
+     35
+    ],
+    "thigh": [
+     -8.21,
+     7.06,
+     -22,
+     30
+    ],
+    "shin": [
+     -8.76,
+     17.85,
+     -40,
+     40
+    ],
+    "lower": [
+     -25.98,
+     10.19,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.714,
+    "worst_frame": 115,
+    "frames_outside": 0,
+    "frames": 192,
+    "frames_airborne": 44,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.441,
+     2.408
+    ]
+   }
+  },
+  "P_RC_Ref": {
+   "limits": {
+    "waist": [
+     16.0,
+     16.0,
+     -30,
+     30
+    ],
+    "head_pan": [
+     0.0,
+     0.0,
+     -60,
+     60
+    ],
+    "head_tilt": [
+     0.0,
+     0.0,
+     -10,
+     10
+    ],
+    "chin": [
+     0.0,
+     0.0,
+     0,
+     3
+    ],
+    "stubs": [
+     0.0,
+     0.0,
+     -90,
+     90
+    ],
+    "ring_pan": [
+     -16.0,
+     16.0,
+     -40,
+     18
+    ],
+    "ring_roll": [
+     0.0,
+     0.0,
+     -18,
+     18
+    ],
+    "claw_yaw": [
+     0.0,
+     16.0,
+     -10,
+     20
+    ],
+    "claw_raise": [
+     25.0,
+     56.49,
+     -10,
+     80
+    ],
+    "claw_twist": [
+     0.0,
+     90.0,
+     0,
+     92
+    ],
+    "mast": [
+     0.0,
+     0.0,
+     0,
+     90
+    ],
+    "louvre": [
+     0.0,
+     0.0,
+     0,
+     70
+    ],
+    "pincer": [
+     0.0,
+     0.0,
+     -4,
+     32
+    ],
+    "hip_yaw": [
+     -18.78,
+     18.78,
+     -35,
+     35
+    ],
+    "thigh": [
+     -13.39,
+     -4.39,
+     -22,
+     30
+    ],
+    "shin": [
+     4.39,
+     13.39,
+     -40,
+     40
+    ],
+    "lower": [
+     9.76,
+     14.51,
+     -40,
+     40
+    ]
+   },
+   "slip_mm": 0.0,
+   "com": {
+    "min_margin_m": 0.271,
+    "worst_frame": 1,
+    "frames_outside": 0,
+    "frames": 1,
+    "frames_airborne": 0,
+    "min_margin_foot_lifted_m": null,
+    "com_height_m": [
+     1.711,
+     1.711
+    ]
+   }
+  }
+ },
+ "mass": {
+  "total_kg": 2658.6,
+  "com_rest": [
+   -0.315,
+   0.004,
+   1.699
+  ],
+  "weight": 1.0
+ },
+ "actions": {
+  "A_RC_Walk": {
+   "frames": 120,
+   "loop": true
+  },
+  "A_RC_Scan": {
+   "frames": 168,
+   "loop": false
+  },
+  "A_RC_Threat": {
+   "frames": 144,
+   "loop": false
+  },
+  "A_RC_Idle": {
+   "frames": 96,
+   "loop": true
+  },
+  "A_RC_Deploy": {
+   "frames": 192,
+   "loop": false
+  },
+  "A_RC_StartStop": {
+   "frames": 192,
+   "loop": false
+  },
+  "A_RC_Turn": {
+   "frames": 192,
+   "loop": false
+  },
+  "A_RC_Hit": {
+   "frames": 144,
+   "loop": false
+  },
+  "A_RC_Salvo": {
+   "frames": 288,
+   "loop": false
+  },
+  "A_RC_Charge": {
+   "frames": 204,
+   "loop": false
+  },
+  "A_RC_Slam": {
+   "frames": 192,
+   "loop": false
+  },
+  "P_RC_Ref": {
+   "frames": 1,
+   "loop": false
+  }
+ },
+ "warnings": [],
+ "paint": {
+  "atlas": 4096,
+  "texels": 4918220,
+  "objects": 219,
+  "views_cover": {
+   "ref": 0.042,
+   "left": 0.014,
+   "right": 0.013,
+   "rear": 0.022,
+   "top": 0.017
+  },
+  "seen_by_a_view": 0.101,
+  "textures": [
+   "textures/rc_basecolor.png",
+   "textures/rc_orm.png"
+  ],
+  "seconds": 120.5,
+  "summary": "atlas 4096, 4918220 texels, 10% seen by a reference view, 120s"
+ },
+ "bone_list": {
+  "root": {
+   "parent": null,
+   "head": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pelvis": {
+   "parent": "root",
+   "head": [
+    0.0,
+    0.0,
+    1.1
+   ]
+  },
+  "body": {
+   "parent": "pelvis",
+   "head": [
+    0.0,
+    0.0,
+    1.34
+   ]
+  },
+  "fan": {
+   "parent": "body",
+   "head": [
+    -0.66,
+    0.0,
+    1.86
+   ]
+  },
+  "head_pan": {
+   "parent": "body",
+   "head": [
+    0.5,
+    0.0,
+    1.755
+   ]
+  },
+  "head_tilt": {
+   "parent": "head_pan",
+   "head": [
+    0.5,
+    0.0,
+    1.705
+   ]
+  },
+  "mast": {
+   "parent": "body",
+   "head": [
+    -0.37,
+    0.0,
+    2.37
+   ]
+  },
+  "radar": {
+   "parent": "mast",
+   "head": [
+    -0.92,
+    0.0,
+    2.37
+   ]
+  },
+  "louvre_0": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.725
+   ]
+  },
+  "louvre_1": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.781
+   ]
+  },
+  "louvre_2": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.837
+   ]
+  },
+  "louvre_3": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.893
+   ]
+  },
+  "louvre_4": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.949
+   ]
+  },
+  "lid.L": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    0.27,
+    2.422
+   ]
+  },
+  "latch.L": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    0.637,
+    2.4
+   ]
+  },
+  "rack.L": {
+   "parent": "body",
+   "head": [
+    -2.01,
+    0.45,
+    1.76
+   ]
+  },
+  "bank.L": {
+   "parent": "rack.L",
+   "head": [
+    -2.01,
+    0.45,
+    1.76
+   ]
+  },
+  "msl.L.0": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.37,
+    1.815
+   ]
+  },
+  "msl.L.1": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.45,
+    1.815
+   ]
+  },
+  "msl.L.2": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.53,
+    1.815
+   ]
+  },
+  "msl.L.3": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.37,
+    1.915
+   ]
+  },
+  "msl.L.4": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.45,
+    1.915
+   ]
+  },
+  "msl.L.5": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.53,
+    1.915
+   ]
+  },
+  "msl.L.6": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.015
+   ]
+  },
+  "msl.L.7": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.015
+   ]
+  },
+  "msl.L.8": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.015
+   ]
+  },
+  "msl.L.9": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.145
+   ]
+  },
+  "msl.L.10": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.145
+   ]
+  },
+  "msl.L.11": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.145
+   ]
+  },
+  "msl.L.12": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.245
+   ]
+  },
+  "msl.L.13": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.245
+   ]
+  },
+  "msl.L.14": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.245
+   ]
+  },
+  "msl.L.15": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.345
+   ]
+  },
+  "msl.L.16": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.345
+   ]
+  },
+  "msl.L.17": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.345
+   ]
+  },
+  "lid.R": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    -0.27,
+    2.422
+   ]
+  },
+  "latch.R": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    -0.637,
+    2.4
+   ]
+  },
+  "rack.R": {
+   "parent": "body",
+   "head": [
+    -2.01,
+    -0.45,
+    1.76
+   ]
+  },
+  "bank.R": {
+   "parent": "rack.R",
+   "head": [
+    -2.01,
+    -0.45,
+    1.76
+   ]
+  },
+  "msl.R.0": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.37,
+    1.815
+   ]
+  },
+  "msl.R.1": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.45,
+    1.815
+   ]
+  },
+  "msl.R.2": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.53,
+    1.815
+   ]
+  },
+  "msl.R.3": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.37,
+    1.915
+   ]
+  },
+  "msl.R.4": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.45,
+    1.915
+   ]
+  },
+  "msl.R.5": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.53,
+    1.915
+   ]
+  },
+  "msl.R.6": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.015
+   ]
+  },
+  "msl.R.7": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.015
+   ]
+  },
+  "msl.R.8": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.015
+   ]
+  },
+  "msl.R.9": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.145
+   ]
+  },
+  "msl.R.10": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.145
+   ]
+  },
+  "msl.R.11": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.145
+   ]
+  },
+  "msl.R.12": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.245
+   ]
+  },
+  "msl.R.13": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.245
+   ]
+  },
+  "msl.R.14": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.245
+   ]
+  },
+  "msl.R.15": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.345
+   ]
+  },
+  "msl.R.16": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.345
+   ]
+  },
+  "msl.R.17": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.345
+   ]
+  },
+  "chin": {
+   "parent": "body",
+   "head": [
+    0.32,
+    0.0,
+    1.655
+   ]
+  },
+  "stubs.L": {
+   "parent": "body",
+   "head": [
+    0.0,
+    0.378,
+    2.241
+   ]
+  },
+  "ring_pan.L": {
+   "parent": "body",
+   "head": [
+    -0.444,
+    0.745,
+    2.216
+   ]
+  },
+  "ring_roll.L": {
+   "parent": "ring_pan.L",
+   "head": [
+    -0.444,
+    0.745,
+    2.316
+   ]
+  },
+  "claw_yaw.L": {
+   "parent": "body",
+   "head": [
+    0.4,
+    0.8,
+    2.066
+   ]
+  },
+  "claw_raise.L": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.4,
+    0.8,
+    2.006
+   ]
+  },
+  "claw_twist.L": {
+   "parent": "claw_raise.L",
+   "head": [
+    0.4,
+    0.8,
+    2.006
+   ]
+  },
+  "pincer.L": {
+   "parent": "claw_twist.L",
+   "head": [
+    -0.113,
+    0.8,
+    2.358
+   ]
+  },
+  "stubs.R": {
+   "parent": "body",
+   "head": [
+    0.0,
+    -0.378,
+    2.241
+   ]
+  },
+  "ring_pan.R": {
+   "parent": "body",
+   "head": [
+    -0.444,
+    -0.745,
+    2.216
+   ]
+  },
+  "ring_roll.R": {
+   "parent": "ring_pan.R",
+   "head": [
+    -0.444,
+    -0.745,
+    2.316
+   ]
+  },
+  "claw_yaw.R": {
+   "parent": "body",
+   "head": [
+    0.4,
+    -0.8,
+    2.066
+   ]
+  },
+  "claw_raise.R": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.4,
+    -0.8,
+    2.006
+   ]
+  },
+  "claw_twist.R": {
+   "parent": "claw_raise.R",
+   "head": [
+    0.4,
+    -0.8,
+    2.006
+   ]
+  },
+  "pincer.R": {
+   "parent": "claw_twist.R",
+   "head": [
+    -0.113,
+    -0.8,
+    2.358
+   ]
+  },
+  "hip_yaw.FL": {
+   "parent": "pelvis",
+   "head": [
+    0.38,
+    0.17,
+    1.1
+   ]
+  },
+  "thigh.FL": {
+   "parent": "hip_yaw.FL",
+   "head": [
+    0.405,
+    0.224,
+    1.1
+   ]
+  },
+  "shin.FL": {
+   "parent": "thigh.FL",
+   "head": [
+    0.745,
+    0.953,
+    1.295
+   ]
+  },
+  "lower.FL": {
+   "parent": "shin.FL",
+   "head": [
+    0.707,
+    0.871,
+    0.705
+   ]
+  },
+  "pad.FL": {
+   "parent": "lower.FL",
+   "head": [
+    0.985,
+    1.468,
+    0.04
+   ]
+  },
+  "hip_yaw.FR": {
+   "parent": "pelvis",
+   "head": [
+    0.38,
+    -0.17,
+    1.1
+   ]
+  },
+  "thigh.FR": {
+   "parent": "hip_yaw.FR",
+   "head": [
+    0.405,
+    -0.224,
+    1.1
+   ]
+  },
+  "shin.FR": {
+   "parent": "thigh.FR",
+   "head": [
+    0.745,
+    -0.953,
+    1.295
+   ]
+  },
+  "lower.FR": {
+   "parent": "shin.FR",
+   "head": [
+    0.707,
+    -0.871,
+    0.705
+   ]
+  },
+  "pad.FR": {
+   "parent": "lower.FR",
+   "head": [
+    0.985,
+    -1.468,
+    0.04
+   ]
+  },
+  "hip_yaw.RL": {
+   "parent": "pelvis",
+   "head": [
+    -0.38,
+    0.17,
+    1.1
+   ]
+  },
+  "thigh.RL": {
+   "parent": "hip_yaw.RL",
+   "head": [
+    -0.405,
+    0.224,
+    1.1
+   ]
+  },
+  "shin.RL": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.745,
+    0.953,
+    1.295
+   ]
+  },
+  "lower.RL": {
+   "parent": "shin.RL",
+   "head": [
+    -0.707,
+    0.871,
+    0.705
+   ]
+  },
+  "pad.RL": {
+   "parent": "lower.RL",
+   "head": [
+    -0.985,
+    1.468,
+    0.04
+   ]
+  },
+  "hip_yaw.RR": {
+   "parent": "pelvis",
+   "head": [
+    -0.38,
+    -0.17,
+    1.1
+   ]
+  },
+  "thigh.RR": {
+   "parent": "hip_yaw.RR",
+   "head": [
+    -0.405,
+    -0.224,
+    1.1
+   ]
+  },
+  "shin.RR": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.745,
+    -0.953,
+    1.295
+   ]
+  },
+  "lower.RR": {
+   "parent": "shin.RR",
+   "head": [
+    -0.707,
+    -0.871,
+    0.705
+   ]
+  },
+  "pad.RR": {
+   "parent": "lower.RR",
+   "head": [
+    -0.985,
+    -1.468,
+    0.04
+   ]
+  },
+  "wh_aerial_out_L_1": {
+   "parent": "ring_pan.L",
+   "head": [
+    -0.414,
+    0.745,
+    2.436
+   ]
+  },
+  "wh_aerial_out_L_2": {
+   "parent": "wh_aerial_out_L_1",
+   "head": [
+    -0.414,
+    0.903,
+    2.615
+   ]
+  },
+  "wh_aerial_out_L_3": {
+   "parent": "wh_aerial_out_L_2",
+   "head": [
+    -0.414,
+    1.061,
+    2.794
+   ]
+  },
+  "wh_aerial_out_L_4": {
+   "parent": "wh_aerial_out_L_3",
+   "head": [
+    -0.414,
+    1.219,
+    2.973
+   ]
+  },
+  "wh_aerial_out_L_5": {
+   "parent": "wh_aerial_out_L_4",
+   "head": [
+    -0.414,
+    1.377,
+    3.151
+   ]
+  },
+  "wh_aerial_out_R_1": {
+   "parent": "ring_pan.R",
+   "head": [
+    -0.414,
+    -0.745,
+    2.436
+   ]
+  },
+  "wh_aerial_out_R_2": {
+   "parent": "wh_aerial_out_R_1",
+   "head": [
+    -0.414,
+    -0.903,
+    2.615
+   ]
+  },
+  "wh_aerial_out_R_3": {
+   "parent": "wh_aerial_out_R_2",
+   "head": [
+    -0.414,
+    -1.061,
+    2.794
+   ]
+  },
+  "wh_aerial_out_R_4": {
+   "parent": "wh_aerial_out_R_3",
+   "head": [
+    -0.414,
+    -1.219,
+    2.973
+   ]
+  },
+  "wh_aerial_out_R_5": {
+   "parent": "wh_aerial_out_R_4",
+   "head": [
+    -0.414,
+    -1.377,
+    3.151
+   ]
+  },
+  "wh_aerial_mid_1_1": {
+   "parent": "body",
+   "head": [
+    0.14,
+    0.01,
+    2.209
+   ]
+  },
+  "wh_aerial_mid_1_2": {
+   "parent": "wh_aerial_mid_1_1",
+   "head": [
+    0.057,
+    -0.102,
+    2.357
+   ]
+  },
+  "wh_aerial_mid_1_3": {
+   "parent": "wh_aerial_mid_1_2",
+   "head": [
+    -0.025,
+    -0.214,
+    2.504
+   ]
+  },
+  "wh_aerial_mid_1_4": {
+   "parent": "wh_aerial_mid_1_3",
+   "head": [
+    -0.108,
+    -0.327,
+    2.652
+   ]
+  },
+  "wh_aerial_mid_2_1": {
+   "parent": "body",
+   "head": [
+    0.14,
+    0.209,
+    2.209
+   ]
+  },
+  "wh_aerial_mid_2_2": {
+   "parent": "wh_aerial_mid_2_1",
+   "head": [
+    0.057,
+    0.097,
+    2.357
+   ]
+  },
+  "wh_aerial_mid_2_3": {
+   "parent": "wh_aerial_mid_2_2",
+   "head": [
+    -0.025,
+    -0.015,
+    2.504
+   ]
+  },
+  "wh_aerial_mid_2_4": {
+   "parent": "wh_aerial_mid_2_3",
+   "head": [
+    -0.108,
+    -0.128,
+    2.652
+   ]
+  },
+  "wh_tail_1_1": {
+   "parent": "pelvis",
+   "head": [
+    0.17,
+    -0.045,
+    1.0
+   ]
+  },
+  "wh_tail_1_2": {
+   "parent": "wh_tail_1_1",
+   "head": [
+    0.17,
+    -0.045,
+    0.886
+   ]
+  },
+  "wh_tail_1_3": {
+   "parent": "wh_tail_1_2",
+   "head": [
+    0.17,
+    -0.045,
+    0.773
+   ]
+  },
+  "wh_tail_1_4": {
+   "parent": "wh_tail_1_3",
+   "head": [
+    0.17,
+    -0.045,
+    0.659
+   ]
+  },
+  "wh_tail_1_5": {
+   "parent": "wh_tail_1_4",
+   "head": [
+    0.17,
+    -0.045,
+    0.545
+   ]
+  },
+  "wh_tail_1_6": {
+   "parent": "wh_tail_1_5",
+   "head": [
+    0.17,
+    -0.045,
+    0.432
+   ]
+  },
+  "wh_tail_2_1": {
+   "parent": "pelvis",
+   "head": [
+    0.17,
+    0.045,
+    1.0
+   ]
+  },
+  "wh_tail_2_2": {
+   "parent": "wh_tail_2_1",
+   "head": [
+    0.17,
+    0.045,
+    0.886
+   ]
+  },
+  "wh_tail_2_3": {
+   "parent": "wh_tail_2_2",
+   "head": [
+    0.17,
+    0.045,
+    0.773
+   ]
+  },
+  "wh_tail_2_4": {
+   "parent": "wh_tail_2_3",
+   "head": [
+    0.17,
+    0.045,
+    0.659
+   ]
+  },
+  "wh_tail_2_5": {
+   "parent": "wh_tail_2_4",
+   "head": [
+    0.17,
+    0.045,
+    0.545
+   ]
+  },
+  "wh_tail_2_6": {
+   "parent": "wh_tail_2_5",
+   "head": [
+    0.17,
+    0.045,
+    0.432
+   ]
+  },
+  "wh_hose_FL_1_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.591,
+    0.381,
+    0.91
+   ]
+  },
+  "wh_hose_FL_1_2": {
+   "parent": "wh_hose_FL_1_1",
+   "head": [
+    0.591,
+    0.381,
+    0.863
+   ]
+  },
+  "wh_hose_FL_1_3": {
+   "parent": "wh_hose_FL_1_2",
+   "head": [
+    0.591,
+    0.381,
+    0.817
+   ]
+  },
+  "wh_hose_FL_2_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.629,
+    0.462,
+    0.91
+   ]
+  },
+  "wh_hose_FL_2_2": {
+   "parent": "wh_hose_FL_2_1",
+   "head": [
+    0.629,
+    0.462,
+    0.857
+   ]
+  },
+  "wh_hose_FL_2_3": {
+   "parent": "wh_hose_FL_2_2",
+   "head": [
+    0.629,
+    0.462,
+    0.803
+   ]
+  },
+  "wh_hose_FL_3_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.667,
+    0.544,
+    0.91
+   ]
+  },
+  "wh_hose_FL_3_2": {
+   "parent": "wh_hose_FL_3_1",
+   "head": [
+    0.667,
+    0.544,
+    0.87
+   ]
+  },
+  "wh_hose_FL_3_3": {
+   "parent": "wh_hose_FL_3_2",
+   "head": [
+    0.667,
+    0.544,
+    0.83
+   ]
+  },
+  "wh_hose_FR_1_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.406,
+    -0.467,
+    0.91
+   ]
+  },
+  "wh_hose_FR_1_2": {
+   "parent": "wh_hose_FR_1_1",
+   "head": [
+    0.406,
+    -0.467,
+    0.863
+   ]
+  },
+  "wh_hose_FR_1_3": {
+   "parent": "wh_hose_FR_1_2",
+   "head": [
+    0.406,
+    -0.467,
+    0.817
+   ]
+  },
+  "wh_hose_FR_2_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.444,
+    -0.548,
+    0.91
+   ]
+  },
+  "wh_hose_FR_2_2": {
+   "parent": "wh_hose_FR_2_1",
+   "head": [
+    0.444,
+    -0.548,
+    0.857
+   ]
+  },
+  "wh_hose_FR_2_3": {
+   "parent": "wh_hose_FR_2_2",
+   "head": [
+    0.444,
+    -0.548,
+    0.803
+   ]
+  },
+  "wh_hose_FR_3_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.482,
+    -0.63,
+    0.91
+   ]
+  },
+  "wh_hose_FR_3_2": {
+   "parent": "wh_hose_FR_3_1",
+   "head": [
+    0.482,
+    -0.63,
+    0.87
+   ]
+  },
+  "wh_hose_FR_3_3": {
+   "parent": "wh_hose_FR_3_2",
+   "head": [
+    0.482,
+    -0.63,
+    0.83
+   ]
+  },
+  "wh_hose_RL_1_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.406,
+    0.467,
+    0.91
+   ]
+  },
+  "wh_hose_RL_1_2": {
+   "parent": "wh_hose_RL_1_1",
+   "head": [
+    -0.406,
+    0.467,
+    0.863
+   ]
+  },
+  "wh_hose_RL_1_3": {
+   "parent": "wh_hose_RL_1_2",
+   "head": [
+    -0.406,
+    0.467,
+    0.817
+   ]
+  },
+  "wh_hose_RL_2_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.444,
+    0.548,
+    0.91
+   ]
+  },
+  "wh_hose_RL_2_2": {
+   "parent": "wh_hose_RL_2_1",
+   "head": [
+    -0.444,
+    0.548,
+    0.857
+   ]
+  },
+  "wh_hose_RL_2_3": {
+   "parent": "wh_hose_RL_2_2",
+   "head": [
+    -0.444,
+    0.548,
+    0.803
+   ]
+  },
+  "wh_hose_RL_3_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.482,
+    0.63,
+    0.91
+   ]
+  },
+  "wh_hose_RL_3_2": {
+   "parent": "wh_hose_RL_3_1",
+   "head": [
+    -0.482,
+    0.63,
+    0.87
+   ]
+  },
+  "wh_hose_RL_3_3": {
+   "parent": "wh_hose_RL_3_2",
+   "head": [
+    -0.482,
+    0.63,
+    0.83
+   ]
+  },
+  "wh_hose_RR_1_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.591,
+    -0.381,
+    0.91
+   ]
+  },
+  "wh_hose_RR_1_2": {
+   "parent": "wh_hose_RR_1_1",
+   "head": [
+    -0.591,
+    -0.381,
+    0.863
+   ]
+  },
+  "wh_hose_RR_1_3": {
+   "parent": "wh_hose_RR_1_2",
+   "head": [
+    -0.591,
+    -0.381,
+    0.817
+   ]
+  },
+  "wh_hose_RR_2_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.629,
+    -0.462,
+    0.91
+   ]
+  },
+  "wh_hose_RR_2_2": {
+   "parent": "wh_hose_RR_2_1",
+   "head": [
+    -0.629,
+    -0.462,
+    0.857
+   ]
+  },
+  "wh_hose_RR_2_3": {
+   "parent": "wh_hose_RR_2_2",
+   "head": [
+    -0.629,
+    -0.462,
+    0.803
+   ]
+  },
+  "wh_hose_RR_3_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.667,
+    -0.544,
+    0.91
+   ]
+  },
+  "wh_hose_RR_3_2": {
+   "parent": "wh_hose_RR_3_1",
+   "head": [
+    -0.667,
+    -0.544,
+    0.87
+   ]
+  },
+  "wh_hose_RR_3_3": {
+   "parent": "wh_hose_RR_3_2",
+   "head": [
+    -0.667,
+    -0.544,
+    0.83
+   ]
+  },
+  "cyl_lift_a.FL": {
+   "parent": "hip_yaw.FL",
+   "head": [
+    0.401,
+    0.215,
+    0.4
+   ]
+  },
+  "cyl_lift_b.FL": {
+   "parent": "thigh.FL",
+   "head": [
+    0.481,
+    0.388,
+    0.86
+   ]
+  },
+  "cyl_knee_a.FL": {
+   "parent": "thigh.FL",
+   "head": [
+    0.549,
+    0.533,
+    1.27
+   ]
+  },
+  "cyl_knee_b.FL": {
+   "parent": "shin.FL",
+   "head": [
+    0.737,
+    0.935,
+    1.455
+   ]
+  },
+  "cyl_ank_a.FL": {
+   "parent": "shin.FL",
+   "head": [
+    0.873,
+    1.009,
+    1.195
+   ]
+  },
+  "cyl_ank_b.FL": {
+   "parent": "lower.FL",
+   "head": [
+    0.87,
+    1.004,
+    0.675
+   ]
+  },
+  "cyl_lift_a.FR": {
+   "parent": "hip_yaw.FR",
+   "head": [
+    0.401,
+    -0.215,
+    0.4
+   ]
+  },
+  "cyl_lift_b.FR": {
+   "parent": "thigh.FR",
+   "head": [
+    0.481,
+    -0.388,
+    0.86
+   ]
+  },
+  "cyl_knee_a.FR": {
+   "parent": "thigh.FR",
+   "head": [
+    0.549,
+    -0.533,
+    1.27
+   ]
+  },
+  "cyl_knee_b.FR": {
+   "parent": "shin.FR",
+   "head": [
+    0.737,
+    -0.935,
+    1.455
+   ]
+  },
+  "cyl_ank_a.FR": {
+   "parent": "shin.FR",
+   "head": [
+    0.706,
+    -1.087,
+    1.195
+   ]
+  },
+  "cyl_ank_b.FR": {
+   "parent": "lower.FR",
+   "head": [
+    0.704,
+    -1.082,
+    0.675
+   ]
+  },
+  "cyl_lift_a.RL": {
+   "parent": "hip_yaw.RL",
+   "head": [
+    -0.401,
+    0.215,
+    0.4
+   ]
+  },
+  "cyl_lift_b.RL": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.481,
+    0.388,
+    0.86
+   ]
+  },
+  "cyl_knee_a.RL": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.549,
+    0.533,
+    1.27
+   ]
+  },
+  "cyl_knee_b.RL": {
+   "parent": "shin.RL",
+   "head": [
+    -0.737,
+    0.935,
+    1.455
+   ]
+  },
+  "cyl_ank_a.RL": {
+   "parent": "shin.RL",
+   "head": [
+    -0.706,
+    1.087,
+    1.195
+   ]
+  },
+  "cyl_ank_b.RL": {
+   "parent": "lower.RL",
+   "head": [
+    -0.704,
+    1.082,
+    0.675
+   ]
+  },
+  "cyl_lift_a.RR": {
+   "parent": "hip_yaw.RR",
+   "head": [
+    -0.401,
+    -0.215,
+    0.4
+   ]
+  },
+  "cyl_lift_b.RR": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.481,
+    -0.388,
+    0.86
+   ]
+  },
+  "cyl_knee_a.RR": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.549,
+    -0.533,
+    1.27
+   ]
+  },
+  "cyl_knee_b.RR": {
+   "parent": "shin.RR",
+   "head": [
+    -0.737,
+    -0.935,
+    1.455
+   ]
+  },
+  "cyl_ank_a.RR": {
+   "parent": "shin.RR",
+   "head": [
+    -0.873,
+    -1.009,
+    1.195
+   ]
+  },
+  "cyl_ank_b.RR": {
+   "parent": "lower.RR",
+   "head": [
+    -0.87,
+    -1.004,
+    0.675
+   ]
+  },
+  "cyl_claw_a.L": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.4,
+    0.42,
+    2.096
+   ]
+  },
+  "cyl_claw_b.L": {
+   "parent": "claw_raise.L",
+   "head": [
+    0.4,
+    0.737,
+    2.096
+   ]
+  },
+  "cyl_pinc_a.L": {
+   "parent": "claw_twist.L",
+   "head": [
+    0.3,
+    0.9,
+    1.676
+   ]
+  },
+  "cyl_pinc_b.L": {
+   "parent": "pincer.L",
+   "head": [
+    -0.013,
+    0.9,
+    2.018
+   ]
+  },
+  "cyl_claw_a.R": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.4,
+    -0.42,
+    2.096
+   ]
+  },
+  "cyl_claw_b.R": {
+   "parent": "claw_raise.R",
+   "head": [
+    0.4,
+    -0.737,
+    2.096
+   ]
+  },
+  "cyl_pinc_a.R": {
+   "parent": "claw_twist.R",
+   "head": [
+    0.3,
+    -0.9,
+    1.676
+   ]
+  },
+  "cyl_pinc_b.R": {
+   "parent": "pincer.R",
+   "head": [
+    -0.013,
+    -0.9,
+    2.018
+   ]
+  },
+  "cyl_mast_a": {
+   "parent": "body",
+   "head": [
+    -0.67,
+    0.0,
+    2.31
+   ]
+  },
+  "cyl_mast_b": {
+   "parent": "mast",
+   "head": [
+    -0.427,
+    0.0,
+    2.427
+   ]
+  },
+  "cyl_louvre_a": {
+   "parent": "body",
+   "head": [
+    -0.752,
+    -0.215,
+    2.082
+   ]
+  },
+  "cyl_louvre_b": {
+   "parent": "louvre_2",
+   "head": [
+    -0.815,
+    -0.215,
+    1.837
+   ]
+  },
+  "cyl_louvre_tie_a": {
+   "parent": "louvre_0",
+   "head": [
+    -0.805,
+    0.215,
+    1.725
+   ]
+  },
+  "cyl_louvre_tie_b": {
+   "parent": "louvre_4",
+   "head": [
+    -0.805,
+    0.215,
+    1.949
+   ]
+  },
+  "cyl_rack_a.L": {
+   "parent": "body",
+   "head": [
+    -0.88,
+    0.45,
+    1.63
+   ]
+  },
+  "cyl_rack_b.L": {
+   "parent": "rack.L",
+   "head": [
+    -1.72,
+    0.45,
+    1.715
+   ]
+  },
+  "cyl_rack_a.R": {
+   "parent": "body",
+   "head": [
+    -0.88,
+    -0.45,
+    1.63
+   ]
+  },
+  "cyl_rack_b.R": {
+   "parent": "rack.R",
+   "head": [
+    -1.72,
+    -0.45,
+    1.715
+   ]
+  },
+  "cyl_chin_a": {
+   "parent": "body",
+   "head": [
+    0.19,
+    0.0,
+    1.57
+   ]
+  },
+  "cyl_chin_b": {
+   "parent": "chin",
+   "head": [
+    0.245,
+    0.0,
+    1.4
+   ]
+  },
+  "ln_ring_feed_L_1": {
+   "parent": "body",
+   "head": [
+    -0.665,
+    0.56,
+    2.171
+   ]
+  },
+  "ln_ring_feed_L_2": {
+   "parent": "body",
+   "head": [
+    -0.72,
+    0.602,
+    2.217
+   ]
+  },
+  "ln_ring_feed_L_3": {
+   "parent": "body",
+   "head": [
+    -0.755,
+    0.665,
+    2.258
+   ]
+  },
+  "ln_ring_feed_L_4": {
+   "parent": "body",
+   "head": [
+    -0.727,
+    0.729,
+    2.295
+   ]
+  },
+  "ln_ring_sense_L_1": {
+   "parent": "body",
+   "head": [
+    -0.396,
+    0.504,
+    2.238
+   ]
+  },
+  "ln_ring_sense_L_2": {
+   "parent": "body",
+   "head": [
+    -0.412,
+    0.526,
+    2.277
+   ]
+  },
+  "ln_ring_sense_L_3": {
+   "parent": "body",
+   "head": [
+    -0.42,
+    0.582,
+    2.282
+   ]
+  },
+  "ln_ring_sense_L_4": {
+   "parent": "body",
+   "head": [
+    -0.423,
+    0.638,
+    2.291
+   ]
+  },
+  "ln_claw_hose_1_L_1": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.56,
+    2.097
+   ]
+  },
+  "ln_claw_hose_1_L_2": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.568,
+    2.038
+   ]
+  },
+  "ln_claw_hose_1_L_3": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.62,
+    2.021
+   ]
+  },
+  "ln_claw_hose_1_L_4": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.679,
+    2.026
+   ]
+  },
+  "ln_claw_hose_2_L_1": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.56,
+    2.097
+   ]
+  },
+  "ln_claw_hose_2_L_2": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.568,
+    2.038
+   ]
+  },
+  "ln_claw_hose_2_L_3": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.62,
+    2.021
+   ]
+  },
+  "ln_claw_hose_2_L_4": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.679,
+    2.026
+   ]
+  },
+  "ln_head_cable_L_1": {
+   "parent": "body",
+   "head": [
+    0.309,
+    0.055,
+    1.677
+   ]
+  },
+  "ln_head_cable_L_2": {
+   "parent": "body",
+   "head": [
+    0.367,
+    0.055,
+    1.666
+   ]
+  },
+  "ln_head_cable_L_3": {
+   "parent": "body",
+   "head": [
+    0.332,
+    0.055,
+    1.674
+   ]
+  },
+  "ln_head_cable_L_4": {
+   "parent": "body",
+   "head": [
+    0.389,
+    0.055,
+    1.687
+   ]
+  },
+  "ln_ring_feed_R_1": {
+   "parent": "body",
+   "head": [
+    -0.665,
+    -0.56,
+    2.171
+   ]
+  },
+  "ln_ring_feed_R_2": {
+   "parent": "body",
+   "head": [
+    -0.72,
+    -0.602,
+    2.217
+   ]
+  },
+  "ln_ring_feed_R_3": {
+   "parent": "body",
+   "head": [
+    -0.755,
+    -0.665,
+    2.258
+   ]
+  },
+  "ln_ring_feed_R_4": {
+   "parent": "body",
+   "head": [
+    -0.727,
+    -0.729,
+    2.295
+   ]
+  },
+  "ln_ring_sense_R_1": {
+   "parent": "body",
+   "head": [
+    -0.396,
+    -0.504,
+    2.238
+   ]
+  },
+  "ln_ring_sense_R_2": {
+   "parent": "body",
+   "head": [
+    -0.412,
+    -0.526,
+    2.277
+   ]
+  },
+  "ln_ring_sense_R_3": {
+   "parent": "body",
+   "head": [
+    -0.42,
+    -0.582,
+    2.282
+   ]
+  },
+  "ln_ring_sense_R_4": {
+   "parent": "body",
+   "head": [
+    -0.423,
+    -0.638,
+    2.291
+   ]
+  },
+  "ln_claw_hose_1_R_1": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.56,
+    2.097
+   ]
+  },
+  "ln_claw_hose_1_R_2": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.568,
+    2.038
+   ]
+  },
+  "ln_claw_hose_1_R_3": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.62,
+    2.021
+   ]
+  },
+  "ln_claw_hose_1_R_4": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.679,
+    2.026
+   ]
+  },
+  "ln_claw_hose_2_R_1": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.56,
+    2.097
+   ]
+  },
+  "ln_claw_hose_2_R_2": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.568,
+    2.038
+   ]
+  },
+  "ln_claw_hose_2_R_3": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.62,
+    2.021
+   ]
+  },
+  "ln_claw_hose_2_R_4": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.679,
+    2.026
+   ]
+  },
+  "ln_head_cable_R_1": {
+   "parent": "body",
+   "head": [
+    0.309,
+    -0.055,
+    1.677
+   ]
+  },
+  "ln_head_cable_R_2": {
+   "parent": "body",
+   "head": [
+    0.367,
+    -0.055,
+    1.666
+   ]
+  },
+  "ln_head_cable_R_3": {
+   "parent": "body",
+   "head": [
+    0.332,
+    -0.055,
+    1.674
+   ]
+  },
+  "ln_head_cable_R_4": {
+   "parent": "body",
+   "head": [
+    0.389,
+    -0.055,
+    1.687
+   ]
+  },
+  "ln_hip_hose_1_FL_1": {
+   "parent": "pelvis",
+   "head": [
+    0.131,
+    0.183,
+    0.996
+   ]
+  },
+  "ln_hip_hose_1_FL_2": {
+   "parent": "pelvis",
+   "head": [
+    0.166,
+    0.301,
+    0.965
+   ]
+  },
+  "ln_hip_hose_1_FL_3": {
+   "parent": "pelvis",
+   "head": [
+    0.227,
+    0.411,
+    0.967
+   ]
+  },
+  "ln_hip_hose_1_FL_4": {
+   "parent": "pelvis",
+   "head": [
+    0.319,
+    0.486,
+    1.006
+   ]
+  },
+  "ln_hip_hose_2_FL_1": {
+   "parent": "pelvis",
+   "head": [
+    0.067,
+    0.206,
+    0.981
+   ]
+  },
+  "ln_hip_hose_2_FL_2": {
+   "parent": "pelvis",
+   "head": [
+    0.118,
+    0.346,
+    0.942
+   ]
+  },
+  "ln_hip_hose_2_FL_3": {
+   "parent": "pelvis",
+   "head": [
+    0.203,
+    0.474,
+    0.946
+   ]
+  },
+  "ln_hip_hose_2_FL_4": {
+   "parent": "pelvis",
+   "head": [
+    0.324,
+    0.554,
+    0.993
+   ]
+  },
+  "ln_knee_hose_FL_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.803,
+    0.675,
+    1.256
+   ]
+  },
+  "ln_knee_hose_FL_2": {
+   "parent": "thigh.FL",
+   "head": [
+    0.876,
+    0.713,
+    1.228
+   ]
+  },
+  "ln_knee_hose_FL_3": {
+   "parent": "thigh.FL",
+   "head": [
+    0.931,
+    0.767,
+    1.187
+   ]
+  },
+  "ln_knee_hose_FL_4": {
+   "parent": "thigh.FL",
+   "head": [
+    0.959,
+    0.833,
+    1.139
+   ]
+  },
+  "ln_ank_cable_FL_1": {
+   "parent": "shin.FL",
+   "head": [
+    0.941,
+    0.788,
+    0.799
+   ]
+  },
+  "ln_ank_cable_FL_2": {
+   "parent": "shin.FL",
+   "head": [
+    0.964,
+    0.812,
+    0.701
+   ]
+  },
+  "ln_ank_cable_FL_3": {
+   "parent": "shin.FL",
+   "head": [
+    0.954,
+    0.855,
+    0.607
+   ]
+  },
+  "ln_ank_cable_FL_4": {
+   "parent": "shin.FL",
+   "head": [
+    0.914,
+    0.91,
+    0.53
+   ]
+  },
+  "ln_hip_hose_1_FR_1": {
+   "parent": "pelvis",
+   "head": [
+    0.131,
+    -0.183,
+    0.996
+   ]
+  },
+  "ln_hip_hose_1_FR_2": {
+   "parent": "pelvis",
+   "head": [
+    0.166,
+    -0.301,
+    0.965
+   ]
+  },
+  "ln_hip_hose_1_FR_3": {
+   "parent": "pelvis",
+   "head": [
+    0.227,
+    -0.411,
+    0.967
+   ]
+  },
+  "ln_hip_hose_1_FR_4": {
+   "parent": "pelvis",
+   "head": [
+    0.319,
+    -0.486,
+    1.006
+   ]
+  },
+  "ln_hip_hose_2_FR_1": {
+   "parent": "pelvis",
+   "head": [
+    0.067,
+    -0.206,
+    0.981
+   ]
+  },
+  "ln_hip_hose_2_FR_2": {
+   "parent": "pelvis",
+   "head": [
+    0.118,
+    -0.346,
+    0.942
+   ]
+  },
+  "ln_hip_hose_2_FR_3": {
+   "parent": "pelvis",
+   "head": [
+    0.203,
+    -0.474,
+    0.946
+   ]
+  },
+  "ln_hip_hose_2_FR_4": {
+   "parent": "pelvis",
+   "head": [
+    0.324,
+    -0.554,
+    0.993
+   ]
+  },
+  "ln_knee_hose_FR_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.803,
+    -0.675,
+    1.256
+   ]
+  },
+  "ln_knee_hose_FR_2": {
+   "parent": "thigh.FR",
+   "head": [
+    0.876,
+    -0.713,
+    1.228
+   ]
+  },
+  "ln_knee_hose_FR_3": {
+   "parent": "thigh.FR",
+   "head": [
+    0.931,
+    -0.767,
+    1.187
+   ]
+  },
+  "ln_knee_hose_FR_4": {
+   "parent": "thigh.FR",
+   "head": [
+    0.959,
+    -0.833,
+    1.139
+   ]
+  },
+  "ln_ank_cable_FR_1": {
+   "parent": "shin.FR",
+   "head": [
+    0.941,
+    -0.788,
+    0.799
+   ]
+  },
+  "ln_ank_cable_FR_2": {
+   "parent": "shin.FR",
+   "head": [
+    0.964,
+    -0.812,
+    0.701
+   ]
+  },
+  "ln_ank_cable_FR_3": {
+   "parent": "shin.FR",
+   "head": [
+    0.954,
+    -0.855,
+    0.607
+   ]
+  },
+  "ln_ank_cable_FR_4": {
+   "parent": "shin.FR",
+   "head": [
+    0.914,
+    -0.91,
+    0.53
+   ]
+  },
+  "ln_hip_hose_1_RL_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.131,
+    0.183,
+    0.996
+   ]
+  },
+  "ln_hip_hose_1_RL_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.166,
+    0.301,
+    0.965
+   ]
+  },
+  "ln_hip_hose_1_RL_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.227,
+    0.411,
+    0.967
+   ]
+  },
+  "ln_hip_hose_1_RL_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.319,
+    0.486,
+    1.006
+   ]
+  },
+  "ln_hip_hose_2_RL_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.067,
+    0.206,
+    0.981
+   ]
+  },
+  "ln_hip_hose_2_RL_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.118,
+    0.346,
+    0.942
+   ]
+  },
+  "ln_hip_hose_2_RL_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.203,
+    0.474,
+    0.946
+   ]
+  },
+  "ln_hip_hose_2_RL_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.324,
+    0.554,
+    0.993
+   ]
+  },
+  "ln_knee_hose_RL_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.803,
+    0.675,
+    1.256
+   ]
+  },
+  "ln_knee_hose_RL_2": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.876,
+    0.713,
+    1.228
+   ]
+  },
+  "ln_knee_hose_RL_3": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.931,
+    0.767,
+    1.187
+   ]
+  },
+  "ln_knee_hose_RL_4": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.959,
+    0.833,
+    1.139
+   ]
+  },
+  "ln_ank_cable_RL_1": {
+   "parent": "shin.RL",
+   "head": [
+    -0.941,
+    0.788,
+    0.799
+   ]
+  },
+  "ln_ank_cable_RL_2": {
+   "parent": "shin.RL",
+   "head": [
+    -0.964,
+    0.812,
+    0.701
+   ]
+  },
+  "ln_ank_cable_RL_3": {
+   "parent": "shin.RL",
+   "head": [
+    -0.954,
+    0.855,
+    0.607
+   ]
+  },
+  "ln_ank_cable_RL_4": {
+   "parent": "shin.RL",
+   "head": [
+    -0.914,
+    0.91,
+    0.53
+   ]
+  },
+  "ln_hip_hose_1_RR_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.131,
+    -0.183,
+    0.996
+   ]
+  },
+  "ln_hip_hose_1_RR_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.166,
+    -0.301,
+    0.965
+   ]
+  },
+  "ln_hip_hose_1_RR_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.227,
+    -0.411,
+    0.967
+   ]
+  },
+  "ln_hip_hose_1_RR_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.319,
+    -0.486,
+    1.006
+   ]
+  },
+  "ln_hip_hose_2_RR_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.067,
+    -0.206,
+    0.981
+   ]
+  },
+  "ln_hip_hose_2_RR_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.118,
+    -0.346,
+    0.942
+   ]
+  },
+  "ln_hip_hose_2_RR_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.203,
+    -0.474,
+    0.946
+   ]
+  },
+  "ln_hip_hose_2_RR_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.324,
+    -0.554,
+    0.993
+   ]
+  },
+  "ln_knee_hose_RR_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.803,
+    -0.675,
+    1.256
+   ]
+  },
+  "ln_knee_hose_RR_2": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.876,
+    -0.713,
+    1.228
+   ]
+  },
+  "ln_knee_hose_RR_3": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.931,
+    -0.767,
+    1.187
+   ]
+  },
+  "ln_knee_hose_RR_4": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.959,
+    -0.833,
+    1.139
+   ]
+  },
+  "ln_ank_cable_RR_1": {
+   "parent": "shin.RR",
+   "head": [
+    -0.941,
+    -0.788,
+    0.799
+   ]
+  },
+  "ln_ank_cable_RR_2": {
+   "parent": "shin.RR",
+   "head": [
+    -0.964,
+    -0.812,
+    0.701
+   ]
+  },
+  "ln_ank_cable_RR_3": {
+   "parent": "shin.RR",
+   "head": [
+    -0.954,
+    -0.855,
+    0.607
+   ]
+  },
+  "ln_ank_cable_RR_4": {
+   "parent": "shin.RR",
+   "head": [
+    -0.914,
+    -0.91,
+    0.53
+   ]
+  },
+  "ln_rack_hose_L_1": {
+   "parent": "body",
+   "head": [
+    -1.8,
+    0.307,
+    1.92
+   ]
+  },
+  "ln_rack_hose_L_2": {
+   "parent": "body",
+   "head": [
+    -1.801,
+    0.307,
+    1.88
+   ]
+  },
+  "ln_rack_hose_L_3": {
+   "parent": "body",
+   "head": [
+    -1.809,
+    0.307,
+    1.88
+   ]
+  },
+  "ln_rack_hose_L_4": {
+   "parent": "body",
+   "head": [
+    -1.81,
+    0.307,
+    1.84
+   ]
+  },
+  "ln_rack_hose_R_1": {
+   "parent": "body",
+   "head": [
+    -1.8,
+    -0.307,
+    1.92
+   ]
+  },
+  "ln_rack_hose_R_2": {
+   "parent": "body",
+   "head": [
+    -1.801,
+    -0.307,
+    1.88
+   ]
+  },
+  "ln_rack_hose_R_3": {
+   "parent": "body",
+   "head": [
+    -1.809,
+    -0.307,
+    1.88
+   ]
+  },
+  "ln_rack_hose_R_4": {
+   "parent": "body",
+   "head": [
+    -1.81,
+    -0.307,
+    1.84
+   ]
+  },
+  "ln_mast_cable_1": {
+   "parent": "body",
+   "head": [
+    -0.349,
+    0.122,
+    2.356
+   ]
+  },
+  "ln_mast_cable_2": {
+   "parent": "body",
+   "head": [
+    -0.41,
+    0.133,
+    2.377
+   ]
+  },
+  "ln_mast_cable_3": {
+   "parent": "body",
+   "head": [
+    -0.476,
+    0.136,
+    2.38
+   ]
+  },
+  "ln_mast_cable_4": {
+   "parent": "body",
+   "head": [
+    -0.539,
+    0.12,
+    2.375
+   ]
+  },
+  "ln_waist_line_1_1": {
+   "parent": "pelvis",
+   "head": [
+    0.1,
+    0.07,
+    1.313
+   ]
+  },
+  "ln_waist_line_1_2": {
+   "parent": "pelvis",
+   "head": [
+    0.103,
+    0.072,
+    1.406
+   ]
+  },
+  "ln_waist_line_1_3": {
+   "parent": "pelvis",
+   "head": [
+    0.127,
+    0.089,
+    1.454
+   ]
+  },
+  "ln_waist_line_1_4": {
+   "parent": "pelvis",
+   "head": [
+    0.13,
+    0.091,
+    1.547
+   ]
+  },
+  "ln_waist_line_2_1": {
+   "parent": "pelvis",
+   "head": [
+    0.1,
+    -0.07,
+    1.313
+   ]
+  },
+  "ln_waist_line_2_2": {
+   "parent": "pelvis",
+   "head": [
+    0.103,
+    -0.072,
+    1.406
+   ]
+  },
+  "ln_waist_line_2_3": {
+   "parent": "pelvis",
+   "head": [
+    0.127,
+    -0.089,
+    1.454
+   ]
+  },
+  "ln_waist_line_2_4": {
+   "parent": "pelvis",
+   "head": [
+    0.13,
+    -0.091,
+    1.547
+   ]
+  },
+  "ln_waist_line_3_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.1,
+    0.0,
+    1.313
+   ]
+  },
+  "ln_waist_line_3_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.103,
+    0.0,
+    1.405
+   ]
+  },
+  "ln_waist_line_3_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.127,
+    0.0,
+    1.455
+   ]
+  },
+  "ln_waist_line_3_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.13,
+    0.0,
+    1.547
+   ]
+  }
+ },
+ "part_list": [
+  {
+   "name": "Carapace",
+   "bone": "body",
+   "tris": 7066,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "TopBox",
+   "bone": "body",
+   "tris": 1008,
+   "materials": [
+    "M_Black",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Core",
+   "bone": "body",
+   "tris": 7488,
+   "materials": [
+    "M_Dark",
+    "M_Frame",
+    "M_Brass",
+    "M_Black"
+   ]
+  },
+  {
+   "name": "Pelvis",
+   "bone": "pelvis",
+   "tris": 1224,
+   "materials": [
+    "M_Frame",
+    "M_Dark",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Pin_waist",
+   "bone": "body",
+   "tris": 60,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Chin",
+   "bone": "chin",
+   "tris": 2540,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_chin",
+   "bone": "chin",
+   "tris": 72,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Visor",
+   "bone": "head_tilt",
+   "tris": 316,
+   "materials": [
+    "M_Black",
+    "M_Eye",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_tilt",
+   "bone": "head_tilt",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "VisorYoke",
+   "bone": "head_pan",
+   "tris": 132,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_headpan",
+   "bone": "head_pan",
+   "tris": 36,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Pin_fan",
+   "bone": "fan",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Fan",
+   "bone": "fan",
+   "tris": 202,
+   "materials": [
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Stubs_L",
+   "bone": "stubs.L",
+   "tris": 462,
+   "materials": [
+    "M_Frame",
+    "M_Dark",
+    "M_Glass"
+   ]
+  },
+  {
+   "name": "Stubs_R",
+   "bone": "stubs.R",
+   "tris": 462,
+   "materials": [
+    "M_Frame",
+    "M_Dark",
+    "M_Glass"
+   ]
+  },
+  {
+   "name": "Ring_L",
+   "bone": "ring_roll.L",
+   "tris": 8508,
+   "materials": [
+    "M_Frame",
+    "M_Ivory",
+    "M_Brass",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Pin_roll_L",
+   "bone": "ring_roll.L",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "RingTurret_L",
+   "bone": "ring_pan.L",
+   "tris": 1144,
+   "materials": [
+    "M_Frame",
+    "M_Ivory",
+    "M_Glass"
+   ]
+  },
+  {
+   "name": "Pin_pan_L",
+   "bone": "ring_pan.L",
+   "tris": 52,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Ring_R",
+   "bone": "ring_roll.R",
+   "tris": 8508,
+   "materials": [
+    "M_Frame",
+    "M_Ivory",
+    "M_Brass",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Pin_roll_R",
+   "bone": "ring_roll.R",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "RingTurret_R",
+   "bone": "ring_pan.R",
+   "tris": 1144,
+   "materials": [
+    "M_Frame",
+    "M_Ivory",
+    "M_Glass"
+   ]
+  },
+  {
+   "name": "Pin_pan_R",
+   "bone": "ring_pan.R",
+   "tris": 52,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawBlade_L",
+   "bone": "claw_twist.L",
+   "tris": 3260,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Black"
+   ]
+  },
+  {
+   "name": "Pin_twist_L",
+   "bone": "claw_twist.L",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawFinger_L",
+   "bone": "pincer.L",
+   "tris": 2880,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_pinc_L",
+   "bone": "pincer.L",
+   "tris": 36,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawFork_L",
+   "bone": "claw_raise.L",
+   "tris": 328,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Pin_raise_L",
+   "bone": "claw_raise.L",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawPost_L",
+   "bone": "claw_yaw.L",
+   "tris": 420,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_clawyaw_L",
+   "bone": "claw_yaw.L",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawBlade_R",
+   "bone": "claw_twist.R",
+   "tris": 3260,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Black"
+   ]
+  },
+  {
+   "name": "Pin_twist_R",
+   "bone": "claw_twist.R",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawFinger_R",
+   "bone": "pincer.R",
+   "tris": 2880,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_pinc_R",
+   "bone": "pincer.R",
+   "tris": 36,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawFork_R",
+   "bone": "claw_raise.R",
+   "tris": 328,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Pin_raise_R",
+   "bone": "claw_raise.R",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "ClawPost_R",
+   "bone": "claw_yaw.R",
+   "tris": 420,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_clawyaw_R",
+   "bone": "claw_yaw.R",
+   "tris": 44,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "MastPlinth",
+   "bone": "body",
+   "tris": 220,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Mast",
+   "bone": "mast",
+   "tris": 852,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Pin_mast",
+   "bone": "mast",
+   "tris": 64,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Radar",
+   "bone": "radar",
+   "tris": 182,
+   "materials": [
+    "M_Frame",
+    "M_Ivory",
+    "M_Black"
+   ]
+  },
+  {
+   "name": "Pin_radar",
+   "bone": "radar",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "LouvreFrame",
+   "bone": "body",
+   "tris": 176,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Louvre_0",
+   "bone": "louvre_0",
+   "tris": 88,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_louvre_0",
+   "bone": "louvre_0",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Louvre_1",
+   "bone": "louvre_1",
+   "tris": 88,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_louvre_1",
+   "bone": "louvre_1",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Louvre_2",
+   "bone": "louvre_2",
+   "tris": 132,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_louvre_2",
+   "bone": "louvre_2",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Louvre_3",
+   "bone": "louvre_3",
+   "tris": 88,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_louvre_3",
+   "bone": "louvre_3",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Louvre_4",
+   "bone": "louvre_4",
+   "tris": 88,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_louvre_4",
+   "bone": "louvre_4",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Pod_L",
+   "bone": "body",
+   "tris": 3876,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark",
+    "M_Eye",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "PodLid_L",
+   "bone": "lid.L",
+   "tris": 128,
+   "materials": [
+    "M_Ivory",
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_lid_L",
+   "bone": "lid.L",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "PodLatch_L",
+   "bone": "latch.L",
+   "tris": 88,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_latch_L",
+   "bone": "latch.L",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "PodLatchSeat_L",
+   "bone": "body",
+   "tris": 88,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Rack_L",
+   "bone": "rack.L",
+   "tris": 2300,
+   "materials": [
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_rack_L",
+   "bone": "rack.L",
+   "tris": 36,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Bank_L",
+   "bone": "bank.L",
+   "tris": 2124,
+   "materials": [
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pod_R",
+   "bone": "body",
+   "tris": 3876,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark",
+    "M_Eye",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "PodLid_R",
+   "bone": "lid.R",
+   "tris": 128,
+   "materials": [
+    "M_Ivory",
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_lid_R",
+   "bone": "lid.R",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "PodLatch_R",
+   "bone": "latch.R",
+   "tris": 88,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_latch_R",
+   "bone": "latch.R",
+   "tris": 28,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "PodLatchSeat_R",
+   "bone": "body",
+   "tris": 88,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Rack_R",
+   "bone": "rack.R",
+   "tris": 2300,
+   "materials": [
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_rack_R",
+   "bone": "rack.R",
+   "tris": 36,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Bank_R",
+   "bone": "bank.R",
+   "tris": 2124,
+   "materials": [
+    "M_Dark",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Msl_L_0",
+   "bone": "msl.L.0",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_1",
+   "bone": "msl.L.1",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_2",
+   "bone": "msl.L.2",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_3",
+   "bone": "msl.L.3",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_4",
+   "bone": "msl.L.4",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_5",
+   "bone": "msl.L.5",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_6",
+   "bone": "msl.L.6",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_7",
+   "bone": "msl.L.7",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_8",
+   "bone": "msl.L.8",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_9",
+   "bone": "msl.L.9",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_10",
+   "bone": "msl.L.10",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_11",
+   "bone": "msl.L.11",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_12",
+   "bone": "msl.L.12",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_13",
+   "bone": "msl.L.13",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_14",
+   "bone": "msl.L.14",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_15",
+   "bone": "msl.L.15",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_16",
+   "bone": "msl.L.16",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_L_17",
+   "bone": "msl.L.17",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_0",
+   "bone": "msl.R.0",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_1",
+   "bone": "msl.R.1",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_2",
+   "bone": "msl.R.2",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_3",
+   "bone": "msl.R.3",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_4",
+   "bone": "msl.R.4",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_5",
+   "bone": "msl.R.5",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_6",
+   "bone": "msl.R.6",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_7",
+   "bone": "msl.R.7",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_8",
+   "bone": "msl.R.8",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_9",
+   "bone": "msl.R.9",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_10",
+   "bone": "msl.R.10",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_11",
+   "bone": "msl.R.11",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_12",
+   "bone": "msl.R.12",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_13",
+   "bone": "msl.R.13",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_14",
+   "bone": "msl.R.14",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_15",
+   "bone": "msl.R.15",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_16",
+   "bone": "msl.R.16",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Msl_R_17",
+   "bone": "msl.R.17",
+   "tris": 156,
+   "materials": [
+    "M_Ivory",
+    "M_Eye"
+   ]
+  },
+  {
+   "name": "Thigh_FL",
+   "bone": "thigh.FL",
+   "tris": 3512,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_hip_FL",
+   "bone": "hip_yaw.FL",
+   "tris": 132,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Pin_shin_FL",
+   "bone": "shin.FL",
+   "tris": 144,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Shin_FL",
+   "bone": "shin.FL",
+   "tris": 5900,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Lower_FL",
+   "bone": "lower.FL",
+   "tris": 1656,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pad_FL",
+   "bone": "pad.FL",
+   "tris": 56,
+   "materials": [
+    "M_Ivory",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Pin_pad_FL",
+   "bone": "pad.FL",
+   "tris": 88,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Hip_FL",
+   "bone": "hip_yaw.FL",
+   "tris": 3180,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Thigh_FR",
+   "bone": "thigh.FR",
+   "tris": 3530,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_hip_FR",
+   "bone": "hip_yaw.FR",
+   "tris": 132,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Pin_shin_FR",
+   "bone": "shin.FR",
+   "tris": 144,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Shin_FR",
+   "bone": "shin.FR",
+   "tris": 5912,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Lower_FR",
+   "bone": "lower.FR",
+   "tris": 1718,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pad_FR",
+   "bone": "pad.FR",
+   "tris": 56,
+   "materials": [
+    "M_Ivory",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Pin_pad_FR",
+   "bone": "pad.FR",
+   "tris": 88,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Hip_FR",
+   "bone": "hip_yaw.FR",
+   "tris": 3180,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Thigh_RL",
+   "bone": "thigh.RL",
+   "tris": 3518,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_hip_RL",
+   "bone": "hip_yaw.RL",
+   "tris": 132,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Pin_shin_RL",
+   "bone": "shin.RL",
+   "tris": 144,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Shin_RL",
+   "bone": "shin.RL",
+   "tris": 5920,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Lower_RL",
+   "bone": "lower.RL",
+   "tris": 1714,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pad_RL",
+   "bone": "pad.RL",
+   "tris": 56,
+   "materials": [
+    "M_Ivory",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Pin_pad_RL",
+   "bone": "pad.RL",
+   "tris": 88,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Hip_RL",
+   "bone": "hip_yaw.RL",
+   "tris": 3180,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Thigh_RR",
+   "bone": "thigh.RR",
+   "tris": 3512,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pin_hip_RR",
+   "bone": "hip_yaw.RR",
+   "tris": 132,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Pin_shin_RR",
+   "bone": "shin.RR",
+   "tris": 144,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Shin_RR",
+   "bone": "shin.RR",
+   "tris": 5908,
+   "materials": [
+    "M_Ivory",
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Lower_RR",
+   "bone": "lower.RR",
+   "tris": 1680,
+   "materials": [
+    "M_Ivory",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Pad_RR",
+   "bone": "pad.RR",
+   "tris": 56,
+   "materials": [
+    "M_Ivory",
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Pin_pad_RR",
+   "bone": "pad.RR",
+   "tris": 88,
+   "materials": [
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Hip_RR",
+   "bone": "hip_yaw.RR",
+   "tris": 3180,
+   "materials": [
+    "M_Frame",
+    "M_Dark"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_L_1",
+   "bone": "wh_aerial_out_L_1",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_L_2",
+   "bone": "wh_aerial_out_L_2",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_L_3",
+   "bone": "wh_aerial_out_L_3",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_L_4",
+   "bone": "wh_aerial_out_L_4",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_L_5",
+   "bone": "wh_aerial_out_L_5",
+   "tris": 56,
+   "materials": [
+    "M_Frame",
+    "M_Ivory"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_R_1",
+   "bone": "wh_aerial_out_R_1",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_R_2",
+   "bone": "wh_aerial_out_R_2",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_R_3",
+   "bone": "wh_aerial_out_R_3",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_R_4",
+   "bone": "wh_aerial_out_R_4",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_out_R_5",
+   "bone": "wh_aerial_out_R_5",
+   "tris": 56,
+   "materials": [
+    "M_Frame",
+    "M_Ivory"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_1_1",
+   "bone": "wh_aerial_mid_1_1",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_1_2",
+   "bone": "wh_aerial_mid_1_2",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_1_3",
+   "bone": "wh_aerial_mid_1_3",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_1_4",
+   "bone": "wh_aerial_mid_1_4",
+   "tris": 56,
+   "materials": [
+    "M_Frame",
+    "M_Ivory"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_2_1",
+   "bone": "wh_aerial_mid_2_1",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_2_2",
+   "bone": "wh_aerial_mid_2_2",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_2_3",
+   "bone": "wh_aerial_mid_2_3",
+   "tris": 28,
+   "materials": [
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_aerial_mid_2_4",
+   "bone": "wh_aerial_mid_2_4",
+   "tris": 56,
+   "materials": [
+    "M_Frame",
+    "M_Ivory"
+   ]
+  },
+  {
+   "name": "Whip_tail_1_1",
+   "bone": "wh_tail_1_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_tail_1_2",
+   "bone": "wh_tail_1_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_1_3",
+   "bone": "wh_tail_1_3",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_1_4",
+   "bone": "wh_tail_1_4",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_1_5",
+   "bone": "wh_tail_1_5",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_1_6",
+   "bone": "wh_tail_1_6",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_tail_2_1",
+   "bone": "wh_tail_2_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_tail_2_2",
+   "bone": "wh_tail_2_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_2_3",
+   "bone": "wh_tail_2_3",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_2_4",
+   "bone": "wh_tail_2_4",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_2_5",
+   "bone": "wh_tail_2_5",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_tail_2_6",
+   "bone": "wh_tail_2_6",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_1_1",
+   "bone": "wh_hose_FL_1_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_1_2",
+   "bone": "wh_hose_FL_1_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_1_3",
+   "bone": "wh_hose_FL_1_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_2_1",
+   "bone": "wh_hose_FL_2_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_2_2",
+   "bone": "wh_hose_FL_2_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_2_3",
+   "bone": "wh_hose_FL_2_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_3_1",
+   "bone": "wh_hose_FL_3_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_3_2",
+   "bone": "wh_hose_FL_3_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_FL_3_3",
+   "bone": "wh_hose_FL_3_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_1_1",
+   "bone": "wh_hose_FR_1_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_1_2",
+   "bone": "wh_hose_FR_1_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_1_3",
+   "bone": "wh_hose_FR_1_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_2_1",
+   "bone": "wh_hose_FR_2_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_2_2",
+   "bone": "wh_hose_FR_2_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_2_3",
+   "bone": "wh_hose_FR_2_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_3_1",
+   "bone": "wh_hose_FR_3_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_3_2",
+   "bone": "wh_hose_FR_3_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_FR_3_3",
+   "bone": "wh_hose_FR_3_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_1_1",
+   "bone": "wh_hose_RL_1_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_1_2",
+   "bone": "wh_hose_RL_1_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_1_3",
+   "bone": "wh_hose_RL_1_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_2_1",
+   "bone": "wh_hose_RL_2_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_2_2",
+   "bone": "wh_hose_RL_2_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_2_3",
+   "bone": "wh_hose_RL_2_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_3_1",
+   "bone": "wh_hose_RL_3_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_3_2",
+   "bone": "wh_hose_RL_3_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_RL_3_3",
+   "bone": "wh_hose_RL_3_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_1_1",
+   "bone": "wh_hose_RR_1_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_1_2",
+   "bone": "wh_hose_RR_1_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_1_3",
+   "bone": "wh_hose_RR_1_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_2_1",
+   "bone": "wh_hose_RR_2_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_2_2",
+   "bone": "wh_hose_RR_2_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_2_3",
+   "bone": "wh_hose_RR_2_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_3_1",
+   "bone": "wh_hose_RR_3_1",
+   "tris": 56,
+   "materials": [
+    "M_Rubber",
+    "M_Frame"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_3_2",
+   "bone": "wh_hose_RR_3_2",
+   "tris": 28,
+   "materials": [
+    "M_Rubber"
+   ]
+  },
+  {
+   "name": "Whip_hose_RR_3_3",
+   "bone": "wh_hose_RR_3_3",
+   "tris": 72,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_lift_FL_Barrel",
+   "bone": "cyl_lift_a.FL",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_lift_FL_Rod",
+   "bone": "cyl_lift_b.FL",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_FL_A",
+   "bone": "hip_yaw.FL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_FL_B",
+   "bone": "thigh.FL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_knee_FL_Barrel",
+   "bone": "cyl_knee_a.FL",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_knee_FL_Rod",
+   "bone": "cyl_knee_b.FL",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_FL_A",
+   "bone": "thigh.FL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_FL_B",
+   "bone": "shin.FL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_ank_FL_Barrel",
+   "bone": "cyl_ank_a.FL",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_ank_FL_Rod",
+   "bone": "cyl_ank_b.FL",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_FL_A",
+   "bone": "shin.FL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_FL_B",
+   "bone": "lower.FL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_lift_FR_Barrel",
+   "bone": "cyl_lift_a.FR",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_lift_FR_Rod",
+   "bone": "cyl_lift_b.FR",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_FR_A",
+   "bone": "hip_yaw.FR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_FR_B",
+   "bone": "thigh.FR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_knee_FR_Barrel",
+   "bone": "cyl_knee_a.FR",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_knee_FR_Rod",
+   "bone": "cyl_knee_b.FR",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_FR_A",
+   "bone": "thigh.FR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_FR_B",
+   "bone": "shin.FR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_ank_FR_Barrel",
+   "bone": "cyl_ank_a.FR",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_ank_FR_Rod",
+   "bone": "cyl_ank_b.FR",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_FR_A",
+   "bone": "shin.FR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_FR_B",
+   "bone": "lower.FR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_lift_RL_Barrel",
+   "bone": "cyl_lift_a.RL",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_lift_RL_Rod",
+   "bone": "cyl_lift_b.RL",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_RL_A",
+   "bone": "hip_yaw.RL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_RL_B",
+   "bone": "thigh.RL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_knee_RL_Barrel",
+   "bone": "cyl_knee_a.RL",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_knee_RL_Rod",
+   "bone": "cyl_knee_b.RL",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_RL_A",
+   "bone": "thigh.RL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_RL_B",
+   "bone": "shin.RL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_ank_RL_Barrel",
+   "bone": "cyl_ank_a.RL",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_ank_RL_Rod",
+   "bone": "cyl_ank_b.RL",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_RL_A",
+   "bone": "shin.RL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_RL_B",
+   "bone": "lower.RL",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_lift_RR_Barrel",
+   "bone": "cyl_lift_a.RR",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_lift_RR_Rod",
+   "bone": "cyl_lift_b.RR",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_RR_A",
+   "bone": "hip_yaw.RR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_lift_RR_B",
+   "bone": "thigh.RR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_knee_RR_Barrel",
+   "bone": "cyl_knee_a.RR",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_knee_RR_Rod",
+   "bone": "cyl_knee_b.RR",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_RR_A",
+   "bone": "thigh.RR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_knee_RR_B",
+   "bone": "shin.RR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_ank_RR_Barrel",
+   "bone": "cyl_ank_a.RR",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_ank_RR_Rod",
+   "bone": "cyl_ank_b.RR",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_RR_A",
+   "bone": "shin.RR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_ank_RR_B",
+   "bone": "lower.RR",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_claw_L_Barrel",
+   "bone": "cyl_claw_a.L",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_claw_L_Rod",
+   "bone": "cyl_claw_b.L",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_claw_L_A",
+   "bone": "claw_yaw.L",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_claw_L_B",
+   "bone": "claw_raise.L",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_pinc_L_Barrel",
+   "bone": "cyl_pinc_a.L",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_pinc_L_Rod",
+   "bone": "cyl_pinc_b.L",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_pinc_L_A",
+   "bone": "claw_twist.L",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_pinc_L_B",
+   "bone": "pincer.L",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_claw_R_Barrel",
+   "bone": "cyl_claw_a.R",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_claw_R_Rod",
+   "bone": "cyl_claw_b.R",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_claw_R_A",
+   "bone": "claw_yaw.R",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_claw_R_B",
+   "bone": "claw_raise.R",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_pinc_R_Barrel",
+   "bone": "cyl_pinc_a.R",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_pinc_R_Rod",
+   "bone": "cyl_pinc_b.R",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_pinc_R_A",
+   "bone": "claw_twist.R",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_pinc_R_B",
+   "bone": "pincer.R",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_mast_Barrel",
+   "bone": "cyl_mast_a",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_mast_Rod",
+   "bone": "cyl_mast_b",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_mast_A",
+   "bone": "body",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_mast_B",
+   "bone": "mast",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_louvre_Barrel",
+   "bone": "cyl_louvre_a",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_louvre_Rod",
+   "bone": "cyl_louvre_b",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_louvre_A",
+   "bone": "body",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_louvre_B",
+   "bone": "louvre_2",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_louvre_tie_Barrel",
+   "bone": "cyl_louvre_tie_a",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_louvre_tie_Rod",
+   "bone": "cyl_louvre_tie_b",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_louvre_tie_A",
+   "bone": "louvre_0",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_louvre_tie_B",
+   "bone": "louvre_4",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_rack_L_Barrel",
+   "bone": "cyl_rack_a.L",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_rack_L_Rod",
+   "bone": "cyl_rack_b.L",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_rack_L_A",
+   "bone": "body",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_rack_L_B",
+   "bone": "rack.L",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_rack_R_Barrel",
+   "bone": "cyl_rack_a.R",
+   "tris": 456,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_rack_R_Rod",
+   "bone": "cyl_rack_b.R",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_rack_R_A",
+   "bone": "body",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_rack_R_B",
+   "bone": "rack.R",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Cyl_chin_Barrel",
+   "bone": "cyl_chin_a",
+   "tris": 484,
+   "materials": [
+    "M_Frame",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Cyl_chin_Rod",
+   "bone": "cyl_chin_b",
+   "tris": 234,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_chin_A",
+   "bone": "body",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Lug_chin_B",
+   "bone": "chin",
+   "tris": 232,
+   "materials": [
+    "M_Frame",
+    "M_Chrome"
+   ]
+  },
+  {
+   "name": "Line_ring_feed_L",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ring_sense_L",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_claw_hose_1_L",
+   "bone": "claw_yaw.L",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_claw_hose_2_L",
+   "bone": "claw_yaw.L",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_head_cable_L",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ring_feed_R",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ring_sense_R",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_claw_hose_1_R",
+   "bone": "claw_yaw.R",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_claw_hose_2_R",
+   "bone": "claw_yaw.R",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_head_cable_R",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_1_FL",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_2_FL",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_knee_hose_FL",
+   "bone": "thigh.FL",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ank_cable_FL",
+   "bone": "shin.FL",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_1_FR",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_2_FR",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_knee_hose_FR",
+   "bone": "thigh.FR",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ank_cable_FR",
+   "bone": "shin.FR",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_1_RL",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_2_RL",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_knee_hose_RL",
+   "bone": "thigh.RL",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ank_cable_RL",
+   "bone": "shin.RL",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_1_RR",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_hip_hose_2_RR",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_knee_hose_RR",
+   "bone": "thigh.RR",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_ank_cable_RR",
+   "bone": "shin.RR",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_rack_hose_L",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_rack_hose_R",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_mast_cable",
+   "bone": "body",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_waist_line_1",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_waist_line_2",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  },
+  {
+   "name": "Line_waist_line_3",
+   "bone": "pelvis",
+   "tris": 420,
+   "materials": [
+    "M_Rubber",
+    "M_Brass"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+seed: 1
+num_envs: 16384
+iterations: 3000
+env:
+  gravity: 9.81
+  actuator_scale:
+    hip_yaw: 3.3333
+    thigh: 2.6667
+    shin: 2.6667
+    lower: 2.6667
+  max_joint_speed: 4.0
+  substeps: 10
+  episode_seconds: 20
+  action_scale: 0.6
+  target_filter: 0.6
+  contact_tol: 0.012
+  pad_radius: 0.05
+  max_tilt_deg: 40
+  min_hull_z: 0.6
+  min_body_z: 0.12
+  stance_shift:
+  - 0.3
+  - 0.0
+  - 0.0
+gait:
+  period: 0.95
+  learned_rate:
+  - 0.75
+  - 1.35
+  active_speed: 0.8
+  swing_fraction: 0.5
+  clearance: 0.2
+  phase_offsets:
+    FL: 0.0
+    RR: 0.0
+    FR: 0.5
+    RL: 0.5
+commands:
+  vx: 3.0
+  vy: 0.3
+  vx_range:
+  - -0.3
+  - 3.0
+  vy_range:
+  - -0.2
+  - 0.2
+  wz: 0.5
+  top_share: 0.3
+  top_cmd:
+  - 3.0
+  - 0.0
+  curriculum:
+    start: 0.25
+    step: 0.025
+    up: 0.7
+    every: 32
+    max_falls: 0.03
+  deadband: 0.1
+  stand: 0.25
+  single_axis: 0.0
+  resample:
+  - 4.0
+  - 8.0
+  track_tau: 0.5
+randomise:
+  friction:
+  - 0.7
+  - 1.1
+  joint_noise: 0.05
+  push_interval:
+  - 6.0
+  - 14.0
+  push_impulse: 1500.0
+  push_seconds: 0.2
+rewards:
+  track_sigma:
+  - 0.25
+  - 0.25
+  track_sigma_rel: 0.15
+  slip_clip: 0.1
+  margin_target: 0.1
+  height_offset: 0.0
+  weights:
+    track_lin: 4.0
+    track_prog: 6.0
+    track_yaw: 1.5
+    track_now: 0.0
+    upright: -2.0
+    height: -10.0
+    hull_vz: -0.2
+    hull_wxy: -0.1
+    hull_acc: -0.004
+    action_rate: -1.5
+    action_acc: -0.6
+    joint_vel: -0.002
+    joint_acc: -1.0e-05
+    joint_speed: -3.0
+    torque: -0.1
+    joint_limit: -20.0
+    slip: -15
+    slip_lin: -3.0
+    swing_contact: -4.0
+    stance: 3.0
+    swing: 2.0
+    unsched_air: -1.5
+    touchdown: -1.5
+    com_margin: 0.0
+    pose: -2.0
+    pose_all: -0.15
+    stand_still: -8.0
+    fall: -25
+    grf_over: -8.0
+    ankle_low: -3.0
+  grf_free: 2.5
+ppo:
+  steps_per_iter: 32
+  epochs: 5
+  minibatches: 8
+  gamma: 0.99
+  lam: 0.95
+  clip: 0.2
+  lr: 0.0001
+  target_kl: 0.01
+  entropy: 0.001
+  min_log_std: -1.9
+  value_coef: 1.0
+  hidden:
+  - 256
+  - 256
+  - 128
+  init_std: 0.5
+rollout_lead_in: 1.0
+rollouts:
+  accel:
+    seconds: 10
+    schedule:
+    - - 0.0
+      - - 0.0
+        - 0.0
+        - 0.0
+    - - 0.5
+      - - 3.0
+        - 0.0
+        - 0.0
+  stop:
+    seconds: 8
+    lead:
+      seconds: 4
+      cmd:
+      - 3.0
+      - 0.0
+      - 0.0
+    schedule:
+    - - 0.0
+      - - 3.0
+        - 0.0
+        - 0.0
+    - - 2.5
+      - - 0.0
+        - 0.0
+        - 0.0
+  turn:
+    seconds: 10
+    lead:
+      seconds: 4
+      cmd:
+      - 2.5
+      - 0.0
+      - 0.0
+    schedule:
+    - - 0.0
+      - - 2.5
+        - 0.0
+        - 0.0
+    - - 2.0
+      - - 2.5
+        - 0.0
+        - 0.5
+    - - 8.0
+      - - 2.5
+        - 0.0
+        - 0.0

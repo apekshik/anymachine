@@ -1,0 +1,105 @@
+# Ring crab running gaits, Earth gravity. Base = trot, forward (+x). Variants are --set overrides (see README):
+#   bound:    --set gait.phase_offsets="{FL: 0.0, FR: 0.0, RL: 0.5, RR: 0.5}" --set gait.swing_fraction=0.6
+#   sideways: --set commands.vx_range="[-0.2, 0.2]" --set commands.vy_range="[-0.3, 4.0]" --set commands.top_cmd="[0.0, 4.0]"
+seed: 1
+num_envs: 4096
+iterations: 3000
+env:
+  gravity: 9.81            # m/s^2
+  # Running motors (invented): torque limit, kp and kd of the model file times these.
+  #   thigh / shin / lower: 8 x the largest standing torque of that joint (crawl motors: 3 x) = 88.8 / 39.1 / 44.9 kN m,
+  #     enough for one leg to push about 2.5 x the machine's weight into the ground (a trot needs about 1.5 x per leg).
+  #   hip_yaw: 28 kN m = 0.75 x the machine's weight as a horizontal push at the foot's radius (1.43 m).
+  actuator_scale: {hip_yaw: 3.3333, thigh: 2.6667, shin: 2.6667, lower: 2.6667}
+  max_joint_speed: 4.0     # rad/s (229 deg/s): joint targets never move faster; faster joint motion is penalised
+  substeps: 10             # 480 Hz physics, 48 Hz control
+  episode_seconds: 20
+  action_scale: 0.6        # rad of joint target per unit action, around the standing targets
+  target_filter: 0.6
+  contact_tol: 0.012
+  pad_radius: 0.05
+  max_tilt_deg: 40
+  min_hull_z: 0.6
+  min_body_z: 0.12
+  stance_shift: [0.30, 0.0, 0.0]   # same standing pose as the final crawl policy: hull 0.30 m forward over the feet
+gait:
+  period: 0.8              # s per cycle at clock rate 1
+  learned_rate: [0.6, 1.6] # the policy sets the clock rate each step (one extra action): cycle 0.5 s to 1.33 s
+  active_speed: 0.25       # m/s: the clock keeps running while the hull still moves (stepping out of a stop)
+  swing_fraction: 0.5      # of the cycle each foot is scheduled in the air
+  clearance: 0.20          # m
+  phase_offsets: {FL: 0.0, RR: 0.0, FR: 0.5, RL: 0.5}      # trot: diagonal pairs
+commands:
+  vx: 4.0
+  vy: 0.3
+  vx_range: [-0.3, 4.0]    # m/s
+  vy_range: [-0.2, 0.2]
+  wz: 0.5                  # rad/s
+  top_share: 0.3           # share of commands that are the top speed, straight
+  top_cmd: [4.0, 0.0]
+  curriculum: {start: 0.25, step: 0.01, up: 0.75, every: 48, max_falls: 0.03}   # speed range grows while it is being reached
+  deadband: 0.1
+  stand: 0.15
+  single_axis: 0.0
+  resample: [4.0, 8.0]
+  track_tau: 0.5           # s, running mean of hull velocity that is tracked
+randomise:
+  friction: [0.7, 1.1]
+  joint_noise: 0.05
+  push_interval: [6.0, 14.0]
+  push_impulse: 1500.0     # N s on the hull
+  push_seconds: 0.2
+rewards:
+  track_sigma: [0.25, 0.25]
+  track_sigma_rel: 0.15
+  slip_clip: 0.1
+  margin_target: 0.10
+  height_offset: 0.0
+  weights:                 # per second, except fall (once)
+    track_lin: 3.0
+    track_prog: 2.0
+    track_yaw: 1.5
+    track_now: 0.0
+    upright: -2.0
+    height: -10.0
+    hull_vz: -0.2
+    hull_wxy: -0.1
+    hull_acc: -0.002
+    action_rate: -1.0        # jitter
+    action_acc: -0.4
+    joint_vel: -0.002
+    joint_acc: -0.000005
+    joint_speed: -1.0        # joint speed past the limit
+    torque: -0.05
+    joint_limit: -20.0
+    slip: -5.0
+    slip_lin: -2.0
+    swing_contact: -2.0
+    stance: 1.0
+    swing: 2.0
+    unsched_air: -1.0
+    touchdown: -0.5
+    com_margin: 0.0
+    pose: -1.0
+    pose_all: -0.15
+    stand_still: -5.0
+    fall: -60.0
+ppo:
+  steps_per_iter: 32
+  epochs: 5
+  minibatches: 4
+  gamma: 0.99
+  lam: 0.95
+  clip: 0.2
+  lr: 0.0003
+  target_kl: 0.01
+  entropy: 0.004
+  min_log_std: -1.9
+  value_coef: 1.0
+  hidden: [256, 256, 128]
+  init_std: 0.5
+rollout_lead_in: 1.0
+rollouts:                  # placeholders; the delivered clips are recorded with configs/ringcrab_run_clips_*.yaml values
+  accel: {seconds: 10, schedule: [[0.0, [0.0, 0.0, 0.0]], [0.5, [3.0, 0.0, 0.0]]]}
+  stop:  {seconds: 8,  lead: {seconds: 4, cmd: [3.0, 0.0, 0.0]}, schedule: [[0.0, [3.0, 0.0, 0.0]], [2.5, [0.0, 0.0, 0.0]]]}
+  turn:  {seconds: 10, lead: {seconds: 4, cmd: [2.5, 0.0, 0.0]}, schedule: [[0.0, [2.5, 0.0, 0.0]], [2.0, [2.5, 0.0, 0.5]], [8.0, [2.5, 0.0, 0.0]]]}

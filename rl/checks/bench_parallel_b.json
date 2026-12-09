@@ -1,0 +1,39 @@
+{
+ "config": "configs/ringcrab_earth.yaml",
+ "iters": 24,
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "started": "2026-12-07 11:55:13",
+ "cases": [
+  {
+   "procs": 4,
+   "worlds": 4096,
+   "iter_s": 14.79,
+   "collect_s": 13.683,
+   "update_s": 1.107,
+   "physics_steps_per_s_each": 143766,
+   "physics_steps_per_s_total": 575062,
+   "samples_per_s_each": 13298,
+   "samples_per_s_total": 53193,
+   "gpu_mem_mib_before": 13273.0,
+   "gpu_mem_mib_peak": 23898.0,
+   "gpu_mem_mib_added": 7447,
+   "gpu_mem_mib_each": 1862,
+   "other_heavy_gpu_processes": [
+    "blender.exe (pid 102188): 6808 MiB",
+    "blender.exe (pid 78328): 4844 MiB",
+    "explorer.exe (pid 41580): 1130 MiB",
+    "EpicGamesLauncher.exe (pid 67484): 630 MiB"
+   ],
+   "gpu_util_pct": 96.1,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 26.1,
+   "wall_s": 317.3
+  },
+  {
+   "procs": 1,
+   "worlds": 16384,
+   "failed": true,
+   "log": ""
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+<mujoco model="snowwalker">
+  <compiler angle="degree" autolimits="true"/>
+  <option timestep="0.0020833333" gravity="0 0 -9.810" integrator="implicitfast" cone="elliptic" impratio="10" iterations="10" ls_iterations="16"/>
+  <size nconmax="32" njmax="128"/>
+  <default>
+    <geom contype="1" conaffinity="0" friction="0.8 0.02 0.01" rgba="0.72 0.68 0.55 1"/>
+    <joint frictionloss="0"/>
+    <default class="foot"><geom type="box" rgba="0.1 0.1 0.1 1" solref="0.006 1" condim="3"/></default>
+    <default class="vis"><geom contype="0" conaffinity="0" group="1"/></default>
+  </default>
+  <asset><texture name="grid" type="2d" builtin="checker" rgb1=".32 .32 .33" rgb2=".26 .26 .27" width="512" height="512"/>
+    <material name="grid" texture="grid" texrepeat="1 1" texuniform="true" reflectance="0"/></asset>
+  <visual><global offwidth="1280" offheight="720"/><quality shadowsize="2048"/><headlight ambient=".4 .4 .4" diffuse=".45 .45 .45"/><map znear="0.01" zfar="200"/></visual>
+  <worldbody>
+    <light pos="6 -8 20" dir="-0.3 0.4 -1" diffuse=".35 .35 .35"/>
+    <geom name="floor" type="plane" size="0 0 1" contype="0" conaffinity="1" material="grid" friction="0.8 0.02 0.01"/>
+    <body name="hull" pos="0.00000 0.00000 3.85105">
+      <freejoint name="root"/>
+      <inertial pos="0.08070 0.01091 0.77454" mass="3459.340" fullinertia="6212.0588 3086.5641 3788.1957 -2.8472 286.1021 -11.0129"/>
+      <geom name="hull_beam" type="box" pos="-0.026 0.000 1.278" size="0.534 1.775 0.468" rgba="0.62 0.58 0.46 1"/>
+      <geom name="hull_pelvis" type="box" pos="0.089 0.000 -0.131" size="0.494 0.540 0.450" rgba="0.42 0.42 0.38 1"/>
+      <geom name="hull_shoulder_L" type="box" pos="-0.220 1.420 0.848" size="0.200 0.197 0.263" rgba="0.62 0.58 0.46 1"/>
+      <geom name="hull_shoulder_R" type="box" pos="-0.220 -1.420 0.848" size="0.200 0.197 0.263" rgba="0.42 0.42 0.38 1"/>
+      <geom name="hull_rack_R" type="box" pos="0.125 -0.752 1.837" size="0.345 0.228 0.154" rgba="0.62 0.58 0.46 1"/>
+      <geom name="hull_rack_L" type="box" pos="0.125 0.752 1.837" size="0.345 0.228 0.154" rgba="0.42 0.42 0.38 1"/>
+      <geom name="hull_waist" type="box" pos="0.212 0.004 0.690" size="0.352 0.320 0.440" rgba="0.62 0.58 0.46 1"/>
+      <geom name="hull_forearm_L" type="box" pos="0.209 1.549 -0.265" size="0.454 0.181 0.740" rgba="0.42 0.42 0.38 1"/>
+      <body name="hip_ab.L" pos="0.00000 0.50000 0.00000">
+        <inertial pos="-0.15504 0.17079 -0.06337" mass="105.012" fullinertia="4.0443 6.4485 4.4409 0.3692 0.7299 0.5098"/>
+        <joint name="hip_ab.L" axis="1.000000 0.000000 0.000000" range="-14 14" armature="36.287" damping="209.015"/>
+        <geom type="capsule" fromto="0.0000 0.0504 0.0000 0.0000 0.3696 0.0000" size="0.060" rgba="0.45 0.45 0.42 1"/>
+        <body name="thigh.L" pos="0.00000 0.42000 0.00000">
+          <inertial pos="0.17147 0.00759 -0.27546" mass="412.914" fullinertia="88.9326 100.1928 26.6751 3.5404 0.0508 -4.2134"/>
+          <joint name="thigh.L" axis="0.000000 1.000000 0.000000" range="-45 45" armature="36.347" damping="209.359"/>
+          <geom type="capsule" fromto="0.0384 0.0000 -0.1080 0.2816 0.0000 -0.7920" size="0.105" rgba="0.45 0.45 0.42 1"/>
+          <body name="shank.L" pos="0.32000 0.00000 -0.90000">
+            <inertial pos="-0.19477 0.04368 -0.57985" mass="172.510" fullinertia="22.0447 26.3295 7.8531 0.3448 -5.5644 -0.5074"/>
+            <joint name="shank.L" axis="0.000000 1.000000 0.000000" range="-50 45" armature="29.109" damping="167.667"/>
+            <geom type="capsule" fromto="-0.0600 0.0000 -0.1500 -0.4400 0.0000 -1.1000" size="0.148" rgba="0.45 0.45 0.42 1"/>
+            <body name="strut.L" pos="-0.50000 0.00000 -1.25000">
+              <inertial pos="-0.11269 -0.00029 -0.44985" mass="340.916" fullinertia="48.8715 61.0023 20.1554 0.9016 6.0736 -1.3794"/>
+              <joint name="strut.L" axis="0.000000 1.000000 0.000000" range="-45 50" armature="2.911" damping="167.667"/>
+              <geom type="capsule" fromto="0.0000 0.0000 -0.1560 0.0000 0.0000 -1.1440" size="0.143" rgba="0.45 0.45 0.42 1"/>
+              <body name="foot.L" pos="0.00000 0.00000 -1.30000">
+                <inertial pos="0.07801 -0.04787 0.00388" mass="26.137" fullinertia="0.3750 0.3526 0.4799 0.1363 -0.0219 0.0127"/>
+                <joint name="foot.L" axis="0.000000 1.000000 0.000000" range="-32 32" armature="9.626" damping="55.443"/>
+                <geom class="vis" type="sphere" pos="0 0 0" size="0.09" rgba="0.2 0.2 0.2 1"/>
+                <body name="foot_roll.L" pos="0.00000 0.00000 0.00000">
+                  <inertial pos="0.20073 0.07149 -0.29333" mass="372.606" fullinertia="16.6401 78.7677 86.1639 -6.3308 -2.7882 -1.2082"/>
+                  <joint name="foot_roll.L" axis="1.000000 0.000000 0.000000" range="-15 15" armature="13.339" damping="76.834"/>
+                  <geom name="foot.L" class="foot" pos="0.18350 0.04800 -0.37105" size="0.7765 0.2800 0.0300"/>
+                  <site name="foot.L" pos="0.18350 0.04800 -0.40105" size="0.03"/>
+                  <site name="sole.L.0" pos="-0.59300 -0.23200 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <site name="sole.L.1" pos="0.96000 -0.23200 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <site name="sole.L.2" pos="0.96000 0.32800 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <site name="sole.L.3" pos="-0.59300 0.32800 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <geom class="vis" type="capsule" fromto="0 0 0 0.0000 0.0000 -0.3411" size="0.07" rgba="0.3 0.3 0.3 1"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="hip_ab.R" pos="0.00000 -0.50000 0.00000">
+        <inertial pos="-0.15519 -0.17091 -0.06378" mass="104.580" fullinertia="4.0320 6.4235 4.4181 -0.3672 0.7282 -0.5086"/>
+        <joint name="hip_ab.R" axis="1.000000 0.000000 0.000000" range="-14 14" armature="36.287" damping="209.015"/>
+        <geom type="capsule" fromto="0.0000 -0.0504 0.0000 0.0000 -0.3696 0.0000" size="0.060" rgba="0.45 0.45 0.42 1"/>
+        <body name="thigh.R" pos="0.00000 -0.42000 0.00000">
+          <inertial pos="0.17146 -0.00757 -0.27544" mass="412.404" fullinertia="88.8569 100.1077 26.6530 -3.5362 0.0477 4.2139"/>
+          <joint name="thigh.R" axis="0.000000 1.000000 0.000000" range="-45 45" armature="36.347" damping="209.359"/>
+          <geom type="capsule" fromto="0.0384 0.0000 -0.1080 0.2816 0.0000 -0.7920" size="0.105" rgba="0.45 0.45 0.42 1"/>
+          <body name="shank.R" pos="0.32000 0.00000 -0.90000">
+            <inertial pos="-0.19476 -0.04369 -0.57988" mass="172.785" fullinertia="22.0772 26.3689 7.8657 -0.3454 -5.5743 0.5085"/>
+            <joint name="shank.R" axis="0.000000 1.000000 0.000000" range="-50 45" armature="29.109" damping="167.667"/>
+            <geom type="capsule" fromto="-0.0600 0.0000 -0.1500 -0.4400 0.0000 -1.1000" size="0.148" rgba="0.45 0.45 0.42 1"/>
+            <body name="strut.R" pos="-0.50000 0.00000 -1.25000">
+              <inertial pos="-0.11255 0.00030 -0.45046" mass="341.322" fullinertia="48.9975 61.1329 20.1692 -0.9029 6.0983 1.3811"/>
+              <joint name="strut.R" axis="0.000000 1.000000 0.000000" range="-45 50" armature="2.911" damping="167.667"/>
+              <geom type="capsule" fromto="0.0000 0.0000 -0.1560 0.0000 0.0000 -1.1440" size="0.143" rgba="0.45 0.45 0.42 1"/>
+              <body name="foot.R" pos="0.00000 0.00000 -1.30000">
+                <inertial pos="0.07770 0.04752 0.00374" mass="26.390" fullinertia="0.3771 0.3546 0.4835 -0.1368 -0.0217 -0.0127"/>
+                <joint name="foot.R" axis="0.000000 1.000000 0.000000" range="-32 32" armature="9.626" damping="55.443"/>
+                <geom class="vis" type="sphere" pos="0 0 0" size="0.09" rgba="0.2 0.2 0.2 1"/>
+                <body name="foot_roll.R" pos="0.00000 0.00000 0.00000">
+                  <inertial pos="0.20111 -0.07161 -0.29323" mass="372.735" fullinertia="16.6521 78.8497 86.2402 6.3488 -2.8081 1.2143"/>
+                  <joint name="foot_roll.R" axis="1.000000 0.000000 0.000000" range="-15 15" armature="13.339" damping="76.834"/>
+                  <geom name="foot.R" class="foot" pos="0.18350 -0.04800 -0.37105" size="0.7765 0.2800 0.0300"/>
+                  <site name="foot.R" pos="0.18350 -0.04800 -0.40105" size="0.03"/>
+                  <site name="sole.R.0" pos="-0.59300 -0.32800 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <site name="sole.R.1" pos="0.96000 -0.32800 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <site name="sole.R.2" pos="0.96000 0.23200 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <site name="sole.R.3" pos="-0.59300 0.23200 -0.40105" size="0.02" rgba="1 0.5 0 1"/>
+                  <geom class="vis" type="capsule" fromto="0 0 0 0.0000 0.0000 -0.3411" size="0.07" rgba="0.3 0.3 0.3 1"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint joint1="strut.L" joint2="shank.L" polycoef="0 -1 0 0 0" solref="0.005 1"/>
+    <joint joint1="strut.R" joint2="shank.R" polycoef="0 -1 0 0 0" solref="0.005 1"/>
+  </equality>
+  <actuator>
+    <position name="hip_ab.L" joint="hip_ab.L" kp="2090150.0" kv="250818.0" forcerange="-109440.0 109440.0" ctrlrange="-0.2967 0.2967"/>
+    <position name="thigh.L" joint="thigh.L" kp="2093587.8" kv="251230.5" forcerange="-109620.0 109620.0" ctrlrange="-0.8378 0.8378"/>
+    <position name="shank.L" joint="shank.L" kp="1676665.5" kv="201199.9" forcerange="-87790.0 87790.0" ctrlrange="-0.9250 0.8378"/>
+    <position name="strut.L" joint="strut.L" kp="1" kv="0" forcerange="-1 1" ctrlrange="-0.7854 0.8727"/>
+    <position name="foot.L" joint="foot.L" kp="554432.2" kv="66531.9" forcerange="-29030.0 29030.0" ctrlrange="-0.6109 0.6109"/>
+    <position name="foot_roll.L" joint="foot_roll.L" kp="768336.4" kv="92200.4" forcerange="-40230.0 40230.0" ctrlrange="-0.3142 0.3142"/>
+    <position name="hip_ab.R" joint="hip_ab.R" kp="2090150.0" kv="250818.0" forcerange="-109440.0 109440.0" ctrlrange="-0.2967 0.2967"/>
+    <position name="thigh.R" joint="thigh.R" kp="2093587.8" kv="251230.5" forcerange="-109620.0 109620.0" ctrlrange="-0.8378 0.8378"/>
+    <position name="shank.R" joint="shank.R" kp="1676665.5" kv="201199.9" forcerange="-87790.0 87790.0" ctrlrange="-0.9250 0.8378"/>
+    <position name="strut.R" joint="strut.R" kp="1" kv="0" forcerange="-1 1" ctrlrange="-0.7854 0.8727"/>
+    <position name="foot.R" joint="foot.R" kp="554432.2" kv="66531.9" forcerange="-29030.0 29030.0" ctrlrange="-0.6109 0.6109"/>
+    <position name="foot_roll.R" joint="foot_roll.R" kp="768336.4" kv="92200.4" forcerange="-40230.0 40230.0" ctrlrange="-0.3142 0.3142"/>
+  </actuator>
+  <keyframe><key name="stand" qpos="0.0000 0.0000 3.8511 1 0 0 0 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000" ctrl="-0.001704 0.000573 -0.006946 0.000000 0.010924 0.000001 0.001613 0.000588 -0.006840 0.000000 0.010889 -0.000052"/></keyframe>
+</mujoco>

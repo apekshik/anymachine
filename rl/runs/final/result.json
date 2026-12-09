@@ -1,0 +1,97 @@
+{
+ "train_minutes": 0.0,
+ "rollouts": {
+  "sideways": {
+   "frames": 240,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "travel_xy": [
+    0.13,
+    1.765
+   ],
+   "yaw_deg": 5.1,
+   "mean_speed": 0.178,
+   "frames_com_outside": 22,
+   "min_margin": -0.113,
+   "frames_foot_up": 208,
+   "peak_torque_ratio": 1.0,
+   "hull_z_range": [
+    1.031,
+    1.144
+   ]
+  },
+  "forward": {
+   "frames": 240,
+   "fell_at_s": null,
+   "cmd": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "travel_xy": [
+    1.59,
+    -0.082
+   ],
+   "yaw_deg": 3.1,
+   "mean_speed": 0.16,
+   "frames_com_outside": 6,
+   "min_margin": -0.045,
+   "frames_foot_up": 200,
+   "peak_torque_ratio": 0.62,
+   "hull_z_range": [
+    1.023,
+    1.103
+   ]
+  },
+  "turn": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "travel_xy": [
+    -0.065,
+    -0.009
+   ],
+   "yaw_deg": 56.5,
+   "mean_speed": 0.008,
+   "frames_com_outside": 3,
+   "min_margin": -0.033,
+   "frames_foot_up": 162,
+   "peak_torque_ratio": 0.84,
+   "hull_z_range": [
+    1.042,
+    1.126
+   ]
+  },
+  "shove": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "travel_xy": [
+    0.077,
+    0.568
+   ],
+   "yaw_deg": -4.0,
+   "mean_speed": 0.072,
+   "frames_com_outside": 23,
+   "min_margin": -1.591,
+   "frames_foot_up": 27,
+   "peak_torque_ratio": 1.0,
+   "hull_z_range": [
+    1.101,
+    1.388
+   ]
+  }
+ }
+}

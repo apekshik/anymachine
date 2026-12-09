@@ -1,0 +1,187 @@
+{
+ "bound_accel": {
+  "action": "A_RL_Bound_Accel",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   0.527,
+   -0.931,
+   0.2
+  ],
+  "dist": 12.5,
+  "target_z": 1.5,
+  "lead": [
+   0.989,
+   0.151,
+   0.0
+  ],
+  "people_side": 3.4,
+  "people_every": 9.0
+ },
+ "bound_stop": {
+  "action": "A_RL_Bound_Stop",
+  "frames": 192,
+  "shot": "track",
+  "dir": [
+   0.533,
+   -0.928,
+   0.2
+  ],
+  "dist": 12.5,
+  "target_z": 1.5,
+  "lead": [
+   0.988,
+   0.157,
+   0.0
+  ],
+  "people_side": 3.4,
+  "people_every": 9.0
+ },
+ "bound_turn": {
+  "action": "A_RL_Bound_Turn",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   0.308,
+   -1.025,
+   0.2
+  ],
+  "dist": 12.5,
+  "target_z": 1.5,
+  "lead": [
+   0.997,
+   -0.071,
+   0.0
+  ],
+  "people_side": 3.4,
+  "people_every": 9.0
+ },
+ "bound_low": {
+  "action": "A_RL_Bound_Stop",
+  "frames": 192,
+  "shot": "fixed",
+  "aim": "follow",
+  "cam_pos": [
+   34.882,
+   -0.073,
+   0.45
+  ],
+  "target_z": 1.55,
+  "lens": 24,
+  "people": [
+   [
+    30.407,
+    6.404,
+    -80.949
+   ]
+  ]
+ },
+ "bound_feet": {
+  "action": "A_RL_Bound_Accel",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   0.398,
+   -0.951,
+   0.08
+  ],
+  "dist": 5.2,
+  "target_z": 0.35,
+  "lens": 30,
+  "people_side": 3.4,
+  "people_every": 9.0
+ },
+ "sbs_run_bound": {
+  "shot": "fixed",
+  "cam_pos": [
+   20.925,
+   -35.681,
+   2.2
+  ],
+  "cam_target": [
+   15.225,
+   1.66,
+   1.7
+  ],
+  "lens": 40,
+  "res": [
+   1280,
+   400
+  ],
+  "people": [
+   [
+    3.838,
+    3.361,
+    -81.32
+   ],
+   [
+    11.746,
+    4.568,
+    -81.32
+   ],
+   [
+    19.654,
+    5.776,
+    -81.32
+   ],
+   [
+    27.563,
+    6.983,
+    -81.32
+   ]
+  ],
+  "frames": 192,
+  "action": "A_RL_Bound_Accel"
+ },
+ "sbs_crawl_bound": {
+  "shot": "fixed",
+  "cam_pos": [
+   20.925,
+   -35.681,
+   2.2
+  ],
+  "cam_target": [
+   15.225,
+   1.66,
+   1.7
+  ],
+  "lens": 40,
+  "res": [
+   1280,
+   400
+  ],
+  "people": [
+   [
+    3.838,
+    3.361,
+    -81.32
+   ],
+   [
+    11.746,
+    4.568,
+    -81.32
+   ],
+   [
+    19.654,
+    5.776,
+    -81.32
+   ],
+   [
+    27.563,
+    6.983,
+    -81.32
+   ]
+  ],
+  "frames": 192,
+  "action": "A_RL_Forward"
+ },
+ "_note": {
+  "sbs_metres_in_view": 34.0,
+  "sbs_camera_distance_m": 37.8,
+  "run_travel_m": 29.0,
+  "heading": [
+   0.989,
+   0.151
+  ]
+ }
+}

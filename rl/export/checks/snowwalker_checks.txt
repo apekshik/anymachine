@@ -1,0 +1,16 @@
+== snowwalker (commit 6a5f71b)
+mass 6320 kg vs 6298 (+0.3 %); com error mm [-1. -0.  8.]
+hinges 12, actuators 12 (powered 10)
+fk vs rig  rest         bodies 0.001 mm, 0.0000 deg; feet {'L': 0.001, 'R': 0.001} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+fk vs rig  crouch_lean  bodies 0.002 mm, 0.0000 deg; feet {'L': 0.002, 'R': 0.001} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.001 mm, 0.0000 deg; feet {'L': 0.001, 'R': 0.0} mm
+fk vs rig  stride       bodies 0.001 mm, 0.0000 deg; feet {'L': 0.001, 'R': 0.001} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.001 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.001} mm
+fk vs .blend A_SW_Walk f1: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shank': 0.0, 'strut': 0.0, 'foot': 45.2, 'foot_roll': 45.2} mm; feet {'L': 45.14, 'R': 45.2} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {'strut_rod.L': 45.1, 'strut_rod.R': 45.2}
+fk vs .blend A_SW_Walk f13: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shank': 0.0, 'strut': 0.0, 'foot': 81.12, 'foot_roll': 81.12} mm; feet {'L': 32.88, 'R': 81.12} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {'strut_rod.L': 32.9, 'strut_rod.R': 81.1}
+fk vs .blend A_SW_Walk f31: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shank': 0.0, 'strut': 0.0, 'foot': 94.02, 'foot_roll': 94.02} mm; feet {'L': 20.71, 'R': 94.02} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {'strut_rod.L': 20.7, 'strut_rod.R': 94.0}
+rest support: com margin fore-aft 0.742 m, sideways 1.242 m
+stand 20 s: fell None, sag 0.4 mm, tilt 0.01 deg, drift 0.3 mm, torque share end 0.21 peak 0.21 (foot.L), joint error 0.01 deg
+one foot L: best margin of the centre of mass over the sole (m, + inside; sole half size [0.78 0.28]) by allowed hull tilt: 0 deg: +0.143, 5 deg: +0.230, 10 deg: +0.257, 20 deg: +0.280
+one foot R: best margin of the centre of mass over the sole (m, + inside; sole half size [0.78 0.28]) by allowed hull tilt: 0 deg: +0.112, 5 deg: +0.215, 10 deg: +0.245, 20 deg: +0.280

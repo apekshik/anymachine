@@ -1,0 +1,1 @@
+SMOKE pipebot: obs 91, act 24, feet ['FL', 'FR', 'RL', 'RR'], 8 worlds x 6 s of zero action: falls 0, nan 0, hull z 6.010 (rest 6.005), tilt max 0.17 deg, feet down 1.00, torque share max 0.60, reward/s 6.94

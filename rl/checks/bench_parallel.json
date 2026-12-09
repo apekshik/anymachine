@@ -1,0 +1,118 @@
+{
+ "config": "configs/ringcrab_earth.yaml",
+ "iters": 24,
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "started": "2026-12-07 11:43:30",
+ "cases": [
+  {
+   "procs": 1,
+   "worlds": 4096,
+   "iter_s": 1.622,
+   "collect_s": 1.469,
+   "update_s": 0.153,
+   "physics_steps_per_s_each": 1338371,
+   "physics_steps_per_s_total": 1338371,
+   "samples_per_s_each": 121191,
+   "samples_per_s_total": 121191,
+   "gpu_mem_mib_before": 6688.0,
+   "gpu_mem_mib_peak": 13196.0,
+   "gpu_mem_mib_added": 1862,
+   "gpu_mem_mib_each": 1862,
+   "other_heavy_gpu_processes": [
+    "blender.exe (pid 102188): 2182 MiB",
+    "explorer.exe (pid 41580): 1130 MiB",
+    "EpicGamesLauncher.exe (pid 67484): 630 MiB",
+    "claude.exe (pid 66340): 539 MiB"
+   ],
+   "gpu_util_pct": 57.4,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 90.1,
+   "wall_s": 56.8
+  },
+  {
+   "procs": 2,
+   "worlds": 4096,
+   "iter_s": 2.471,
+   "collect_s": 2.232,
+   "update_s": 0.239,
+   "physics_steps_per_s_each": 880945,
+   "physics_steps_per_s_total": 1761891,
+   "samples_per_s_each": 79572,
+   "samples_per_s_total": 159144,
+   "gpu_mem_mib_before": 4663.0,
+   "gpu_mem_mib_peak": 15105.0,
+   "gpu_mem_mib_added": 3723,
+   "gpu_mem_mib_each": 1862,
+   "other_heavy_gpu_processes": [
+    "blender.exe (pid 102188): 2118 MiB",
+    "explorer.exe (pid 41580): 1130 MiB",
+    "EpicGamesLauncher.exe (pid 67484): 630 MiB",
+    "claude.exe (pid 66340): 539 MiB"
+   ],
+   "gpu_util_pct": 88.0,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 56.7,
+   "wall_s": 74.6
+  },
+  {
+   "procs": 3,
+   "worlds": 4096,
+   "iter_s": 4.754,
+   "collect_s": 4.393,
+   "update_s": 0.36,
+   "physics_steps_per_s_each": 447655,
+   "physics_steps_per_s_total": 1342965,
+   "samples_per_s_each": 41370,
+   "samples_per_s_total": 124111,
+   "gpu_mem_mib_before": 6794.0,
+   "gpu_mem_mib_peak": 17265.0,
+   "gpu_mem_mib_added": 5585,
+   "gpu_mem_mib_each": 1862,
+   "other_heavy_gpu_processes": [
+    "blender.exe (pid 102188): 2118 MiB",
+    "explorer.exe (pid 41580): 1130 MiB",
+    "EpicGamesLauncher.exe (pid 67484): 630 MiB",
+    "claude.exe (pid 66340): 539 MiB"
+   ],
+   "gpu_util_pct": 94.6,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 68.1,
+   "wall_s": 158.0
+  },
+  {
+   "procs": 4,
+   "worlds": 4096,
+   "skipped": "would need about 7447 MiB on top of 11562 MiB in use: over the 16000 MiB cap"
+  },
+  {
+   "procs": 1,
+   "worlds": 8192,
+   "iter_s": 2.84,
+   "collect_s": 2.589,
+   "update_s": 0.25,
+   "physics_steps_per_s_each": 1518555,
+   "physics_steps_per_s_total": 1518555,
+   "samples_per_s_each": 138466,
+   "samples_per_s_total": 138466,
+   "gpu_mem_mib_before": 11562.0,
+   "gpu_mem_mib_peak": 19778.0,
+   "gpu_mem_mib_added": 2828,
+   "gpu_mem_mib_each": 2828,
+   "other_heavy_gpu_processes": [
+    "blender.exe (pid 102188): 6802 MiB",
+    "explorer.exe (pid 41580): 1130 MiB",
+    "EpicGamesLauncher.exe (pid 67484): 630 MiB",
+    "claude.exe (pid 66340): 517 MiB"
+   ],
+   "gpu_util_pct": 87.5,
+   "torch_mem_gb_each": 1.41,
+   "cpu_busy_pct_before": 31.6,
+   "wall_s": 125.3
+  },
+  {
+   "procs": 1,
+   "worlds": 16384,
+   "skipped": "would need about 7448 MiB on top of 12146 MiB in use: over the 16000 MiB cap"
+  }
+ ]
+}
