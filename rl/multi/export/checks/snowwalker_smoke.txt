@@ -1,0 +1,3 @@
+Module _next_velocity__locals__kernel_10e468b3 10e468b load on device 'cuda:0' took 6.66 ms  (cached)
+Module _next_position__locals__kernel_cfe076c2 cfe076c load on device 'cuda:0' took 7.04 ms  (cached)
+SMOKE snowwalker: obs 55, act 12, feet ['L', 'R'], 8 worlds x 6 s of zero action: falls 0, nan 0, hull z 3.852 (rest 3.851), tilt max 0.17 deg, feet down 1.00, torque share max 0.38, reward/s 6.99

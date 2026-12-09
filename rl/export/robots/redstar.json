@@ -1,0 +1,42 @@
+{
+ "name": "redstar",
+ "source": "D:/Developer/anymachine/.claude/worktrees/robot-redstar/redstar, branch claude/robot-redstar",
+ "commit": "340ea9d",
+ "src": "src/redstar",
+ "blend": "redstar.blend",
+ "rig_module": "rs_rig",
+ "rig_init": "finish_rest",
+ "hull_bone": "pelvis",
+ "sides": ["L", "R"],
+ "leg_chain": ["hip_yaw", "hip_ab", "thigh", "shin", "foot", "foot_roll"],
+ "coupled": {},
+ "passive": ["foot_roll"],
+ "mirror_right": [],
+ "foot": {"body": "foot_roll", "sole_tol": 0.03},
+ "mass": {
+  "materials": {"info": "redstar_info.json", "list": "part_list"},
+  "default": {"type": "shell", "t": 0.01, "rho": 7850},
+  "rules": {
+   "M_Plate": {"type": "shell", "t": 0.007, "rho": 7850}, "M_PlateDark": {"type": "shell", "t": 0.008, "rho": 7850},
+   "M_Red": {"type": "shell", "t": 0.006, "rho": 7850}, "M_Dark": {"type": "shell", "t": 0.009, "rho": 7850},
+   "M_Steel": {"type": "shell", "t": 0.006, "rho": 7850}, "M_Star": {"type": "shell", "t": 0.0, "rho": 7850},
+   "M_Chrome": {"type": "shell", "t": 0.012, "rho": 7850}, "M_Rubber": {"type": "shell", "t": 0.010, "rho": 1200},
+   "M_Lens": {"type": "shell", "t": 0.010, "rho": 2500}
+  },
+  "thin": {"Pack_Pod": 0.35, "Pack_Lid": 0.6},
+  "lumps": [
+   {"bone": "chest", "kg": 2600, "at": [0.0, 0.0, 3.15], "what": "engine, generator, pumps and oil inside the core drum"},
+   {"bone": "pelvis", "kg": 700, "at": [0.0, 0.0, 1.95], "what": "slew drive, valve blocks and oil in the pelvis drum"}
+  ],
+  "source": "build_redstar.py (T_EFF, LUMPS, THIN): every face is plate of an effective thickness by material; two lumps"
+ },
+ "ref": {"total_kg": 15283, "com": [-0.232, 0.004, 2.551], "from": "NOTES.md round 3 (15,283 kg) and redstar_info.json mass.com_rest at the commit"},
+ "fk_poses": [
+  {"name": "rest", "joints": {}},
+  {"name": "crouch_lean", "joints": {"hip_yaw.L": 20, "hip_ab.L": 12, "thigh.L": -30, "shin.L": 45, "foot.L": -15, "foot_roll.L": -10, "hip_yaw.R": 5, "hip_ab.R": 8, "thigh.R": -10, "shin.R": 20, "foot.R": -10, "foot_roll.R": -8}},
+  {"name": "stride", "joints": {"hip_yaw.L": -8, "hip_ab.L": -6, "thigh.L": 15, "shin.L": 10, "foot.L": 20, "foot_roll.L": 12, "hip_yaw.R": -30, "hip_ab.R": -15, "thigh.R": -45, "shin.R": 60, "foot.R": -30, "foot_roll.R": 20}}
+ ],
+ "action": "A_RS_Walk",
+ "action_frames": [1, 13, 31],
+ "slide_bones": []
+}

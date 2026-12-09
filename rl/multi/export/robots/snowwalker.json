@@ -1,0 +1,113 @@
+{
+ "name": "snowwalker",
+ "source": "D:/Developer/anymachine/.claude/worktrees/robot-snowwalker/snowwalker, branch claude/robot-snowwalker",
+ "commit": "c8d7f96",
+ "blend_note": "Round 3 (rocket hulls on the beam), committed as c8d7f96. The .blend was rebuilt in multi/export/src/snowwalker from the git archive of that commit (build_snowwalker.py -- --no-paint --no-export); the build printed 7,397 kg, com [-0.106, 0.005, 3.771], the same as NOTES.md and the committed snowwalker_info.json.",
+ "src": "src/snowwalker",
+ "blend": "snowwalker.blend",
+ "rig_module": "sw_rig",
+ "hull_bone": "pelvis",
+ "sides": [
+  "L",
+  "R"
+ ],
+ "leg_chain": [
+  "hip_ab",
+  "thigh",
+  "shank",
+  "strut",
+  "foot",
+  "foot_roll"
+ ],
+ "coupled": {
+  "strut": [
+   "shank",
+   -1.0
+  ]
+ },
+ "passive": [
+  "foot_roll"
+ ],
+ "mirror_right": [],
+ "foot": {
+  "body": "foot_roll",
+  "sole_tol": 0.03
+ },
+ "mass": {
+  "mode": "fill_by_volume",
+  "rho": 7850,
+  "fill": [
+   [
+    0.05,
+    0.22
+   ],
+   [
+    0.01,
+    0.35
+   ],
+   [
+    -1,
+    0.7
+   ]
+  ],
+  "prefix_rho": {
+   "Line_": 1200
+  },
+  "lumps": [],
+  "source": "build_snowwalker.py: per part, mesh volume x 7850 x a fill factor (0.22 above 0.05 m3, 0.35 above 0.01 m3, else 0.7); hoses at 1200 kg/m3"
+ },
+ "ref": {
+  "total_kg": 7397,
+  "com": [
+   -0.106,
+   0.005,
+   3.771
+  ],
+  "from": "NOTES.md round 3 (7,397 kg) and snowwalker_info.json mass.com_rest at c8d7f96"
+ },
+ "fk_poses": [
+  {
+   "name": "rest",
+   "joints": {}
+  },
+  {
+   "name": "crouch_lean",
+   "joints": {
+    "hip_ab.L": 10,
+    "hip_ab.R": 10,
+    "thigh.L": -20,
+    "shank.L": 30,
+    "foot.L": 10,
+    "foot_roll.L": -8,
+    "thigh.R": 15,
+    "shank.R": -20,
+    "foot.R": -5,
+    "foot_roll.R": -8
+   }
+  },
+  {
+   "name": "stride",
+   "joints": {
+    "hip_ab.L": -8,
+    "hip_ab.R": 12,
+    "thigh.L": 40,
+    "shank.L": -40,
+    "foot.L": -25,
+    "foot_roll.L": 12,
+    "thigh.R": -30,
+    "shank.R": 40,
+    "foot.R": 30,
+    "foot_roll.R": -12
+   }
+  }
+ ],
+ "action": "A_SW_Walk",
+ "action_frames": [
+  1,
+  13,
+  31
+ ],
+ "slide_bones": [
+  "strut_rod"
+ ]
+}

@@ -1,0 +1,14 @@
+== pipebot (commit 9eb4d4d)
+mass 126525 kg vs 126442 (+0.1 %); com error mm [-1.  1.  1.]
+hinges 24, actuators 24 (powered 24)
+fk vs rig  rest         bodies 0.004 mm, 0.0000 deg; feet {'FL': 0.004, 'FR': 0.004, 'RL': 0.004, 'RR': 0.004} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.002 mm, 0.0000 deg; feet {'FL': 0.0, 'FR': 0.0, 'RL': 0.0, 'RR': 0.0} mm
+fk vs rig  crouch_lean  bodies 0.005 mm, 0.0000 deg; feet {'FL': 0.005, 'FR': 0.003, 'RL': 0.003, 'RR': 0.005} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.002 mm, 0.0000 deg; feet {'FL': 0.002, 'FR': 0.001, 'RL': 0.002, 'RR': 0.001} mm
+fk vs rig  stride       bodies 0.006 mm, 0.0000 deg; feet {'FL': 0.004, 'FR': 0.006, 'RL': 0.005, 'RR': 0.002} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.003 mm, 0.0000 deg; feet {'FL': 0.002, 'FR': 0.003, 'RL': 0.001, 'RR': 0.002} mm
+fk vs .blend A_PB_Walk f1: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shin': 0.0, 'ankle': 0.0, 'foot_roll': 0.0, 'foot': 0.0} mm; feet {'FL': 0.03, 'FR': 0.0, 'RL': 0.0, 'RR': 0.02} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+fk vs .blend A_PB_Walk f13: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shin': 0.0, 'ankle': 0.0, 'foot_roll': 0.0, 'foot': 0.0} mm; feet {'FL': 0.0, 'FR': 0.0, 'RL': 0.0, 'RR': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+fk vs .blend A_PB_Walk f31: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shin': 0.0, 'ankle': 0.0, 'foot_roll': 0.0, 'foot': 0.0} mm; feet {'FL': 0.0, 'FR': 0.0, 'RL': 0.0, 'RR': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+rest support: com margin fore-aft 2.641 m, sideways 2.756 m
+stand 20 s: fell None, sag 1.4 mm, tilt 0.03 deg, drift 0.4 mm, torque share end 0.34 peak 0.34 (ankle.FR), joint error 0.04 deg

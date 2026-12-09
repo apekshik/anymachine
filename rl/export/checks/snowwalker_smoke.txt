@@ -1,0 +1,1 @@
+SMOKE snowwalker: obs 55, act 12, feet ['L', 'R'], 8 worlds x 6 s of zero action: falls 0, nan 0, hull z 3.852 (rest 3.851), tilt max 0.17 deg, feet down 1.00, torque share max 0.38, reward/s 6.99

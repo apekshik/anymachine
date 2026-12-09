@@ -1,0 +1,131 @@
+{
+ "crawl_sideways": {
+  "action": "A_RL_Sideways",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   1.0,
+   -0.25,
+   0.2
+  ],
+  "dist": 10.5,
+  "target_z": 1.5,
+  "lead": [
+   0,
+   0.9,
+   0
+  ],
+  "people": [
+   [
+    0.6,
+    5.3,
+    -90
+   ]
+  ]
+ },
+ "crawl_forward": {
+  "action": "A_RL_Forward",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   0.3,
+   -1.0,
+   0.2
+  ],
+  "dist": 10.5,
+  "target_z": 1.5,
+  "lead": [
+   0.6,
+   0,
+   0
+  ],
+  "people": [
+   [
+    4.7,
+    0.5,
+    180
+   ]
+  ]
+ },
+ "crawl_turn": {
+  "action": "A_RL_Turn",
+  "frames": 192,
+  "shot": "track",
+  "dir": [
+   0.8,
+   -0.6,
+   0.42
+  ],
+  "dist": 11.5,
+  "target_z": 1.4,
+  "people": [
+   [
+    2.6,
+    3.7,
+    -125
+   ]
+  ]
+ },
+ "crawl_shove": {
+  "action": "A_RL_Shove",
+  "frames": 192,
+  "shot": "fixed",
+  "cam_pos": [
+   10.5,
+   -3.4,
+   3.4
+  ],
+  "cam_target": [
+   0.0,
+   0.3,
+   1.5
+  ],
+  "people": [
+   [
+    2.2,
+    -3.0,
+    90
+   ]
+  ]
+ },
+ "feet_crawl_sideways": {
+  "action": "A_RL_Sideways",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   1.0,
+   0.12,
+   0.09
+  ],
+  "dist": 4.6,
+  "target_z": 0.32,
+  "lens": 30,
+  "people": [
+   [
+    0.6,
+    5.3,
+    -90
+   ]
+  ]
+ },
+ "feet_crawl_forward": {
+  "action": "A_RL_Forward",
+  "frames": 240,
+  "shot": "track",
+  "dir": [
+   0.2,
+   -1.0,
+   0.09
+  ],
+  "dist": 4.8,
+  "target_z": 0.32,
+  "lens": 30,
+  "people": [
+   [
+    4.7,
+    0.5,
+    180
+   ]
+  ]
+ }
+}

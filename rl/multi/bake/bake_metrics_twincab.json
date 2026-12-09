@@ -1,0 +1,1293 @@
+{
+ "forward": {
+  "robot": "twincab",
+  "clip": "forward",
+  "rollouts": "D:\\Developer\\death-metal\\rl-pilot\\multi\\runs\\twincab\\final\\rollouts",
+  "frames": 240,
+  "seconds": 10.0,
+  "fps_rollout": 24,
+  "blend": "D:\\Developer\\death-metal\\rl-pilot\\multi\\bake\\twincab_rl.blend",
+  "scripts": "D:\\Developer\\death-metal\\rl-pilot\\export\\src\\twincab",
+  "lock": true,
+  "z_mapping": "simulator floor = world z = 0.0000 (the lowest sole of the rest pose is lifted to the simulator floor by ground_offset_z 0.0000 m)",
+  "heading_pinned": false,
+  "checks": {
+   "rest_worst_mm": 0.0028,
+   "rest_worst_bone": "cyl_bayout_a.L",
+   "rest_frames_taken_from_blend": [],
+   "rig_bones_missing_in_blend": 0,
+   "blend_bones_not_in_rig": 0,
+   "build_warnings": [],
+   "blender_vs_maths_leg_bones_mm": 0.001
+  },
+  "mapping": {
+   "note": "rig (solve with the foot solver off, recorded hinge values) minus simulator, before the lock",
+   "against_recorded": {
+    "hull_pos_mm": {
+     "max": 0.0,
+     "mean": 0.0
+    },
+    "hull_rot_deg_max": 1e-05,
+    "sole_centre_mm": {
+     "max": 5.8443,
+     "mean": 0.9908
+    },
+    "sole_corner_mm": {
+     "max": 5.8636,
+     "mean": 1.0076
+    }
+   },
+   "against_recorded_same_instant": {
+    "hull_pos_mm": {
+     "max": 0.0,
+     "mean": 0.0
+    },
+    "hull_rot_deg_max": 1e-05,
+    "sole_centre_mm": {
+     "max": 0.0021,
+     "mean": 0.0005
+    },
+    "sole_corner_mm": {
+     "max": 0.002,
+     "mean": 0.0006
+    }
+   },
+   "same_instant_note": "feet and corners in the rollout are one physics step older than qpos; this row uses the hull and joints of that step (hf_hull, hf_jpos), every 4th frame"
+  },
+  "planted_before_lock": {
+   "planted_frames": 340,
+   "stances": 12,
+   "drift_per_stance_max_mm": 7.87,
+   "drift_per_stance_mean_mm": 5.729,
+   "slip_max_mm_per_frame": 1.616,
+   "slip_mean_mm_per_s": 10.378,
+   "heading_change_per_stance_max_deg": 0.328,
+   "spin_max_deg_per_frame": 0.11,
+   "sole_centre_height_max_mm_while_flat": 1.212,
+   "sole_tilt_max_deg_while_flat": 0.352,
+   "below_ground_max_mm": 7.722,
+   "stance_list": [
+    {
+     "foot": "L",
+     "frames": [
+      1,
+      29
+     ],
+     "drift_mm": 6.182,
+     "heading_change_deg": 0.252
+    },
+    {
+     "foot": "L",
+     "frames": [
+      44,
+      77
+     ],
+     "drift_mm": 5.764,
+     "heading_change_deg": 0.206
+    },
+    {
+     "foot": "L",
+     "frames": [
+      92,
+      125
+     ],
+     "drift_mm": 6.695,
+     "heading_change_deg": 0.183
+    },
+    {
+     "foot": "L",
+     "frames": [
+      140,
+      173
+     ],
+     "drift_mm": 5.771,
+     "heading_change_deg": 0.203
+    },
+    {
+     "foot": "L",
+     "frames": [
+      188,
+      221
+     ],
+     "drift_mm": 5.771,
+     "heading_change_deg": 0.206
+    },
+    {
+     "foot": "L",
+     "frames": [
+      236,
+      240
+     ],
+     "drift_mm": 1.466,
+     "heading_change_deg": 0.073
+    },
+    {
+     "foot": "R",
+     "frames": [
+      1,
+      5
+     ],
+     "drift_mm": 2.716,
+     "heading_change_deg": 0.087
+    },
+    {
+     "foot": "R",
+     "frames": [
+      20,
+      53
+     ],
+     "drift_mm": 7.87,
+     "heading_change_deg": 0.32
+    },
+    {
+     "foot": "R",
+     "frames": [
+      68,
+      101
+     ],
+     "drift_mm": 6.997,
+     "heading_change_deg": 0.308
+    },
+    {
+     "foot": "R",
+     "frames": [
+      116,
+      149
+     ],
+     "drift_mm": 7.738,
+     "heading_change_deg": 0.323
+    },
+    {
+     "foot": "R",
+     "frames": [
+      164,
+      197
+     ],
+     "drift_mm": 7.801,
+     "heading_change_deg": 0.328
+    },
+    {
+     "foot": "R",
+     "frames": [
+      212,
+      240
+     ],
+     "drift_mm": 3.972,
+     "heading_change_deg": 0.191
+    }
+   ]
+  },
+  "joints_before_lock": {
+   "past_limit_max_deg": 0.0,
+   "past_limit_joint": null,
+   "frames_at_or_past_limit": {}
+  },
+  "contact": {
+   "L": {
+    "flat_frames": 145,
+    "stance_frames": 170,
+    "skid_frames": 0,
+    "pinned_frames": 170
+   },
+   "R": {
+    "flat_frames": 150,
+    "stance_frames": 170,
+    "skid_frames": 0,
+    "pinned_frames": 170
+   }
+  },
+  "lock_pass": {
+   "stances": 12,
+   "pins_moved_for_reach": 0,
+   "max_pin_offset_mm": 20.8979,
+   "max_heading_change_deg": 0.0,
+   "max_joint_change_deg": 0.9628,
+   "max_joint_change_joint": "foot_roll.L",
+   "max_joint_change_frame": 237,
+   "mean_joint_change_deg": 0.0552,
+   "max_joint_change_per_joint_deg": {
+    "hip_ab.L": 0.095,
+    "thigh.L": 0.16,
+    "shank.L": 0.388,
+    "shin.L": 0.394,
+    "foot.L": 0.331,
+    "foot_roll.L": 0.963,
+    "hip_ab.R": 0.166,
+    "thigh.R": 0.08,
+    "shank.R": 0.831,
+    "shin.R": 0.826,
+    "foot.R": 0.86,
+    "foot_roll.R": 0.654
+   },
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_planted_horizontal_max_mm": 0.0,
+   "ik_residual_air_horizontal_max_mm": 0.0,
+   "ik_residual_planted_max_deg": 0.0,
+   "ik_residual_air_max_mm": 0.0001,
+   "ik_residual_air_max_deg": 0.0,
+   "raised_out_of_ground_max_mm": 4.4614,
+   "sim_past_limit_max_deg": 0.0,
+   "sim_coupling_error_max_deg": 0.0574,
+   "frames_on_joint_stop": 0,
+   "joints_on_stop": {}
+  },
+  "planted_after_lock": {
+   "planted_frames": 340,
+   "stances": 12,
+   "drift_per_stance_max_mm": 0.0,
+   "drift_per_stance_mean_mm": 0.0,
+   "slip_max_mm_per_frame": 0.0,
+   "slip_mean_mm_per_s": 0.0,
+   "heading_change_per_stance_max_deg": 0.265,
+   "spin_max_deg_per_frame": 0.043,
+   "sole_centre_height_max_mm_while_flat": 0.0,
+   "sole_tilt_max_deg_while_flat": 0.0,
+   "below_ground_max_mm": 0.0,
+   "stance_list": [
+    {
+     "foot": "L",
+     "frames": [
+      1,
+      29
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.265
+    },
+    {
+     "foot": "L",
+     "frames": [
+      44,
+      77
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.248
+    },
+    {
+     "foot": "L",
+     "frames": [
+      92,
+      125
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.223
+    },
+    {
+     "foot": "L",
+     "frames": [
+      140,
+      173
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.245
+    },
+    {
+     "foot": "L",
+     "frames": [
+      188,
+      221
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.248
+    },
+    {
+     "foot": "L",
+     "frames": [
+      236,
+      240
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.034
+    },
+    {
+     "foot": "R",
+     "frames": [
+      1,
+      5
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.098
+    },
+    {
+     "foot": "R",
+     "frames": [
+      20,
+      53
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.249
+    },
+    {
+     "foot": "R",
+     "frames": [
+      68,
+      101
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.231
+    },
+    {
+     "foot": "R",
+     "frames": [
+      116,
+      149
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.248
+    },
+    {
+     "foot": "R",
+     "frames": [
+      164,
+      197
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.254
+    },
+    {
+     "foot": "R",
+     "frames": [
+      212,
+      240
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.102
+    }
+   ]
+  },
+  "joints_after_lock": {
+   "past_limit_max_deg": 0.0,
+   "past_limit_joint": null,
+   "frames_at_or_past_limit": {}
+  },
+  "final_solve": {
+   "drift_per_stance_max_mm": 0.001,
+   "slip_max_mm_per_frame": 0.002,
+   "below_ground_max_mm": 0.001,
+   "sole_centre_height_max_mm_while_flat": 0.001,
+   "sole_tilt_max_deg_while_flat": 0.034,
+   "cylinder_past_build_travel_mm": {
+    "hip.L": {
+     "shorter_than_sized": 0.0,
+     "longer_than_sized": 28.5
+    },
+    "ab.R": {
+     "shorter_than_sized": 0.9,
+     "longer_than_sized": 0.0
+    }
+   },
+   "cylinder_travel_m": {
+    "hip.L": [
+     1.1498,
+     1.2966,
+     0.9449,
+     1.2682
+    ],
+    "knee.L": [
+     0.6559,
+     0.6796,
+     0.6404,
+     0.752
+    ],
+    "ank.L": [
+     0.8286,
+     0.9577,
+     0.6657,
+     1.1204
+    ],
+    "damp.L": [
+     0.7243,
+     0.77,
+     0.6592,
+     0.8594
+    ],
+    "ab.L": [
+     0.4673,
+     0.5118,
+     0.4629,
+     0.5629
+    ],
+    "tilt.L": [
+     1.053,
+     1.053,
+     0.8735,
+     1.1923
+    ],
+    "hip.R": [
+     1.1232,
+     1.2486,
+     0.9434,
+     1.2682
+    ],
+    "knee.R": [
+     0.6654,
+     0.6895,
+     0.6404,
+     0.7511
+    ],
+    "ank.R": [
+     0.8862,
+     0.9921,
+     0.6657,
+     1.1204
+    ],
+    "damp.R": [
+     0.745,
+     0.7851,
+     0.6592,
+     0.8584
+    ],
+    "ab.R": [
+     0.463,
+     0.5128,
+     0.4639,
+     0.5673
+    ],
+    "tilt.R": [
+     1.5359,
+     1.5359,
+     1.3533,
+     1.6787
+    ],
+    "bayin.L": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "bayout.L": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "shield.L": [
+     0.7,
+     0.7,
+     0.7,
+     1.1917
+    ],
+    "lift.L": [
+     1.0997,
+     1.0997,
+     0.8242,
+     1.0997
+    ],
+    "bayin.R": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "bayout.R": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "shield.R": [
+     0.7,
+     0.7,
+     0.7,
+     1.1917
+    ],
+    "lift.R": [
+     1.0997,
+     1.0997,
+     0.8242,
+     1.0997
+    ]
+   },
+   "warnings": [
+    "line too short: hip_hose_1.L needs 0.385 has 0.384",
+    "line too short: hip_hose_1.L needs 0.386 has 0.384",
+    "line too short: hip_hose_1.L needs 0.387 has 0.384",
+    "line too short: hip_hose_1.L needs 0.388 has 0.384",
+    "line too short: hip_hose_1.L needs 0.389 has 0.384",
+    "line too short: hip_hose_1.L needs 0.390 has 0.384",
+    "line too short: hip_hose_1.L needs 0.391 has 0.384",
+    "line too short: hip_hose_1.L needs 0.392 has 0.384",
+    "line too short: hip_hose_1.L needs 0.393 has 0.384",
+    "line too short: hip_hose_1.L needs 0.394 has 0.384",
+    "line too short: hip_hose_1.L needs 0.395 has 0.384"
+   ],
+   "lines_too_short_mm": {
+    "hip_hose_1.L": 11.2
+   }
+  },
+  "action": "A_RL_Forward",
+  "location_keyed_bones": 214
+ },
+ "start_stop": {
+  "robot": "twincab",
+  "clip": "start_stop",
+  "rollouts": "D:\\Developer\\death-metal\\rl-pilot\\multi\\runs\\twincab\\final\\rollouts",
+  "frames": 240,
+  "seconds": 10.0,
+  "fps_rollout": 24,
+  "blend": "D:\\Developer\\death-metal\\rl-pilot\\multi\\bake\\twincab_rl.blend",
+  "scripts": "D:\\Developer\\death-metal\\rl-pilot\\export\\src\\twincab",
+  "lock": true,
+  "z_mapping": "simulator floor = world z = 0.0000 (the lowest sole of the rest pose is lifted to the simulator floor by ground_offset_z 0.0000 m)",
+  "heading_pinned": false,
+  "checks": {
+   "rest_worst_mm": 0.0028,
+   "rest_worst_bone": "cyl_bayout_a.L",
+   "rest_frames_taken_from_blend": [],
+   "rig_bones_missing_in_blend": 0,
+   "blend_bones_not_in_rig": 0,
+   "build_warnings": [],
+   "blender_vs_maths_leg_bones_mm": 0.0007
+  },
+  "mapping": {
+   "note": "rig (solve with the foot solver off, recorded hinge values) minus simulator, before the lock",
+   "against_recorded": {
+    "hull_pos_mm": {
+     "max": 0.0,
+     "mean": 0.0
+    },
+    "hull_rot_deg_max": 1e-05,
+    "sole_centre_mm": {
+     "max": 7.7001,
+     "mean": 0.6424
+    },
+    "sole_corner_mm": {
+     "max": 7.7705,
+     "mean": 0.6539
+    }
+   },
+   "against_recorded_same_instant": {
+    "hull_pos_mm": {
+     "max": 0.0,
+     "mean": 0.0
+    },
+    "hull_rot_deg_max": 1e-05,
+    "sole_centre_mm": {
+     "max": 0.001,
+     "mean": 0.0005
+    },
+    "sole_corner_mm": {
+     "max": 0.0012,
+     "mean": 0.0005
+    }
+   },
+   "same_instant_note": "feet and corners in the rollout are one physics step older than qpos; this row uses the hull and joints of that step (hf_hull, hf_jpos), every 4th frame"
+  },
+  "planted_before_lock": {
+   "planted_frames": 398,
+   "stances": 8,
+   "drift_per_stance_max_mm": 16.082,
+   "drift_per_stance_mean_mm": 7.068,
+   "slip_max_mm_per_frame": 6.939,
+   "slip_mean_mm_per_s": 7.066,
+   "heading_change_per_stance_max_deg": 1.069,
+   "spin_max_deg_per_frame": 0.383,
+   "sole_centre_height_max_mm_while_flat": 2.072,
+   "sole_tilt_max_deg_while_flat": 0.315,
+   "below_ground_max_mm": 8.024,
+   "stance_list": [
+    {
+     "foot": "L",
+     "frames": [
+      1,
+      41
+     ],
+     "drift_mm": 1.046,
+     "heading_change_deg": 0.017
+    },
+    {
+     "foot": "L",
+     "frames": [
+      55,
+      89
+     ],
+     "drift_mm": 7.531,
+     "heading_change_deg": 0.458
+    },
+    {
+     "foot": "L",
+     "frames": [
+      104,
+      137
+     ],
+     "drift_mm": 5.206,
+     "heading_change_deg": 0.171
+    },
+    {
+     "foot": "L",
+     "frames": [
+      152,
+      240
+     ],
+     "drift_mm": 16.082,
+     "heading_change_deg": 1.069
+    },
+    {
+     "foot": "R",
+     "frames": [
+      1,
+      64
+     ],
+     "drift_mm": 8.823,
+     "heading_change_deg": 0.261
+    },
+    {
+     "foot": "R",
+     "frames": [
+      81,
+      113
+     ],
+     "drift_mm": 8.696,
+     "heading_change_deg": 0.188
+    },
+    {
+     "foot": "R",
+     "frames": [
+      128,
+      161
+     ],
+     "drift_mm": 5.839,
+     "heading_change_deg": 0.288
+    },
+    {
+     "foot": "R",
+     "frames": [
+      173,
+      240
+     ],
+     "drift_mm": 3.319,
+     "heading_change_deg": 0.43
+    }
+   ]
+  },
+  "joints_before_lock": {
+   "past_limit_max_deg": 0.0,
+   "past_limit_joint": null,
+   "frames_at_or_past_limit": {}
+  },
+  "contact": {
+   "L": {
+    "flat_frames": 178,
+    "stance_frames": 200,
+    "skid_frames": 1,
+    "pinned_frames": 199
+   },
+   "R": {
+    "flat_frames": 180,
+    "stance_frames": 200,
+    "skid_frames": 1,
+    "pinned_frames": 199
+   }
+  },
+  "lock_pass": {
+   "stances": 8,
+   "pins_moved_for_reach": 0,
+   "max_pin_offset_mm": 19.5543,
+   "max_heading_change_deg": 0.0,
+   "max_joint_change_deg": 1.0313,
+   "max_joint_change_joint": "foot_roll.L",
+   "max_joint_change_frame": 154,
+   "mean_joint_change_deg": 0.0511,
+   "max_joint_change_per_joint_deg": {
+    "hip_ab.L": 0.398,
+    "thigh.L": 0.133,
+    "shank.L": 0.335,
+    "shin.L": 0.35,
+    "foot.L": 0.457,
+    "foot_roll.L": 1.031,
+    "hip_ab.R": 0.136,
+    "thigh.R": 0.144,
+    "shank.R": 0.717,
+    "shin.R": 0.737,
+    "foot.R": 0.734,
+    "foot_roll.R": 0.51
+   },
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_planted_horizontal_max_mm": 0.0,
+   "ik_residual_air_horizontal_max_mm": 0.0,
+   "ik_residual_planted_max_deg": 0.0,
+   "ik_residual_air_max_mm": 0.0001,
+   "ik_residual_air_max_deg": 0.0,
+   "raised_out_of_ground_max_mm": 7.1906,
+   "sim_past_limit_max_deg": 0.0,
+   "sim_coupling_error_max_deg": 0.0799,
+   "frames_on_joint_stop": 0,
+   "joints_on_stop": {}
+  },
+  "planted_after_lock": {
+   "planted_frames": 398,
+   "stances": 8,
+   "drift_per_stance_max_mm": 0.0,
+   "drift_per_stance_mean_mm": 0.0,
+   "slip_max_mm_per_frame": 0.0,
+   "slip_mean_mm_per_s": 0.0,
+   "heading_change_per_stance_max_deg": 1.127,
+   "spin_max_deg_per_frame": 0.375,
+   "sole_centre_height_max_mm_while_flat": 0.0,
+   "sole_tilt_max_deg_while_flat": 0.0,
+   "below_ground_max_mm": 0.0,
+   "stance_list": [
+    {
+     "foot": "L",
+     "frames": [
+      1,
+      41
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.011
+    },
+    {
+     "foot": "L",
+     "frames": [
+      55,
+      89
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.426
+    },
+    {
+     "foot": "L",
+     "frames": [
+      104,
+      137
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.195
+    },
+    {
+     "foot": "L",
+     "frames": [
+      152,
+      240
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 1.127
+    },
+    {
+     "foot": "R",
+     "frames": [
+      1,
+      64
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.254
+    },
+    {
+     "foot": "R",
+     "frames": [
+      81,
+      113
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.199
+    },
+    {
+     "foot": "R",
+     "frames": [
+      128,
+      161
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.233
+    },
+    {
+     "foot": "R",
+     "frames": [
+      173,
+      240
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.432
+    }
+   ]
+  },
+  "joints_after_lock": {
+   "past_limit_max_deg": 0.0,
+   "past_limit_joint": null,
+   "frames_at_or_past_limit": {}
+  },
+  "final_solve": {
+   "drift_per_stance_max_mm": 0.001,
+   "slip_max_mm_per_frame": 0.001,
+   "below_ground_max_mm": 0.001,
+   "sole_centre_height_max_mm_while_flat": 0.001,
+   "sole_tilt_max_deg_while_flat": 0.034,
+   "cylinder_past_build_travel_mm": {
+    "hip.L": {
+     "shorter_than_sized": 0.0,
+     "longer_than_sized": 28.7
+    },
+    "hip.R": {
+     "shorter_than_sized": 0.0,
+     "longer_than_sized": 31.2
+    }
+   },
+   "cylinder_travel_m": {
+    "hip.L": [
+     1.0927,
+     1.2969,
+     0.9449,
+     1.2682
+    ],
+    "knee.L": [
+     0.6557,
+     0.6937,
+     0.6404,
+     0.752
+    ],
+    "ank.L": [
+     0.8307,
+     1.0063,
+     0.6657,
+     1.1204
+    ],
+    "damp.L": [
+     0.7239,
+     0.7911,
+     0.6592,
+     0.8594
+    ],
+    "ab.L": [
+     0.4658,
+     0.5242,
+     0.4629,
+     0.5629
+    ],
+    "tilt.L": [
+     1.053,
+     1.053,
+     0.8735,
+     1.1923
+    ],
+    "hip.R": [
+     1.0413,
+     1.2994,
+     0.9434,
+     1.2682
+    ],
+    "knee.R": [
+     0.6645,
+     0.7036,
+     0.6404,
+     0.7511
+    ],
+    "ank.R": [
+     0.8097,
+     1.0177,
+     0.6657,
+     1.1204
+    ],
+    "damp.R": [
+     0.7432,
+     0.8043,
+     0.6592,
+     0.8584
+    ],
+    "ab.R": [
+     0.4663,
+     0.543,
+     0.4639,
+     0.5673
+    ],
+    "tilt.R": [
+     1.5359,
+     1.5359,
+     1.3533,
+     1.6787
+    ],
+    "bayin.L": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "bayout.L": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "shield.L": [
+     0.7,
+     0.7,
+     0.7,
+     1.1917
+    ],
+    "lift.L": [
+     1.0997,
+     1.0997,
+     0.8242,
+     1.0997
+    ],
+    "bayin.R": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "bayout.R": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "shield.R": [
+     0.7,
+     0.7,
+     0.7,
+     1.1917
+    ],
+    "lift.R": [
+     1.0997,
+     1.0997,
+     0.8242,
+     1.0997
+    ]
+   },
+   "warnings": [
+    "line too short: hip_hose_1.L needs 0.384 has 0.384",
+    "line too short: hip_hose_1.L needs 0.386 has 0.384",
+    "line too short: hip_hose_1.L needs 0.387 has 0.384",
+    "line too short: hip_hose_1.L needs 0.389 has 0.384",
+    "line too short: hip_hose_1.L needs 0.391 has 0.384",
+    "line too short: hip_hose_1.L needs 0.392 has 0.384",
+    "line too short: hip_hose_1.L needs 0.393 has 0.384",
+    "line too short: hip_hose_1.L needs 0.394 has 0.384",
+    "line too short: hip_hose_1.L needs 0.395 has 0.384",
+    "line too short: hip_hose_1.R needs 0.384 has 0.384",
+    "line too short: hip_hose_1.R needs 0.385 has 0.384",
+    "line too short: hip_hose_1.R needs 0.386 has 0.384",
+    "line too short: hip_hose_1.R needs 0.387 has 0.384",
+    "line too short: hip_hose_1.R needs 0.389 has 0.384",
+    "line too short: hip_hose_1.R needs 0.391 has 0.384",
+    "line too short: hip_hose_1.R needs 0.392 has 0.384",
+    "line too short: hip_hose_1.R needs 0.393 has 0.384",
+    "line too short: hip_hose_1.R needs 0.394 has 0.384",
+    "line too short: hip_hose_1.R needs 0.395 has 0.384",
+    "line too short: hip_hose_1.R needs 0.396 has 0.384",
+    "line too short: hip_hose_1.R needs 0.397 has 0.384",
+    "line too short: hip_hose_1.R needs 0.398 has 0.384"
+   ],
+   "lines_too_short_mm": {
+    "hip_hose_1.L": 11.4,
+    "hip_hose_1.R": 14.4
+   }
+  },
+  "action": "A_RL_Start_Stop",
+  "location_keyed_bones": 156
+ },
+ "shove": {
+  "robot": "twincab",
+  "clip": "shove",
+  "rollouts": "D:\\Developer\\death-metal\\rl-pilot\\multi\\runs\\twincab\\final\\rollouts",
+  "frames": 192,
+  "seconds": 8.0,
+  "fps_rollout": 24,
+  "blend": "D:\\Developer\\death-metal\\rl-pilot\\multi\\bake\\twincab_rl.blend",
+  "scripts": "D:\\Developer\\death-metal\\rl-pilot\\export\\src\\twincab",
+  "lock": true,
+  "z_mapping": "simulator floor = world z = 0.0000 (the lowest sole of the rest pose is lifted to the simulator floor by ground_offset_z 0.0000 m)",
+  "heading_pinned": false,
+  "checks": {
+   "rest_worst_mm": 0.0028,
+   "rest_worst_bone": "cyl_bayout_a.L",
+   "rest_frames_taken_from_blend": [],
+   "rig_bones_missing_in_blend": 0,
+   "blend_bones_not_in_rig": 0,
+   "build_warnings": [],
+   "blender_vs_maths_leg_bones_mm": 0.0006
+  },
+  "mapping": {
+   "note": "rig (solve with the foot solver off, recorded hinge values) minus simulator, before the lock",
+   "against_recorded": {
+    "hull_pos_mm": {
+     "max": 0.0,
+     "mean": 0.0
+    },
+    "hull_rot_deg_max": 1e-05,
+    "sole_centre_mm": {
+     "max": 0.0092,
+     "mean": 0.0008
+    },
+    "sole_corner_mm": {
+     "max": 0.0198,
+     "mean": 0.0009
+    }
+   },
+   "against_recorded_same_instant": {
+    "hull_pos_mm": {
+     "max": 0.0,
+     "mean": 0.0
+    },
+    "hull_rot_deg_max": 1e-05,
+    "sole_centre_mm": {
+     "max": 0.0011,
+     "mean": 0.0005
+    },
+    "sole_corner_mm": {
+     "max": 0.0012,
+     "mean": 0.0005
+    }
+   },
+   "same_instant_note": "feet and corners in the rollout are one physics step older than qpos; this row uses the hull and joints of that step (hf_hull, hf_jpos), every 4th frame"
+  },
+  "planted_before_lock": {
+   "planted_frames": 384,
+   "stances": 2,
+   "drift_per_stance_max_mm": 1.937,
+   "drift_per_stance_mean_mm": 1.836,
+   "slip_max_mm_per_frame": 0.168,
+   "slip_mean_mm_per_s": 0.307,
+   "heading_change_per_stance_max_deg": 0.029,
+   "spin_max_deg_per_frame": 0.0,
+   "sole_centre_height_max_mm_while_flat": 0.495,
+   "sole_tilt_max_deg_while_flat": 0.04,
+   "below_ground_max_mm": 0.736,
+   "stance_list": [
+    {
+     "foot": "L",
+     "frames": [
+      1,
+      192
+     ],
+     "drift_mm": 1.937,
+     "heading_change_deg": 0.023
+    },
+    {
+     "foot": "R",
+     "frames": [
+      1,
+      192
+     ],
+     "drift_mm": 1.736,
+     "heading_change_deg": 0.029
+    }
+   ]
+  },
+  "joints_before_lock": {
+   "past_limit_max_deg": 0.0,
+   "past_limit_joint": null,
+   "frames_at_or_past_limit": {}
+  },
+  "contact": {
+   "L": {
+    "flat_frames": 192,
+    "stance_frames": 192,
+    "skid_frames": 0,
+    "pinned_frames": 192
+   },
+   "R": {
+    "flat_frames": 192,
+    "stance_frames": 192,
+    "skid_frames": 0,
+    "pinned_frames": 192
+   }
+  },
+  "lock_pass": {
+   "stances": 2,
+   "pins_moved_for_reach": 0,
+   "max_pin_offset_mm": 1.0633,
+   "max_heading_change_deg": 0.0,
+   "max_joint_change_deg": 0.0452,
+   "max_joint_change_joint": "foot_roll.R",
+   "max_joint_change_frame": 50,
+   "mean_joint_change_deg": 0.0177,
+   "max_joint_change_per_joint_deg": {
+    "hip_ab.L": 0.029,
+    "thigh.L": 0.024,
+    "shank.L": 0.042,
+    "shin.L": 0.012,
+    "foot.L": 0.035,
+    "foot_roll.L": 0.032,
+    "hip_ab.R": 0.026,
+    "thigh.R": 0.021,
+    "shank.R": 0.044,
+    "shin.R": 0.013,
+    "foot.R": 0.026,
+    "foot_roll.R": 0.045
+   },
+   "ik_residual_planted_max_mm": 0.0,
+   "ik_residual_planted_horizontal_max_mm": 0.0,
+   "ik_residual_air_horizontal_max_mm": 0.0,
+   "ik_residual_planted_max_deg": 0.0,
+   "ik_residual_air_max_mm": 0.0,
+   "ik_residual_air_max_deg": 0.0,
+   "raised_out_of_ground_max_mm": 0.0,
+   "sim_past_limit_max_deg": 0.0,
+   "sim_coupling_error_max_deg": 0.0415,
+   "frames_on_joint_stop": 0,
+   "joints_on_stop": {}
+  },
+  "planted_after_lock": {
+   "planted_frames": 384,
+   "stances": 2,
+   "drift_per_stance_max_mm": 0.0,
+   "drift_per_stance_mean_mm": 0.0,
+   "slip_max_mm_per_frame": 0.0,
+   "slip_mean_mm_per_s": 0.0,
+   "heading_change_per_stance_max_deg": 0.026,
+   "spin_max_deg_per_frame": 0.0,
+   "sole_centre_height_max_mm_while_flat": 0.0,
+   "sole_tilt_max_deg_while_flat": 0.0,
+   "below_ground_max_mm": 0.0,
+   "stance_list": [
+    {
+     "foot": "L",
+     "frames": [
+      1,
+      192
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.026
+    },
+    {
+     "foot": "R",
+     "frames": [
+      1,
+      192
+     ],
+     "drift_mm": 0.0,
+     "heading_change_deg": 0.026
+    }
+   ]
+  },
+  "joints_after_lock": {
+   "past_limit_max_deg": 0.0,
+   "past_limit_joint": null,
+   "frames_at_or_past_limit": {}
+  },
+  "final_solve": {
+   "drift_per_stance_max_mm": 0.001,
+   "slip_max_mm_per_frame": 0.001,
+   "below_ground_max_mm": 0.001,
+   "sole_centre_height_max_mm_while_flat": 0.001,
+   "sole_tilt_max_deg_while_flat": 0.044,
+   "cylinder_past_build_travel_mm": {},
+   "cylinder_travel_m": {
+    "hip.L": [
+     1.1209,
+     1.1394,
+     0.9449,
+     1.2682
+    ],
+    "knee.L": [
+     0.6795,
+     0.6812,
+     0.6404,
+     0.752
+    ],
+    "ank.L": [
+     0.9502,
+     0.9632,
+     0.6657,
+     1.1204
+    ],
+    "damp.L": [
+     0.7698,
+     0.7725,
+     0.6592,
+     0.8594
+    ],
+    "ab.L": [
+     0.5197,
+     0.5253,
+     0.4629,
+     0.5629
+    ],
+    "tilt.L": [
+     1.053,
+     1.053,
+     0.8735,
+     1.1923
+    ],
+    "hip.R": [
+     1.1198,
+     1.1387,
+     0.9434,
+     1.2682
+    ],
+    "knee.R": [
+     0.6798,
+     0.6823,
+     0.6404,
+     0.7511
+    ],
+    "ank.R": [
+     0.9507,
+     0.9641,
+     0.6657,
+     1.1204
+    ],
+    "damp.R": [
+     0.7703,
+     0.7742,
+     0.6592,
+     0.8584
+    ],
+    "ab.R": [
+     0.5075,
+     0.5132,
+     0.4639,
+     0.5673
+    ],
+    "tilt.R": [
+     1.5359,
+     1.5359,
+     1.3533,
+     1.6787
+    ],
+    "bayin.L": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "bayout.L": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "shield.L": [
+     0.7,
+     0.7,
+     0.7,
+     1.1917
+    ],
+    "lift.L": [
+     1.0997,
+     1.0997,
+     0.8242,
+     1.0997
+    ],
+    "bayin.R": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "bayout.R": [
+     0.5001,
+     0.5001,
+     0.5001,
+     0.7264
+    ],
+    "shield.R": [
+     0.7,
+     0.7,
+     0.7,
+     1.1917
+    ],
+    "lift.R": [
+     1.0997,
+     1.0997,
+     0.8242,
+     1.0997
+    ]
+   },
+   "warnings": [],
+   "lines_too_short_mm": {}
+  },
+  "action": "A_RL_Shove",
+  "location_keyed_bones": 148
+ }
+}

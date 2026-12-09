@@ -1,0 +1,9877 @@
+{
+ "total_kg": 3534.4093116920844,
+ "com_rest": [
+  -0.31384514690783666,
+  0.006699226872693632,
+  1.6910745200132258
+ ],
+ "bones": {
+  "root": {
+   "parent": null,
+   "head": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pelvis": {
+   "parent": "root",
+   "head": [
+    0.0,
+    0.0,
+    1.1
+   ]
+  },
+  "body": {
+   "parent": "pelvis",
+   "head": [
+    0.0,
+    0.0,
+    1.34
+   ]
+  },
+  "fan": {
+   "parent": "body",
+   "head": [
+    -0.66,
+    0.0,
+    1.86
+   ]
+  },
+  "head_pan": {
+   "parent": "body",
+   "head": [
+    0.5,
+    0.0,
+    1.755
+   ]
+  },
+  "head_tilt": {
+   "parent": "head_pan",
+   "head": [
+    0.5,
+    0.0,
+    1.705
+   ]
+  },
+  "mast": {
+   "parent": "body",
+   "head": [
+    -0.37,
+    0.0,
+    2.37
+   ]
+  },
+  "radar": {
+   "parent": "mast",
+   "head": [
+    -0.92,
+    0.0,
+    2.37
+   ]
+  },
+  "cyl_mast_b": {
+   "parent": "mast",
+   "head": [
+    -0.4266,
+    0.0,
+    2.4266
+   ]
+  },
+  "louvre_0": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.725
+   ]
+  },
+  "cyl_louvre_tie_a": {
+   "parent": "louvre_0",
+   "head": [
+    -0.805,
+    0.215,
+    1.725
+   ]
+  },
+  "louvre_1": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.781
+   ]
+  },
+  "louvre_2": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.837
+   ]
+  },
+  "cyl_louvre_b": {
+   "parent": "louvre_2",
+   "head": [
+    -0.815,
+    -0.215,
+    1.837
+   ]
+  },
+  "louvre_3": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.893
+   ]
+  },
+  "louvre_4": {
+   "parent": "body",
+   "head": [
+    -0.775,
+    0.0,
+    1.949
+   ]
+  },
+  "cyl_louvre_tie_b": {
+   "parent": "louvre_4",
+   "head": [
+    -0.805,
+    0.215,
+    1.949
+   ]
+  },
+  "lid.L": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    0.27,
+    2.4225
+   ]
+  },
+  "latch.L": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    0.637,
+    2.4
+   ]
+  },
+  "rack.L": {
+   "parent": "body",
+   "head": [
+    -2.01,
+    0.45,
+    1.76
+   ]
+  },
+  "bank.L": {
+   "parent": "rack.L",
+   "head": [
+    -2.01,
+    0.45,
+    1.76
+   ]
+  },
+  "msl.L.9": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.145
+   ]
+  },
+  "msl.L.10": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.145
+   ]
+  },
+  "msl.L.11": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.145
+   ]
+  },
+  "msl.L.12": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.245
+   ]
+  },
+  "msl.L.13": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.245
+   ]
+  },
+  "msl.L.14": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.245
+   ]
+  },
+  "msl.L.15": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.345
+   ]
+  },
+  "msl.L.16": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.345
+   ]
+  },
+  "msl.L.17": {
+   "parent": "bank.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.345
+   ]
+  },
+  "msl.L.0": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.37,
+    1.815
+   ]
+  },
+  "msl.L.1": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.45,
+    1.815
+   ]
+  },
+  "msl.L.2": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.53,
+    1.815
+   ]
+  },
+  "msl.L.3": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.37,
+    1.915
+   ]
+  },
+  "msl.L.4": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.45,
+    1.915
+   ]
+  },
+  "msl.L.5": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.53,
+    1.915
+   ]
+  },
+  "msl.L.6": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.37,
+    2.015
+   ]
+  },
+  "msl.L.7": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.45,
+    2.015
+   ]
+  },
+  "msl.L.8": {
+   "parent": "rack.L",
+   "head": [
+    -1.95,
+    0.53,
+    2.015
+   ]
+  },
+  "cyl_rack_b.L": {
+   "parent": "rack.L",
+   "head": [
+    -1.72,
+    0.45,
+    1.715
+   ]
+  },
+  "lid.R": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    -0.27,
+    2.4225
+   ]
+  },
+  "latch.R": {
+   "parent": "body",
+   "head": [
+    -1.2,
+    -0.637,
+    2.4
+   ]
+  },
+  "rack.R": {
+   "parent": "body",
+   "head": [
+    -2.01,
+    -0.45,
+    1.76
+   ]
+  },
+  "bank.R": {
+   "parent": "rack.R",
+   "head": [
+    -2.01,
+    -0.45,
+    1.76
+   ]
+  },
+  "msl.R.9": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.145
+   ]
+  },
+  "msl.R.10": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.145
+   ]
+  },
+  "msl.R.11": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.145
+   ]
+  },
+  "msl.R.12": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.245
+   ]
+  },
+  "msl.R.13": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.245
+   ]
+  },
+  "msl.R.14": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.245
+   ]
+  },
+  "msl.R.15": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.345
+   ]
+  },
+  "msl.R.16": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.345
+   ]
+  },
+  "msl.R.17": {
+   "parent": "bank.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.345
+   ]
+  },
+  "msl.R.0": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.37,
+    1.815
+   ]
+  },
+  "msl.R.1": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.45,
+    1.815
+   ]
+  },
+  "msl.R.2": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.53,
+    1.815
+   ]
+  },
+  "msl.R.3": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.37,
+    1.915
+   ]
+  },
+  "msl.R.4": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.45,
+    1.915
+   ]
+  },
+  "msl.R.5": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.53,
+    1.915
+   ]
+  },
+  "msl.R.6": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.37,
+    2.015
+   ]
+  },
+  "msl.R.7": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.45,
+    2.015
+   ]
+  },
+  "msl.R.8": {
+   "parent": "rack.R",
+   "head": [
+    -1.95,
+    -0.53,
+    2.015
+   ]
+  },
+  "cyl_rack_b.R": {
+   "parent": "rack.R",
+   "head": [
+    -1.72,
+    -0.45,
+    1.715
+   ]
+  },
+  "chin": {
+   "parent": "body",
+   "head": [
+    0.32,
+    0.0,
+    1.655
+   ]
+  },
+  "cyl_chin_b": {
+   "parent": "chin",
+   "head": [
+    0.245,
+    0.0,
+    1.4
+   ]
+  },
+  "stubs.L": {
+   "parent": "body",
+   "head": [
+    0.0,
+    0.378,
+    2.241
+   ]
+  },
+  "ring_pan.L": {
+   "parent": "body",
+   "head": [
+    -0.444,
+    0.745,
+    2.216
+   ]
+  },
+  "ring_roll.L": {
+   "parent": "ring_pan.L",
+   "head": [
+    -0.444,
+    0.745,
+    2.316
+   ]
+  },
+  "wh_aerial_out_L_1": {
+   "parent": "ring_pan.L",
+   "head": [
+    -0.414,
+    0.745,
+    2.436
+   ]
+  },
+  "wh_aerial_out_L_2": {
+   "parent": "wh_aerial_out_L_1",
+   "head": [
+    -0.414,
+    0.90293,
+    2.61485
+   ]
+  },
+  "wh_aerial_out_L_3": {
+   "parent": "wh_aerial_out_L_2",
+   "head": [
+    -0.414,
+    1.06086,
+    2.79371
+   ]
+  },
+  "wh_aerial_out_L_4": {
+   "parent": "wh_aerial_out_L_3",
+   "head": [
+    -0.414,
+    1.21879,
+    2.97256
+   ]
+  },
+  "wh_aerial_out_L_5": {
+   "parent": "wh_aerial_out_L_4",
+   "head": [
+    -0.414,
+    1.37671,
+    3.15141
+   ]
+  },
+  "claw_yaw.L": {
+   "parent": "body",
+   "head": [
+    0.4,
+    0.8,
+    2.066
+   ]
+  },
+  "claw_raise.L": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.4,
+    0.8,
+    2.006
+   ]
+  },
+  "claw_twist.L": {
+   "parent": "claw_raise.L",
+   "head": [
+    0.4,
+    0.8,
+    2.006
+   ]
+  },
+  "pincer.L": {
+   "parent": "claw_twist.L",
+   "head": [
+    -0.113,
+    0.8,
+    2.358
+   ]
+  },
+  "cyl_pinc_b.L": {
+   "parent": "pincer.L",
+   "head": [
+    -0.013,
+    0.9,
+    2.018
+   ]
+  },
+  "cyl_pinc_a.L": {
+   "parent": "claw_twist.L",
+   "head": [
+    0.3,
+    0.9,
+    1.676
+   ]
+  },
+  "cyl_claw_b.L": {
+   "parent": "claw_raise.L",
+   "head": [
+    0.4,
+    0.737,
+    2.096
+   ]
+  },
+  "cyl_claw_a.L": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.4,
+    0.42,
+    2.096
+   ]
+  },
+  "ln_claw_hose_1_L_1": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.56027,
+    2.09679
+   ]
+  },
+  "ln_claw_hose_1_L_2": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.56755,
+    2.03835
+   ]
+  },
+  "ln_claw_hose_1_L_3": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.61981,
+    2.02147
+   ]
+  },
+  "ln_claw_hose_1_L_4": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.334,
+    0.67883,
+    2.0261
+   ]
+  },
+  "ln_claw_hose_2_L_1": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.56027,
+    2.09679
+   ]
+  },
+  "ln_claw_hose_2_L_2": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.56755,
+    2.03835
+   ]
+  },
+  "ln_claw_hose_2_L_3": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.61981,
+    2.02147
+   ]
+  },
+  "ln_claw_hose_2_L_4": {
+   "parent": "claw_yaw.L",
+   "head": [
+    0.466,
+    0.67883,
+    2.0261
+   ]
+  },
+  "stubs.R": {
+   "parent": "body",
+   "head": [
+    0.0,
+    -0.378,
+    2.241
+   ]
+  },
+  "ring_pan.R": {
+   "parent": "body",
+   "head": [
+    -0.444,
+    -0.745,
+    2.216
+   ]
+  },
+  "ring_roll.R": {
+   "parent": "ring_pan.R",
+   "head": [
+    -0.444,
+    -0.745,
+    2.316
+   ]
+  },
+  "wh_aerial_out_R_1": {
+   "parent": "ring_pan.R",
+   "head": [
+    -0.414,
+    -0.745,
+    2.436
+   ]
+  },
+  "wh_aerial_out_R_2": {
+   "parent": "wh_aerial_out_R_1",
+   "head": [
+    -0.414,
+    -0.90293,
+    2.61485
+   ]
+  },
+  "wh_aerial_out_R_3": {
+   "parent": "wh_aerial_out_R_2",
+   "head": [
+    -0.414,
+    -1.06086,
+    2.79371
+   ]
+  },
+  "wh_aerial_out_R_4": {
+   "parent": "wh_aerial_out_R_3",
+   "head": [
+    -0.414,
+    -1.21879,
+    2.97256
+   ]
+  },
+  "wh_aerial_out_R_5": {
+   "parent": "wh_aerial_out_R_4",
+   "head": [
+    -0.414,
+    -1.37671,
+    3.15141
+   ]
+  },
+  "claw_yaw.R": {
+   "parent": "body",
+   "head": [
+    0.4,
+    -0.8,
+    2.066
+   ]
+  },
+  "claw_raise.R": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.4,
+    -0.8,
+    2.006
+   ]
+  },
+  "claw_twist.R": {
+   "parent": "claw_raise.R",
+   "head": [
+    0.4,
+    -0.8,
+    2.006
+   ]
+  },
+  "pincer.R": {
+   "parent": "claw_twist.R",
+   "head": [
+    -0.113,
+    -0.8,
+    2.358
+   ]
+  },
+  "cyl_pinc_b.R": {
+   "parent": "pincer.R",
+   "head": [
+    -0.013,
+    -0.9,
+    2.018
+   ]
+  },
+  "cyl_pinc_a.R": {
+   "parent": "claw_twist.R",
+   "head": [
+    0.3,
+    -0.9,
+    1.676
+   ]
+  },
+  "cyl_claw_b.R": {
+   "parent": "claw_raise.R",
+   "head": [
+    0.4,
+    -0.737,
+    2.096
+   ]
+  },
+  "cyl_claw_a.R": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.4,
+    -0.42,
+    2.096
+   ]
+  },
+  "ln_claw_hose_1_R_1": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.56027,
+    2.09679
+   ]
+  },
+  "ln_claw_hose_1_R_2": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.56755,
+    2.03835
+   ]
+  },
+  "ln_claw_hose_1_R_3": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.61981,
+    2.02147
+   ]
+  },
+  "ln_claw_hose_1_R_4": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.334,
+    -0.67883,
+    2.0261
+   ]
+  },
+  "ln_claw_hose_2_R_1": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.56027,
+    2.09679
+   ]
+  },
+  "ln_claw_hose_2_R_2": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.56755,
+    2.03835
+   ]
+  },
+  "ln_claw_hose_2_R_3": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.61981,
+    2.02147
+   ]
+  },
+  "ln_claw_hose_2_R_4": {
+   "parent": "claw_yaw.R",
+   "head": [
+    0.466,
+    -0.67883,
+    2.0261
+   ]
+  },
+  "wh_aerial_mid_1_1": {
+   "parent": "body",
+   "head": [
+    0.14,
+    0.01,
+    2.209
+   ]
+  },
+  "wh_aerial_mid_1_2": {
+   "parent": "wh_aerial_mid_1_1",
+   "head": [
+    0.05742,
+    -0.1022,
+    2.35665
+   ]
+  },
+  "wh_aerial_mid_1_3": {
+   "parent": "wh_aerial_mid_1_2",
+   "head": [
+    -0.02517,
+    -0.2144,
+    2.50429
+   ]
+  },
+  "wh_aerial_mid_1_4": {
+   "parent": "wh_aerial_mid_1_3",
+   "head": [
+    -0.10775,
+    -0.32661,
+    2.65194
+   ]
+  },
+  "wh_aerial_mid_2_1": {
+   "parent": "body",
+   "head": [
+    0.14,
+    0.209,
+    2.209
+   ]
+  },
+  "wh_aerial_mid_2_2": {
+   "parent": "wh_aerial_mid_2_1",
+   "head": [
+    0.05742,
+    0.0968,
+    2.35665
+   ]
+  },
+  "wh_aerial_mid_2_3": {
+   "parent": "wh_aerial_mid_2_2",
+   "head": [
+    -0.02517,
+    -0.0154,
+    2.50429
+   ]
+  },
+  "wh_aerial_mid_2_4": {
+   "parent": "wh_aerial_mid_2_3",
+   "head": [
+    -0.10775,
+    -0.12761,
+    2.65194
+   ]
+  },
+  "cyl_mast_a": {
+   "parent": "body",
+   "head": [
+    -0.67,
+    0.0,
+    2.31
+   ]
+  },
+  "cyl_louvre_a": {
+   "parent": "body",
+   "head": [
+    -0.752,
+    -0.215,
+    2.082
+   ]
+  },
+  "cyl_rack_a.L": {
+   "parent": "body",
+   "head": [
+    -0.88,
+    0.45,
+    1.63
+   ]
+  },
+  "cyl_rack_a.R": {
+   "parent": "body",
+   "head": [
+    -0.88,
+    -0.45,
+    1.63
+   ]
+  },
+  "cyl_chin_a": {
+   "parent": "body",
+   "head": [
+    0.19,
+    0.0,
+    1.57
+   ]
+  },
+  "ln_ring_feed_L_1": {
+   "parent": "body",
+   "head": [
+    -0.66463,
+    0.56012,
+    2.17101
+   ]
+  },
+  "ln_ring_feed_L_2": {
+   "parent": "body",
+   "head": [
+    -0.72012,
+    0.60173,
+    2.21723
+   ]
+  },
+  "ln_ring_feed_L_3": {
+   "parent": "body",
+   "head": [
+    -0.75529,
+    0.66488,
+    2.25794
+   ]
+  },
+  "ln_ring_feed_L_4": {
+   "parent": "body",
+   "head": [
+    -0.72731,
+    0.72887,
+    2.29455
+   ]
+  },
+  "ln_ring_sense_L_1": {
+   "parent": "body",
+   "head": [
+    -0.39612,
+    0.50375,
+    2.23787
+   ]
+  },
+  "ln_ring_sense_L_2": {
+   "parent": "body",
+   "head": [
+    -0.41188,
+    0.5259,
+    2.27741
+   ]
+  },
+  "ln_ring_sense_L_3": {
+   "parent": "body",
+   "head": [
+    -0.4203,
+    0.58199,
+    2.28153
+   ]
+  },
+  "ln_ring_sense_L_4": {
+   "parent": "body",
+   "head": [
+    -0.42326,
+    0.63796,
+    2.29145
+   ]
+  },
+  "ln_head_cable_L_1": {
+   "parent": "body",
+   "head": [
+    0.30863,
+    0.055,
+    1.67732
+   ]
+  },
+  "ln_head_cable_L_2": {
+   "parent": "body",
+   "head": [
+    0.36665,
+    0.055,
+    1.66622
+   ]
+  },
+  "ln_head_cable_L_3": {
+   "parent": "body",
+   "head": [
+    0.33194,
+    0.055,
+    1.67369
+   ]
+  },
+  "ln_head_cable_L_4": {
+   "parent": "body",
+   "head": [
+    0.38942,
+    0.055,
+    1.687
+   ]
+  },
+  "ln_ring_feed_R_1": {
+   "parent": "body",
+   "head": [
+    -0.66463,
+    -0.56012,
+    2.17101
+   ]
+  },
+  "ln_ring_feed_R_2": {
+   "parent": "body",
+   "head": [
+    -0.72012,
+    -0.60173,
+    2.21723
+   ]
+  },
+  "ln_ring_feed_R_3": {
+   "parent": "body",
+   "head": [
+    -0.75529,
+    -0.66488,
+    2.25794
+   ]
+  },
+  "ln_ring_feed_R_4": {
+   "parent": "body",
+   "head": [
+    -0.72731,
+    -0.72887,
+    2.29455
+   ]
+  },
+  "ln_ring_sense_R_1": {
+   "parent": "body",
+   "head": [
+    -0.39612,
+    -0.50375,
+    2.23787
+   ]
+  },
+  "ln_ring_sense_R_2": {
+   "parent": "body",
+   "head": [
+    -0.41188,
+    -0.5259,
+    2.27741
+   ]
+  },
+  "ln_ring_sense_R_3": {
+   "parent": "body",
+   "head": [
+    -0.4203,
+    -0.58199,
+    2.28153
+   ]
+  },
+  "ln_ring_sense_R_4": {
+   "parent": "body",
+   "head": [
+    -0.42326,
+    -0.63796,
+    2.29145
+   ]
+  },
+  "ln_head_cable_R_1": {
+   "parent": "body",
+   "head": [
+    0.30863,
+    -0.055,
+    1.67732
+   ]
+  },
+  "ln_head_cable_R_2": {
+   "parent": "body",
+   "head": [
+    0.36665,
+    -0.055,
+    1.66622
+   ]
+  },
+  "ln_head_cable_R_3": {
+   "parent": "body",
+   "head": [
+    0.33194,
+    -0.055,
+    1.67369
+   ]
+  },
+  "ln_head_cable_R_4": {
+   "parent": "body",
+   "head": [
+    0.38942,
+    -0.055,
+    1.687
+   ]
+  },
+  "ln_rack_hose_L_1": {
+   "parent": "body",
+   "head": [
+    -1.80015,
+    0.307,
+    1.91989
+   ]
+  },
+  "ln_rack_hose_L_2": {
+   "parent": "body",
+   "head": [
+    -1.8011,
+    0.307,
+    1.87979
+   ]
+  },
+  "ln_rack_hose_L_3": {
+   "parent": "body",
+   "head": [
+    -1.8089,
+    0.307,
+    1.88021
+   ]
+  },
+  "ln_rack_hose_L_4": {
+   "parent": "body",
+   "head": [
+    -1.80985,
+    0.307,
+    1.84011
+   ]
+  },
+  "ln_rack_hose_R_1": {
+   "parent": "body",
+   "head": [
+    -1.80015,
+    -0.307,
+    1.91989
+   ]
+  },
+  "ln_rack_hose_R_2": {
+   "parent": "body",
+   "head": [
+    -1.8011,
+    -0.307,
+    1.87979
+   ]
+  },
+  "ln_rack_hose_R_3": {
+   "parent": "body",
+   "head": [
+    -1.8089,
+    -0.307,
+    1.88021
+   ]
+  },
+  "ln_rack_hose_R_4": {
+   "parent": "body",
+   "head": [
+    -1.80985,
+    -0.307,
+    1.84011
+   ]
+  },
+  "ln_mast_cable_1": {
+   "parent": "body",
+   "head": [
+    -0.34896,
+    0.12216,
+    2.35578
+   ]
+  },
+  "ln_mast_cable_2": {
+   "parent": "body",
+   "head": [
+    -0.41001,
+    0.13278,
+    2.37712
+   ]
+  },
+  "ln_mast_cable_3": {
+   "parent": "body",
+   "head": [
+    -0.47579,
+    0.13582,
+    2.38037
+   ]
+  },
+  "ln_mast_cable_4": {
+   "parent": "body",
+   "head": [
+    -0.53922,
+    0.12044,
+    2.37498
+   ]
+  },
+  "hip_yaw.FL": {
+   "parent": "pelvis",
+   "head": [
+    0.38,
+    0.17,
+    1.1
+   ]
+  },
+  "thigh.FL": {
+   "parent": "hip_yaw.FL",
+   "head": [
+    0.40536,
+    0.22438,
+    1.1
+   ]
+  },
+  "shin.FL": {
+   "parent": "thigh.FL",
+   "head": [
+    0.74514,
+    0.95305,
+    1.295
+   ]
+  },
+  "lower.FL": {
+   "parent": "shin.FL",
+   "head": [
+    0.70668,
+    0.87058,
+    0.705
+   ]
+  },
+  "pad.FL": {
+   "parent": "lower.FL",
+   "head": [
+    0.98519,
+    1.46783,
+    0.04
+   ]
+  },
+  "cyl_ank_b.FL": {
+   "parent": "lower.FL",
+   "head": [
+    0.87036,
+    1.00389,
+    0.675
+   ]
+  },
+  "cyl_knee_b.FL": {
+   "parent": "shin.FL",
+   "head": [
+    0.73669,
+    0.93492,
+    1.455
+   ]
+  },
+  "cyl_ank_a.FL": {
+   "parent": "shin.FL",
+   "head": [
+    0.8729,
+    1.00933,
+    1.195
+   ]
+  },
+  "ln_ank_cable_FL_1": {
+   "parent": "shin.FL",
+   "head": [
+    0.94126,
+    0.78847,
+    0.79889
+   ]
+  },
+  "ln_ank_cable_FL_2": {
+   "parent": "shin.FL",
+   "head": [
+    0.9637,
+    0.81246,
+    0.70096
+   ]
+  },
+  "ln_ank_cable_FL_3": {
+   "parent": "shin.FL",
+   "head": [
+    0.95449,
+    0.85534,
+    0.60701
+   ]
+  },
+  "ln_ank_cable_FL_4": {
+   "parent": "shin.FL",
+   "head": [
+    0.91406,
+    0.91031,
+    0.52951
+   ]
+  },
+  "wh_hose_FL_1_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.59078,
+    0.38066,
+    0.91
+   ]
+  },
+  "wh_hose_FL_1_2": {
+   "parent": "wh_hose_FL_1_1",
+   "head": [
+    0.59078,
+    0.38066,
+    0.86333
+   ]
+  },
+  "wh_hose_FL_1_3": {
+   "parent": "wh_hose_FL_1_2",
+   "head": [
+    0.59078,
+    0.38066,
+    0.81667
+   ]
+  },
+  "wh_hose_FL_2_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.62881,
+    0.46223,
+    0.91
+   ]
+  },
+  "wh_hose_FL_2_2": {
+   "parent": "wh_hose_FL_2_1",
+   "head": [
+    0.62881,
+    0.46223,
+    0.85667
+   ]
+  },
+  "wh_hose_FL_2_3": {
+   "parent": "wh_hose_FL_2_2",
+   "head": [
+    0.62881,
+    0.46223,
+    0.80333
+   ]
+  },
+  "wh_hose_FL_3_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.66685,
+    0.54379,
+    0.91
+   ]
+  },
+  "wh_hose_FL_3_2": {
+   "parent": "wh_hose_FL_3_1",
+   "head": [
+    0.66685,
+    0.54379,
+    0.87
+   ]
+  },
+  "wh_hose_FL_3_3": {
+   "parent": "wh_hose_FL_3_2",
+   "head": [
+    0.66685,
+    0.54379,
+    0.83
+   ]
+  },
+  "cyl_lift_b.FL": {
+   "parent": "thigh.FL",
+   "head": [
+    0.48143,
+    0.38751,
+    0.86
+   ]
+  },
+  "cyl_knee_a.FL": {
+   "parent": "thigh.FL",
+   "head": [
+    0.54905,
+    0.53252,
+    1.27
+   ]
+  },
+  "ln_knee_hose_FL_1": {
+   "parent": "thigh.FL",
+   "head": [
+    0.80313,
+    0.67527,
+    1.25637
+   ]
+  },
+  "ln_knee_hose_FL_2": {
+   "parent": "thigh.FL",
+   "head": [
+    0.87617,
+    0.71264,
+    1.22798
+   ]
+  },
+  "ln_knee_hose_FL_3": {
+   "parent": "thigh.FL",
+   "head": [
+    0.9307,
+    0.76702,
+    1.1873
+   ]
+  },
+  "ln_knee_hose_FL_4": {
+   "parent": "thigh.FL",
+   "head": [
+    0.95885,
+    0.83284,
+    1.13851
+   ]
+  },
+  "cyl_lift_a.FL": {
+   "parent": "hip_yaw.FL",
+   "head": [
+    0.40113,
+    0.21532,
+    0.4
+   ]
+  },
+  "hip_yaw.FR": {
+   "parent": "pelvis",
+   "head": [
+    0.38,
+    -0.17,
+    1.1
+   ]
+  },
+  "thigh.FR": {
+   "parent": "hip_yaw.FR",
+   "head": [
+    0.40536,
+    -0.22438,
+    1.1
+   ]
+  },
+  "shin.FR": {
+   "parent": "thigh.FR",
+   "head": [
+    0.74514,
+    -0.95305,
+    1.295
+   ]
+  },
+  "lower.FR": {
+   "parent": "shin.FR",
+   "head": [
+    0.70668,
+    -0.87058,
+    0.705
+   ]
+  },
+  "pad.FR": {
+   "parent": "lower.FR",
+   "head": [
+    0.98519,
+    -1.46783,
+    0.04
+   ]
+  },
+  "cyl_ank_b.FR": {
+   "parent": "lower.FR",
+   "head": [
+    0.7036,
+    -1.08166,
+    0.675
+   ]
+  },
+  "cyl_knee_b.FR": {
+   "parent": "shin.FR",
+   "head": [
+    0.73669,
+    -0.93492,
+    1.455
+   ]
+  },
+  "cyl_ank_a.FR": {
+   "parent": "shin.FR",
+   "head": [
+    0.70614,
+    -1.08709,
+    1.195
+   ]
+  },
+  "ln_ank_cable_FR_1": {
+   "parent": "shin.FR",
+   "head": [
+    0.94126,
+    -0.78847,
+    0.79889
+   ]
+  },
+  "ln_ank_cable_FR_2": {
+   "parent": "shin.FR",
+   "head": [
+    0.9637,
+    -0.81246,
+    0.70096
+   ]
+  },
+  "ln_ank_cable_FR_3": {
+   "parent": "shin.FR",
+   "head": [
+    0.95449,
+    -0.85534,
+    0.60701
+   ]
+  },
+  "ln_ank_cable_FR_4": {
+   "parent": "shin.FR",
+   "head": [
+    0.91406,
+    -0.91031,
+    0.52951
+   ]
+  },
+  "wh_hose_FR_1_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.40589,
+    -0.46687,
+    0.91
+   ]
+  },
+  "wh_hose_FR_1_2": {
+   "parent": "wh_hose_FR_1_1",
+   "head": [
+    0.40589,
+    -0.46687,
+    0.86333
+   ]
+  },
+  "wh_hose_FR_1_3": {
+   "parent": "wh_hose_FR_1_2",
+   "head": [
+    0.40589,
+    -0.46687,
+    0.81667
+   ]
+  },
+  "wh_hose_FR_2_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.44393,
+    -0.54844,
+    0.91
+   ]
+  },
+  "wh_hose_FR_2_2": {
+   "parent": "wh_hose_FR_2_1",
+   "head": [
+    0.44393,
+    -0.54844,
+    0.85667
+   ]
+  },
+  "wh_hose_FR_2_3": {
+   "parent": "wh_hose_FR_2_2",
+   "head": [
+    0.44393,
+    -0.54844,
+    0.80333
+   ]
+  },
+  "wh_hose_FR_3_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.48196,
+    -0.63001,
+    0.91
+   ]
+  },
+  "wh_hose_FR_3_2": {
+   "parent": "wh_hose_FR_3_1",
+   "head": [
+    0.48196,
+    -0.63001,
+    0.87
+   ]
+  },
+  "wh_hose_FR_3_3": {
+   "parent": "wh_hose_FR_3_2",
+   "head": [
+    0.48196,
+    -0.63001,
+    0.83
+   ]
+  },
+  "cyl_lift_b.FR": {
+   "parent": "thigh.FR",
+   "head": [
+    0.48143,
+    -0.38751,
+    0.86
+   ]
+  },
+  "cyl_knee_a.FR": {
+   "parent": "thigh.FR",
+   "head": [
+    0.54905,
+    -0.53252,
+    1.27
+   ]
+  },
+  "ln_knee_hose_FR_1": {
+   "parent": "thigh.FR",
+   "head": [
+    0.80313,
+    -0.67527,
+    1.25637
+   ]
+  },
+  "ln_knee_hose_FR_2": {
+   "parent": "thigh.FR",
+   "head": [
+    0.87617,
+    -0.71264,
+    1.22798
+   ]
+  },
+  "ln_knee_hose_FR_3": {
+   "parent": "thigh.FR",
+   "head": [
+    0.9307,
+    -0.76702,
+    1.1873
+   ]
+  },
+  "ln_knee_hose_FR_4": {
+   "parent": "thigh.FR",
+   "head": [
+    0.95885,
+    -0.83284,
+    1.13851
+   ]
+  },
+  "cyl_lift_a.FR": {
+   "parent": "hip_yaw.FR",
+   "head": [
+    0.40113,
+    -0.21532,
+    0.4
+   ]
+  },
+  "hip_yaw.RL": {
+   "parent": "pelvis",
+   "head": [
+    -0.38,
+    0.17,
+    1.1
+   ]
+  },
+  "thigh.RL": {
+   "parent": "hip_yaw.RL",
+   "head": [
+    -0.40536,
+    0.22438,
+    1.1
+   ]
+  },
+  "shin.RL": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.74514,
+    0.95305,
+    1.295
+   ]
+  },
+  "lower.RL": {
+   "parent": "shin.RL",
+   "head": [
+    -0.70668,
+    0.87058,
+    0.705
+   ]
+  },
+  "pad.RL": {
+   "parent": "lower.RL",
+   "head": [
+    -0.98519,
+    1.46783,
+    0.04
+   ]
+  },
+  "cyl_ank_b.RL": {
+   "parent": "lower.RL",
+   "head": [
+    -0.7036,
+    1.08166,
+    0.675
+   ]
+  },
+  "cyl_knee_b.RL": {
+   "parent": "shin.RL",
+   "head": [
+    -0.73669,
+    0.93492,
+    1.455
+   ]
+  },
+  "cyl_ank_a.RL": {
+   "parent": "shin.RL",
+   "head": [
+    -0.70614,
+    1.08709,
+    1.195
+   ]
+  },
+  "ln_ank_cable_RL_1": {
+   "parent": "shin.RL",
+   "head": [
+    -0.94126,
+    0.78847,
+    0.79889
+   ]
+  },
+  "ln_ank_cable_RL_2": {
+   "parent": "shin.RL",
+   "head": [
+    -0.9637,
+    0.81246,
+    0.70096
+   ]
+  },
+  "ln_ank_cable_RL_3": {
+   "parent": "shin.RL",
+   "head": [
+    -0.95449,
+    0.85534,
+    0.60701
+   ]
+  },
+  "ln_ank_cable_RL_4": {
+   "parent": "shin.RL",
+   "head": [
+    -0.91406,
+    0.91031,
+    0.52951
+   ]
+  },
+  "wh_hose_RL_1_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.40589,
+    0.46687,
+    0.91
+   ]
+  },
+  "wh_hose_RL_1_2": {
+   "parent": "wh_hose_RL_1_1",
+   "head": [
+    -0.40589,
+    0.46687,
+    0.86333
+   ]
+  },
+  "wh_hose_RL_1_3": {
+   "parent": "wh_hose_RL_1_2",
+   "head": [
+    -0.40589,
+    0.46687,
+    0.81667
+   ]
+  },
+  "wh_hose_RL_2_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.44393,
+    0.54844,
+    0.91
+   ]
+  },
+  "wh_hose_RL_2_2": {
+   "parent": "wh_hose_RL_2_1",
+   "head": [
+    -0.44393,
+    0.54844,
+    0.85667
+   ]
+  },
+  "wh_hose_RL_2_3": {
+   "parent": "wh_hose_RL_2_2",
+   "head": [
+    -0.44393,
+    0.54844,
+    0.80333
+   ]
+  },
+  "wh_hose_RL_3_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.48196,
+    0.63001,
+    0.91
+   ]
+  },
+  "wh_hose_RL_3_2": {
+   "parent": "wh_hose_RL_3_1",
+   "head": [
+    -0.48196,
+    0.63001,
+    0.87
+   ]
+  },
+  "wh_hose_RL_3_3": {
+   "parent": "wh_hose_RL_3_2",
+   "head": [
+    -0.48196,
+    0.63001,
+    0.83
+   ]
+  },
+  "cyl_lift_b.RL": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.48143,
+    0.38751,
+    0.86
+   ]
+  },
+  "cyl_knee_a.RL": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.54905,
+    0.53252,
+    1.27
+   ]
+  },
+  "ln_knee_hose_RL_1": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.80313,
+    0.67527,
+    1.25637
+   ]
+  },
+  "ln_knee_hose_RL_2": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.87617,
+    0.71264,
+    1.22798
+   ]
+  },
+  "ln_knee_hose_RL_3": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.9307,
+    0.76702,
+    1.1873
+   ]
+  },
+  "ln_knee_hose_RL_4": {
+   "parent": "thigh.RL",
+   "head": [
+    -0.95885,
+    0.83284,
+    1.13851
+   ]
+  },
+  "cyl_lift_a.RL": {
+   "parent": "hip_yaw.RL",
+   "head": [
+    -0.40113,
+    0.21532,
+    0.4
+   ]
+  },
+  "hip_yaw.RR": {
+   "parent": "pelvis",
+   "head": [
+    -0.38,
+    -0.17,
+    1.1
+   ]
+  },
+  "thigh.RR": {
+   "parent": "hip_yaw.RR",
+   "head": [
+    -0.40536,
+    -0.22438,
+    1.1
+   ]
+  },
+  "shin.RR": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.74514,
+    -0.95305,
+    1.295
+   ]
+  },
+  "lower.RR": {
+   "parent": "shin.RR",
+   "head": [
+    -0.70668,
+    -0.87058,
+    0.705
+   ]
+  },
+  "pad.RR": {
+   "parent": "lower.RR",
+   "head": [
+    -0.98519,
+    -1.46783,
+    0.04
+   ]
+  },
+  "cyl_ank_b.RR": {
+   "parent": "lower.RR",
+   "head": [
+    -0.87036,
+    -1.00389,
+    0.675
+   ]
+  },
+  "cyl_knee_b.RR": {
+   "parent": "shin.RR",
+   "head": [
+    -0.73669,
+    -0.93492,
+    1.455
+   ]
+  },
+  "cyl_ank_a.RR": {
+   "parent": "shin.RR",
+   "head": [
+    -0.8729,
+    -1.00933,
+    1.195
+   ]
+  },
+  "ln_ank_cable_RR_1": {
+   "parent": "shin.RR",
+   "head": [
+    -0.94126,
+    -0.78847,
+    0.79889
+   ]
+  },
+  "ln_ank_cable_RR_2": {
+   "parent": "shin.RR",
+   "head": [
+    -0.9637,
+    -0.81246,
+    0.70096
+   ]
+  },
+  "ln_ank_cable_RR_3": {
+   "parent": "shin.RR",
+   "head": [
+    -0.95449,
+    -0.85534,
+    0.60701
+   ]
+  },
+  "ln_ank_cable_RR_4": {
+   "parent": "shin.RR",
+   "head": [
+    -0.91406,
+    -0.91031,
+    0.52951
+   ]
+  },
+  "wh_hose_RR_1_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.59078,
+    -0.38066,
+    0.91
+   ]
+  },
+  "wh_hose_RR_1_2": {
+   "parent": "wh_hose_RR_1_1",
+   "head": [
+    -0.59078,
+    -0.38066,
+    0.86333
+   ]
+  },
+  "wh_hose_RR_1_3": {
+   "parent": "wh_hose_RR_1_2",
+   "head": [
+    -0.59078,
+    -0.38066,
+    0.81667
+   ]
+  },
+  "wh_hose_RR_2_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.62881,
+    -0.46223,
+    0.91
+   ]
+  },
+  "wh_hose_RR_2_2": {
+   "parent": "wh_hose_RR_2_1",
+   "head": [
+    -0.62881,
+    -0.46223,
+    0.85667
+   ]
+  },
+  "wh_hose_RR_2_3": {
+   "parent": "wh_hose_RR_2_2",
+   "head": [
+    -0.62881,
+    -0.46223,
+    0.80333
+   ]
+  },
+  "wh_hose_RR_3_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.66685,
+    -0.54379,
+    0.91
+   ]
+  },
+  "wh_hose_RR_3_2": {
+   "parent": "wh_hose_RR_3_1",
+   "head": [
+    -0.66685,
+    -0.54379,
+    0.87
+   ]
+  },
+  "wh_hose_RR_3_3": {
+   "parent": "wh_hose_RR_3_2",
+   "head": [
+    -0.66685,
+    -0.54379,
+    0.83
+   ]
+  },
+  "cyl_lift_b.RR": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.48143,
+    -0.38751,
+    0.86
+   ]
+  },
+  "cyl_knee_a.RR": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.54905,
+    -0.53252,
+    1.27
+   ]
+  },
+  "ln_knee_hose_RR_1": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.80313,
+    -0.67527,
+    1.25637
+   ]
+  },
+  "ln_knee_hose_RR_2": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.87617,
+    -0.71264,
+    1.22798
+   ]
+  },
+  "ln_knee_hose_RR_3": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.9307,
+    -0.76702,
+    1.1873
+   ]
+  },
+  "ln_knee_hose_RR_4": {
+   "parent": "thigh.RR",
+   "head": [
+    -0.95885,
+    -0.83284,
+    1.13851
+   ]
+  },
+  "cyl_lift_a.RR": {
+   "parent": "hip_yaw.RR",
+   "head": [
+    -0.40113,
+    -0.21532,
+    0.4
+   ]
+  },
+  "wh_tail_1_1": {
+   "parent": "pelvis",
+   "head": [
+    0.17,
+    -0.045,
+    1.0
+   ]
+  },
+  "wh_tail_1_2": {
+   "parent": "wh_tail_1_1",
+   "head": [
+    0.17,
+    -0.045,
+    0.88633
+   ]
+  },
+  "wh_tail_1_3": {
+   "parent": "wh_tail_1_2",
+   "head": [
+    0.17,
+    -0.045,
+    0.77267
+   ]
+  },
+  "wh_tail_1_4": {
+   "parent": "wh_tail_1_3",
+   "head": [
+    0.17,
+    -0.045,
+    0.659
+   ]
+  },
+  "wh_tail_1_5": {
+   "parent": "wh_tail_1_4",
+   "head": [
+    0.17,
+    -0.045,
+    0.54533
+   ]
+  },
+  "wh_tail_1_6": {
+   "parent": "wh_tail_1_5",
+   "head": [
+    0.17,
+    -0.045,
+    0.43167
+   ]
+  },
+  "wh_tail_2_1": {
+   "parent": "pelvis",
+   "head": [
+    0.17,
+    0.045,
+    1.0
+   ]
+  },
+  "wh_tail_2_2": {
+   "parent": "wh_tail_2_1",
+   "head": [
+    0.17,
+    0.045,
+    0.88633
+   ]
+  },
+  "wh_tail_2_3": {
+   "parent": "wh_tail_2_2",
+   "head": [
+    0.17,
+    0.045,
+    0.77267
+   ]
+  },
+  "wh_tail_2_4": {
+   "parent": "wh_tail_2_3",
+   "head": [
+    0.17,
+    0.045,
+    0.659
+   ]
+  },
+  "wh_tail_2_5": {
+   "parent": "wh_tail_2_4",
+   "head": [
+    0.17,
+    0.045,
+    0.54533
+   ]
+  },
+  "wh_tail_2_6": {
+   "parent": "wh_tail_2_5",
+   "head": [
+    0.17,
+    0.045,
+    0.43167
+   ]
+  },
+  "ln_hip_hose_1_FL_1": {
+   "parent": "pelvis",
+   "head": [
+    0.13147,
+    0.18323,
+    0.99608
+   ]
+  },
+  "ln_hip_hose_1_FL_2": {
+   "parent": "pelvis",
+   "head": [
+    0.16629,
+    0.30053,
+    0.96484
+   ]
+  },
+  "ln_hip_hose_1_FL_3": {
+   "parent": "pelvis",
+   "head": [
+    0.22708,
+    0.41096,
+    0.96682
+   ]
+  },
+  "ln_hip_hose_1_FL_4": {
+   "parent": "pelvis",
+   "head": [
+    0.31917,
+    0.48577,
+    1.00558
+   ]
+  },
+  "ln_hip_hose_2_FL_1": {
+   "parent": "pelvis",
+   "head": [
+    0.06686,
+    0.20624,
+    0.98117
+   ]
+  },
+  "ln_hip_hose_2_FL_2": {
+   "parent": "pelvis",
+   "head": [
+    0.11765,
+    0.34644,
+    0.94242
+   ]
+  },
+  "ln_hip_hose_2_FL_3": {
+   "parent": "pelvis",
+   "head": [
+    0.20332,
+    0.47413,
+    0.94556
+   ]
+  },
+  "ln_hip_hose_2_FL_4": {
+   "parent": "pelvis",
+   "head": [
+    0.32411,
+    0.55448,
+    0.99284
+   ]
+  },
+  "ln_hip_hose_1_FR_1": {
+   "parent": "pelvis",
+   "head": [
+    0.13147,
+    -0.18323,
+    0.99608
+   ]
+  },
+  "ln_hip_hose_1_FR_2": {
+   "parent": "pelvis",
+   "head": [
+    0.16629,
+    -0.30053,
+    0.96484
+   ]
+  },
+  "ln_hip_hose_1_FR_3": {
+   "parent": "pelvis",
+   "head": [
+    0.22708,
+    -0.41096,
+    0.96682
+   ]
+  },
+  "ln_hip_hose_1_FR_4": {
+   "parent": "pelvis",
+   "head": [
+    0.31917,
+    -0.48577,
+    1.00558
+   ]
+  },
+  "ln_hip_hose_2_FR_1": {
+   "parent": "pelvis",
+   "head": [
+    0.06686,
+    -0.20624,
+    0.98117
+   ]
+  },
+  "ln_hip_hose_2_FR_2": {
+   "parent": "pelvis",
+   "head": [
+    0.11765,
+    -0.34644,
+    0.94242
+   ]
+  },
+  "ln_hip_hose_2_FR_3": {
+   "parent": "pelvis",
+   "head": [
+    0.20332,
+    -0.47413,
+    0.94556
+   ]
+  },
+  "ln_hip_hose_2_FR_4": {
+   "parent": "pelvis",
+   "head": [
+    0.32411,
+    -0.55448,
+    0.99284
+   ]
+  },
+  "ln_hip_hose_1_RL_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.13147,
+    0.18323,
+    0.99608
+   ]
+  },
+  "ln_hip_hose_1_RL_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.16629,
+    0.30053,
+    0.96484
+   ]
+  },
+  "ln_hip_hose_1_RL_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.22708,
+    0.41096,
+    0.96682
+   ]
+  },
+  "ln_hip_hose_1_RL_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.31917,
+    0.48577,
+    1.00558
+   ]
+  },
+  "ln_hip_hose_2_RL_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.06686,
+    0.20624,
+    0.98117
+   ]
+  },
+  "ln_hip_hose_2_RL_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.11765,
+    0.34644,
+    0.94242
+   ]
+  },
+  "ln_hip_hose_2_RL_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.20332,
+    0.47413,
+    0.94556
+   ]
+  },
+  "ln_hip_hose_2_RL_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.32411,
+    0.55448,
+    0.99284
+   ]
+  },
+  "ln_hip_hose_1_RR_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.13147,
+    -0.18323,
+    0.99608
+   ]
+  },
+  "ln_hip_hose_1_RR_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.16629,
+    -0.30053,
+    0.96484
+   ]
+  },
+  "ln_hip_hose_1_RR_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.22708,
+    -0.41096,
+    0.96682
+   ]
+  },
+  "ln_hip_hose_1_RR_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.31917,
+    -0.48577,
+    1.00558
+   ]
+  },
+  "ln_hip_hose_2_RR_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.06686,
+    -0.20624,
+    0.98117
+   ]
+  },
+  "ln_hip_hose_2_RR_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.11765,
+    -0.34644,
+    0.94242
+   ]
+  },
+  "ln_hip_hose_2_RR_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.20332,
+    -0.47413,
+    0.94556
+   ]
+  },
+  "ln_hip_hose_2_RR_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.32411,
+    -0.55448,
+    0.99284
+   ]
+  },
+  "ln_waist_line_1_1": {
+   "parent": "pelvis",
+   "head": [
+    0.10048,
+    0.07034,
+    1.31282
+   ]
+  },
+  "ln_waist_line_1_2": {
+   "parent": "pelvis",
+   "head": [
+    0.1032,
+    0.07224,
+    1.40557
+   ]
+  },
+  "ln_waist_line_1_3": {
+   "parent": "pelvis",
+   "head": [
+    0.1268,
+    0.08876,
+    1.45443
+   ]
+  },
+  "ln_waist_line_1_4": {
+   "parent": "pelvis",
+   "head": [
+    0.12952,
+    0.09066,
+    1.54718
+   ]
+  },
+  "ln_waist_line_2_1": {
+   "parent": "pelvis",
+   "head": [
+    0.10048,
+    -0.07034,
+    1.31282
+   ]
+  },
+  "ln_waist_line_2_2": {
+   "parent": "pelvis",
+   "head": [
+    0.1032,
+    -0.07224,
+    1.40557
+   ]
+  },
+  "ln_waist_line_2_3": {
+   "parent": "pelvis",
+   "head": [
+    0.1268,
+    -0.08876,
+    1.45443
+   ]
+  },
+  "ln_waist_line_2_4": {
+   "parent": "pelvis",
+   "head": [
+    0.12952,
+    -0.09066,
+    1.54718
+   ]
+  },
+  "ln_waist_line_3_1": {
+   "parent": "pelvis",
+   "head": [
+    -0.10048,
+    0.0,
+    1.31271
+   ]
+  },
+  "ln_waist_line_3_2": {
+   "parent": "pelvis",
+   "head": [
+    -0.10313,
+    0.0,
+    1.40537
+   ]
+  },
+  "ln_waist_line_3_3": {
+   "parent": "pelvis",
+   "head": [
+    -0.12687,
+    0.0,
+    1.45463
+   ]
+  },
+  "ln_waist_line_3_4": {
+   "parent": "pelvis",
+   "head": [
+    -0.12952,
+    0.0,
+    1.54729
+   ]
+  }
+ },
+ "mass": {
+  "bank.L": {
+   "m": 42.33275721788549,
+   "c": [
+    -1.4018838828298812,
+    0.4353473568396223,
+    2.1484975269090274
+   ],
+   "I": [
+    [
+     3.879737333127281,
+     0.25398586937034295,
+     1.2916886168545858
+    ],
+    [
+     0.25398586937034295,
+     8.481280614214768,
+     -0.5895450504030393
+    ],
+    [
+     1.2916886168545858,
+     -0.5895450504030393,
+     5.242637815307901
+    ]
+   ]
+  },
+  "bank.R": {
+   "m": 38.277319710521695,
+   "c": [
+    -1.4150039977792752,
+    -0.4562857307389901,
+    2.208767575235539
+   ],
+   "I": [
+    [
+     1.585255926852284,
+     -0.06195725384345252,
+     0.42869610526227575
+    ],
+    [
+     -0.06195725384345252,
+     5.72149928481025,
+     -0.020356663708049894
+    ],
+    [
+     0.42869610526227575,
+     -0.020356663708049894,
+     4.454400817598128
+    ]
+   ]
+  },
+  "body": {
+   "m": 1802.6643669840864,
+   "c": [
+    -0.3239942386261783,
+    0.011384301632995102,
+    1.9025423774429253
+   ],
+   "I": [
+    [
+     282.2560810857276,
+     0.20776677476560046,
+     30.7863996474166
+    ],
+    [
+     0.20776677476560046,
+     478.7672041727619,
+     1.9232818573396386
+    ],
+    [
+     30.7863996474166,
+     1.9232818573396386,
+     572.9948876588518
+    ]
+   ]
+  },
+  "chin": {
+   "m": 57.464534412267426,
+   "c": [
+    0.36457468784902314,
+    0.03635334227021073,
+    1.4630699495754242
+   ],
+   "I": [
+    [
+     1.3472962801813964,
+     0.0003621248214543682,
+     0.01946491256351024
+    ],
+    [
+     0.0003621248214543682,
+     0.62474326180606,
+     -0.02735223602496273
+    ],
+    [
+     0.01946491256351024,
+     -0.02735223602496273,
+     1.0419298933596597
+    ]
+   ]
+  },
+  "claw_twist.L": {
+   "m": 36.150859206183235,
+   "c": [
+    0.2894431448188839,
+    0.9312289823362938,
+    1.969631340451529
+   ],
+   "I": [
+    [
+     3.093556303122625,
+     -0.060699803944174846,
+     0.7630259008450331
+    ],
+    [
+     -0.060699803944174846,
+     3.8042333178982233,
+     0.08235967991492998
+    ],
+    [
+     0.7630259008450331,
+     0.08235967991492998,
+     0.9195895086562373
+    ]
+   ]
+  },
+  "claw_twist.R": {
+   "m": 36.15255724259333,
+   "c": [
+    0.28944232720066215,
+    -0.9312092623039975,
+    1.9695933984751475
+   ],
+   "I": [
+    [
+     3.0947367969513664,
+     0.06068920905229902,
+     0.7631460016156595
+    ],
+    [
+     0.06068920905229902,
+     3.8053776887209665,
+     -0.08230695031706148
+    ],
+    [
+     0.7631460016156595,
+     -0.08230695031706148,
+     0.9196167563845563
+    ]
+   ]
+  },
+  "pincer.L": {
+   "m": 19.03878325866793,
+   "c": [
+    -0.1265237494715202,
+    0.9547877137306578,
+    1.989015369834699
+   ],
+   "I": [
+    [
+     1.7612276149585995,
+     0.004460837940602591,
+     -0.012883765381392465
+    ],
+    [
+     0.004460837940602591,
+     1.792358659687551,
+     0.027665335567434113
+    ],
+    [
+     -0.012883765381392465,
+     0.027665335567434113,
+     0.05782949698955875
+    ]
+   ]
+  },
+  "pincer.R": {
+   "m": 19.035490708593798,
+   "c": [
+    -0.12652541461970251,
+    -0.9547262502751099,
+    1.989113417589335
+   ],
+   "I": [
+    [
+     1.760413008658034,
+     -0.004562426918096385,
+     -0.012827004509595952
+    ],
+    [
+     -0.004562426918096385,
+     1.7914273923191644,
+     -0.027544669108415576
+    ],
+    [
+     -0.012827004509595952,
+     -0.027544669108415576,
+     0.05792338889613191
+    ]
+   ]
+  },
+  "claw_raise.L": {
+   "m": 7.951954675228567,
+   "c": [
+    0.3740855284220145,
+    0.7267368301907402,
+    1.8844226805695712
+   ],
+   "I": [
+    [
+     0.8364212833912248,
+     -0.06106718928033361,
+     -0.13802443638216833
+    ],
+    [
+     -0.06106718928033361,
+     0.7442037769152456,
+     -0.3008774867281563
+    ],
+    [
+     -0.13802443638216833,
+     -0.3008774867281563,
+     0.19388455708858388
+    ]
+   ]
+  },
+  "claw_raise.R": {
+   "m": 7.9519546735340185,
+   "c": [
+    0.3740855284164136,
+    -0.7267368301883393,
+    1.8844226805389732
+   ],
+   "I": [
+    [
+     0.8364212833561666,
+     0.06106718927965504,
+     -0.1380244363758516
+    ],
+    [
+     0.06106718927965504,
+     0.7442037768718244,
+     0.3008774867254349
+    ],
+    [
+     -0.1380244363758516,
+     0.3008774867254349,
+     0.19388455707979269
+    ]
+   ]
+  },
+  "claw_yaw.L": {
+   "m": 11.291749844712502,
+   "c": [
+    0.3934578769887408,
+    0.7102042667531593,
+    2.1343529524601186
+   ],
+   "I": [
+    [
+     0.5033089700479181,
+     -0.005379165002560526,
+     -0.05136263966568677
+    ],
+    [
+     -0.005379165002560526,
+     0.3156158085739662,
+     -0.028559027208842735
+    ],
+    [
+     -0.05136263966568677,
+     -0.028559027208842735,
+     0.2837391370046243
+    ]
+   ]
+  },
+  "claw_yaw.R": {
+   "m": 10.987144826425737,
+   "c": [
+    0.39540614361890314,
+    -0.7108803500548394,
+    2.1416534918494095
+   ],
+   "I": [
+    [
+     0.42387388815586036,
+     0.0019583475699254116,
+     -0.03585829038809507
+    ],
+    [
+     0.0019583475699254116,
+     0.23892708827084874,
+     0.007807601043875678
+    ],
+    [
+     -0.03585829038809507,
+     0.007807601043875678,
+     0.27161693088358785
+    ]
+   ]
+  },
+  "cyl_ank_a.FL": {
+   "m": 1.1918139604126585,
+   "c": [
+    0.8713922175239686,
+    1.0079263308130315,
+    1.0294978291149144
+   ],
+   "I": [
+    [
+     0.011412809135375568,
+     9.204513650384882e-06,
+     -7.27234104227481e-05
+    ],
+    [
+     9.204513650384882e-06,
+     0.01142886689071032,
+     -0.00010784955305953581
+    ],
+    [
+     -7.27234104227481e-05,
+     -0.00010784955305953581,
+     0.0002996341336412023
+    ]
+   ]
+  },
+  "cyl_ank_b.FL": {
+   "m": 0.7619920212873273,
+   "c": [
+    0.8711773893357418,
+    1.005642686485505,
+    0.8422573464530346
+   ],
+   "I": [
+    [
+     0.008180523072651047,
+     -1.6286455351011142e-07,
+     -3.965862949850685e-05
+    ],
+    [
+     -1.6286455351011142e-07,
+     0.00818024972300102,
+     -8.505045838946845e-05
+    ],
+    [
+     -3.965862949850685e-05,
+     -8.505045838946845e-05,
+     4.8193671417395834e-05
+    ]
+   ]
+  },
+  "cyl_ank_a.FR": {
+   "m": 1.1918141240282807,
+   "c": [
+    0.7060278765978226,
+    -1.0850368355993225,
+    1.0294978166776168
+   ],
+   "I": [
+    [
+     0.011413171417612666,
+     -9.50562423873702e-06,
+     -3.587378950964393e-05
+    ],
+    [
+     -9.50562423873702e-06,
+     0.011428511451342604,
+     0.00012503338458591529
+    ],
+    [
+     -3.587378950964393e-05,
+     0.00012503338458591529,
+     0.00029963419147271964
+    ]
+   ]
+  },
+  "cyl_ank_b.FR": {
+   "m": 0.7619920578330448,
+   "c": [
+    0.70441668673083,
+    -1.0834043234853394,
+    0.8422573315307271
+   ],
+   "I": [
+    [
+     0.008180522084880293,
+     1.6286478532467896e-07,
+     -3.9657677691262716e-05
+    ],
+    [
+     1.6286478532467896e-07,
+     0.008180248767403309,
+     8.504981953150192e-05
+    ],
+    [
+     -3.9657677691262716e-05,
+     8.504981953150192e-05,
+     4.819365812580578e-05
+    ]
+   ]
+  },
+  "cyl_ank_a.RL": {
+   "m": 1.1918141640608153,
+   "c": [
+    -0.7060279409832748,
+    1.0850368663399106,
+    1.0294978166479025
+   ],
+   "I": [
+    [
+     0.011413171242295572,
+     -9.505224344841245e-06,
+     3.586981852965465e-05
+    ],
+    [
+     -9.505224344841245e-06,
+     0.011428512352354314,
+     -0.00012503209276348848
+    ],
+    [
+     3.586981852965465e-05,
+     -0.00012503209276348848,
+     0.00029963415785627667
+    ]
+   ]
+  },
+  "cyl_ank_b.RL": {
+   "m": 0.761992032239604,
+   "c": [
+    -0.7044167428897161,
+    1.0834043354802438,
+    0.842257331530571
+   ],
+   "I": [
+    [
+     0.008180521835337684,
+     1.6288487791893402e-07,
+     3.966040721714581e-05
+    ],
+    [
+     1.6288487791893402e-07,
+     0.008180248504984666,
+     -8.505040000050812e-05
+    ],
+    [
+     3.966040721714581e-05,
+     -8.505040000050812e-05,
+     4.819369375375082e-05
+    ]
+   ]
+  },
+  "cyl_ank_a.RR": {
+   "m": 1.1918139308534377,
+   "c": [
+    -0.8713922469281107,
+    -1.0079263131647953,
+    1.0294978291649688
+   ],
+   "I": [
+    [
+     0.011412808382849526,
+     9.204145117625018e-06,
+     7.272111524403435e-05
+    ],
+    [
+     9.204145117625018e-06,
+     0.011428867045269797,
+     0.00010785006725311241
+    ],
+    [
+     7.272111524403435e-05,
+     0.00010785006725311241,
+     0.00029963410055255935
+    ]
+   ]
+  },
+  "cyl_ank_b.RR": {
+   "m": 0.7619920401858533,
+   "c": [
+    -0.8711774268010994,
+    -1.005642685239308,
+    0.8422573464530025
+   ],
+   "I": [
+    [
+     0.008180523287953045,
+     -1.6287398341141568e-07,
+     3.9660452309742134e-05
+    ],
+    [
+     -1.6287398341141568e-07,
+     0.008180249931122985,
+     8.505039987583007e-05
+    ],
+    [
+     3.9660452309742134e-05,
+     8.505039987583007e-05,
+     4.8193690166842273e-05
+    ]
+   ]
+  },
+  "cyl_chin_a": {
+   "m": 0.30645185802564956,
+   "c": [
+    0.2103450852497725,
+    8.138846440271491e-17,
+    1.515169816276556
+   ],
+   "I": [
+    [
+     0.0004107334121765671,
+     -5.179342674491761e-16,
+     0.00011068583998827264
+    ],
+    [
+     -5.179342674491761e-16,
+     0.0004601565101813865,
+     -1.606018561665188e-16
+    ],
+    [
+     0.00011068583998827264,
+     -1.606018561665188e-16,
+     9.18612792511174e-05
+    ]
+   ]
+  },
+  "cyl_chin_b": {
+   "m": 0.20677706807055884,
+   "c": [
+    0.2244652620532545,
+    -3.1006576752095737e-09,
+    1.463470957375357
+   ],
+   "I": [
+    [
+     0.00040581318735022354,
+     -6.170571935769022e-12,
+     0.00012792994787411138
+    ],
+    [
+     -6.170571935769022e-12,
+     0.00044667903913359064,
+     1.93168847412678e-11
+    ],
+    [
+     0.00012792994787411138,
+     1.93168847412678e-11,
+     5.178241939737295e-05
+    ]
+   ]
+  },
+  "cyl_claw_a.L": {
+   "m": 1.465419796858996,
+   "c": [
+    0.4000000310626608,
+    0.549509188447447,
+    2.0952438114277805
+   ],
+   "I": [
+    [
+     0.008591454849336877,
+     -1.559239515280808e-09,
+     -4.622080496119452e-12
+    ],
+    [
+     -1.559239515280808e-09,
+     0.0005750077745165783,
+     1.0712028516213223e-05
+    ],
+    [
+     -4.622080496119452e-12,
+     1.0712028516213223e-05,
+     0.008547035873708198
+    ]
+   ]
+  },
+  "cyl_claw_b.L": {
+   "m": 1.0453634297900232,
+   "c": [
+    0.4000000338566129,
+    0.5937276185182212,
+    2.0959999561309126
+   ],
+   "I": [
+    [
+     0.008195890572062048,
+     1.5751856485834992e-09,
+     7.674971769233707e-13
+    ],
+    [
+     1.5751856485834992e-09,
+     0.0001058525782688946,
+     -1.176836406102666e-14
+    ],
+    [
+     7.674971769233707e-13,
+     -1.176836406102666e-14,
+     0.008190734443943137
+    ]
+   ]
+  },
+  "cyl_claw_a.R": {
+   "m": 1.4654197968596774,
+   "c": [
+    0.4000000311767867,
+    -0.5495091884473093,
+    2.096756100833959
+   ],
+   "I": [
+    [
+     0.008591454849772973,
+     1.5608810355338676e-09,
+     -2.140509991477302e-12
+    ],
+    [
+     1.5608810355338676e-09,
+     0.0005750077749162585,
+     1.071202861679943e-05
+    ],
+    [
+     -2.140509991477302e-12,
+     1.071202861679943e-05,
+     0.008547035873768039
+    ]
+   ]
+  },
+  "cyl_claw_b.R": {
+   "m": 1.0453634297900591,
+   "c": [
+    0.400000033856606,
+    -0.5937276185182169,
+    2.0959999561308695
+   ],
+   "I": [
+    [
+     0.008195890572141096,
+     -1.575185593072348e-09,
+     -2.098321516541546e-14
+    ],
+    [
+     -1.575185593072348e-09,
+     0.00010585257834883066,
+     2.220446049250313e-14
+    ],
+    [
+     -2.098321516541546e-14,
+     2.220446049250313e-14,
+     0.00819073444394558
+    ]
+   ]
+  },
+  "cyl_knee_a.FL": {
+   "m": 3.3056675729123435,
+   "c": [
+    0.6207643064519374,
+    0.6872952542557389,
+    1.3410749264924822
+   ],
+   "I": [
+    [
+     0.0314090306194057,
+     -0.011258995399174188,
+     -0.005189267956087651
+    ],
+    [
+     -0.011258995399174188,
+     0.012442027590028992,
+     -0.011155672757838797
+    ],
+    [
+     -0.005189267956087651,
+     -0.011155672757838797,
+     0.03160679118207277
+    ]
+   ]
+  },
+  "cyl_knee_b.FL": {
+   "m": 1.5453039480021538,
+   "c": [
+    0.6852418156912631,
+    0.8245932726394436,
+    1.4042764559533498
+   ],
+   "I": [
+    [
+     0.008529377318972742,
+     -0.003181792899999425,
+     -0.0014664107785473668
+    ],
+    [
+     -0.003181792899999425,
+     0.003189696035244438,
+     -0.0031447276141525204
+    ],
+    [
+     -0.0014664107785473668,
+     -0.0031447276141525204,
+     0.008587815534819132
+    ]
+   ]
+  },
+  "cyl_knee_a.FR": {
+   "m": 3.3056672841202555,
+   "c": [
+    0.6215107792199985,
+    -0.6869471573534632,
+    1.341074931863887
+   ],
+   "I": [
+    [
+     0.03136667825832351,
+     0.011294526912981606,
+     -0.005210143169913639
+    ],
+    [
+     0.011294526912981606,
+     0.01248437408273162,
+     0.011145937510225856
+    ],
+    [
+     -0.005210143169913639,
+     0.011145937510225856,
+     0.031606784764125706
+    ]
+   ]
+  },
+  "cyl_knee_b.FR": {
+   "m": 1.6089874194355311,
+   "c": [
+    0.6830398294864397,
+    -0.8198711068759599,
+    1.4021054753865743
+   ],
+   "I": [
+    [
+     0.009584405065812263,
+     0.0035847733361279444,
+     -0.001651677611520519
+    ],
+    [
+     0.0035847733361279444,
+     0.003568443143496136,
+     0.0035420332998736814
+    ],
+    [
+     -0.001651677611520519,
+     0.0035420332998736814,
+     0.00964809837501579
+    ]
+   ]
+  },
+  "cyl_knee_a.RL": {
+   "m": 3.305667341252366,
+   "c": [
+    -0.6215107957420146,
+    0.6869471573044252,
+    1.3410749153420731
+   ],
+   "I": [
+    [
+     0.031366676389309234,
+     0.011294529635574646,
+     0.005210143253616906
+    ],
+    [
+     0.011294529635574646,
+     0.012484374333236126,
+     -0.011145935118106465
+    ],
+    [
+     0.005210143253616906,
+     -0.011145935118106465,
+     0.03160678783826354
+    ]
+   ]
+  },
+  "cyl_knee_b.RL": {
+   "m": 1.4977493031560016,
+   "c": [
+    -0.6868872574514034,
+    0.8281219164945363,
+    1.40589869910918
+   ],
+   "I": [
+    [
+     0.007795171808212764,
+     0.0029015135192614894,
+     0.00133755539272995
+    ],
+    [
+     0.0029015135192614894,
+     0.0029258538893470742,
+     -0.0028683968349207944
+    ],
+    [
+     0.00133755539272995,
+     -0.0028683968349207944,
+     0.007849953401404264
+    ]
+   ]
+  },
+  "cyl_knee_a.RR": {
+   "m": 3.30566741784355,
+   "c": [
+    -0.6207643229985309,
+    -0.6872952542926167,
+    1.3410749099706805
+   ],
+   "I": [
+    [
+     0.03140902671803225,
+     -0.011258997466266685,
+     0.0051892676981242225
+    ],
+    [
+     -0.011258997466266685,
+     0.01244202692060803,
+     0.011155669649905775
+    ],
+    [
+     0.0051892676981242225,
+     0.011155669649905775,
+     0.031606792089960756
+    ]
+   ]
+  },
+  "cyl_knee_b.RR": {
+   "m": 1.553240702015259,
+   "c": [
+    -0.6849673092440148,
+    -0.8240045663292029,
+    1.404005791735236
+   ],
+   "I": [
+    [
+     0.00865632516206194,
+     -0.003230267588554714,
+     0.0014886969211003187
+    ],
+    [
+     -0.003230267588554714,
+     0.0032352917837843442,
+     0.0031925211246781604
+    ],
+    [
+     0.0014886969211003187,
+     0.0031925211246781604,
+     0.008715394180041303
+    ]
+   ]
+  },
+  "cyl_lift_a.FL": {
+   "m": 4.070541492016257,
+   "c": [
+    0.4310737598544239,
+    0.28039305621102495,
+    0.5734314916220604
+   ],
+   "I": [
+    [
+     0.04459647283761803,
+     -0.0023279601090596125,
+     -0.006334352300888746
+    ],
+    [
+     -0.0023279601090596125,
+     0.04065841760725997,
+     -0.013652684967854323
+    ],
+    [
+     -0.006334352300888746,
+     -0.013652684967854323,
+     0.009356827696429981
+    ]
+   ]
+  },
+  "cyl_lift_b.FL": {
+   "m": 2.139086707302771,
+   "c": [
+    0.4570801270148979,
+    0.33529891435778875,
+    0.7205162197777398
+   ],
+   "I": [
+    [
+     0.01700516407568431,
+     -0.0009384380032739226,
+     -0.0025419177087093736
+    ],
+    [
+     -0.0009384380032739226,
+     0.015430280226815585,
+     -0.005451155341254954
+    ],
+    [
+     -0.0025419177087093736,
+     -0.005451155341254954,
+     0.0029151423228246376
+    ]
+   ]
+  },
+  "cyl_lift_a.FR": {
+   "m": 4.0705414827830255,
+   "c": [
+    0.4317363582616884,
+    -0.28008408164586124,
+    0.5734314916054244
+   ],
+   "I": [
+    [
+     0.04457812137642159,
+     0.0023433586806925755,
+     -0.0063869168718062586
+    ],
+    [
+     0.0023433586806925755,
+     0.040676768868245006,
+     0.01362817368831537
+    ],
+    [
+     -0.0063869168718062586,
+     0.01362817368831537,
+     0.00935682767365642
+    ]
+   ]
+  },
+  "cyl_lift_b.FR": {
+   "m": 2.3226827886202814,
+   "c": [
+    0.45495494570798606,
+    -0.33074145232468755,
+    0.708341710116571
+   ],
+   "I": [
+    [
+     0.02158726410612055,
+     0.0011993883415072348,
+     -0.0032390035289912023
+    ],
+    [
+     0.0011993883415072348,
+     0.019574454250572693,
+     0.006946059420249506
+    ],
+    [
+     -0.0032390035289912023,
+     0.006946059420249506,
+     0.003625535424707449
+    ]
+   ]
+  },
+  "cyl_lift_a.RL": {
+   "m": 4.070541465120406,
+   "c": [
+    -0.4317363945457014,
+    0.2800840815042379,
+    0.5734314916009896
+   ],
+   "I": [
+    [
+     0.0445781211727343,
+     0.0023433614871051778,
+     0.006386924487021606
+    ],
+    [
+     0.0023433614871051778,
+     0.040676771423666214,
+     -0.0136281736882512
+    ],
+    [
+     0.006386924487021606,
+     -0.0136281736882512,
+     0.009356830218615997
+    ]
+   ]
+  },
+  "cyl_lift_b.RL": {
+   "m": 2.0592448495583557,
+   "c": [
+    -0.45800536660082675,
+    0.3372830350064577,
+    0.7258164715035277
+   ],
+   "I": [
+    [
+     0.015237770111278026,
+     0.0008378660247817526,
+     0.0022732561442918575
+    ],
+    [
+     0.0008378660247817526,
+     0.013831663268381478,
+     -0.004875015128545712
+    ],
+    [
+     0.0022732561442918575,
+     -0.004875015128545712,
+     0.0026399141030163387
+    ]
+   ]
+  },
+  "cyl_lift_a.RR": {
+   "m": 4.070541675546403,
+   "c": [
+    -0.43107379626916437,
+    -0.28039305638533135,
+    0.5734314916176225
+   ],
+   "I": [
+    [
+     0.0445964749800043,
+     -0.0023279629496831267,
+     0.006334360258443583
+    ],
+    [
+     -0.0023279629496831267,
+     0.04065842218913529,
+     0.013652685650840102
+    ],
+    [
+     0.006334360258443583,
+     0.013652685650840102,
+     0.009356830862532695
+    ]
+   ]
+  },
+  "cyl_lift_b.RR": {
+   "m": 2.165790266093183,
+   "c": [
+    -0.45677086076002205,
+    -0.3346356278247411,
+    0.7187443589819624
+   ],
+   "I": [
+    [
+     0.017626017616391154,
+     -0.0009737778173464773,
+     0.002636322135209035
+    ],
+    [
+     -0.0009737778173464773,
+     0.015991823562026664,
+     0.005653612900087257
+    ],
+    [
+     0.002636322135209035,
+     0.005653612900087257,
+     0.003011642487694144
+    ]
+   ]
+  },
+  "cyl_louvre_a": {
+   "m": 0.22196309360776953,
+   "c": [
+    -0.7744055072414335,
+    -0.21500000357631266,
+    1.9845583080236986
+   ],
+   "I": [
+    [
+     0.0007815581265644411,
+     2.248201624865942e-15,
+     -0.00019130762606189844
+    ],
+    [
+     2.248201624865942e-15,
+     0.0008373559703149791,
+     -4.9960036108132044e-15
+    ],
+    [
+     -0.00019130762606189844,
+     -4.9960036108132044e-15,
+     7.028800546593494e-05
+    ]
+   ]
+  },
+  "cyl_louvre_b": {
+   "m": 0.10114273524484346,
+   "c": [
+    -0.7956440554159642,
+    -0.21500000357651017,
+    1.9122731892886313
+   ],
+   "I": [
+    [
+     0.0002729369111296176,
+     7.849276784099857e-14,
+     -6.957269283253131e-05
+    ],
+    [
+     7.849276784099857e-14,
+     0.00029033902035330295,
+     -3.694961003830599e-14
+    ],
+    [
+     -6.957269283253131e-05,
+     -3.694961003830599e-14,
+     2.026629855078621e-05
+    ]
+   ]
+  },
+  "cyl_louvre_tie_a": {
+   "m": 0.0997155411168301,
+   "c": [
+    -0.8094449214794817,
+    0.21500000357631652,
+    1.8096163974176207
+   ],
+   "I": [
+    [
+     0.00024818179404673124,
+     -1.259409243559162e-15,
+     1.5439708912767802e-06
+    ],
+    [
+     -1.259409243559162e-15,
+     0.0002518998860613908,
+     3.2127078775090467e-15
+    ],
+    [
+     1.5439708912767802e-06,
+     3.2127078775090467e-15,
+     7.397075607276649e-06
+    ]
+   ]
+  },
+  "cyl_louvre_tie_b": {
+   "m": 0.034923000226350566,
+   "c": [
+    -0.805000002589069,
+    0.21500000357579246,
+    1.8885795604821427
+   ],
+   "I": [
+    [
+     6.908045038783728e-05,
+     4.86694018420053e-14,
+     5.2206849954217205e-12
+    ],
+    [
+     4.86694018420053e-14,
+     6.879485438884836e-05,
+     -1.2476131239225197e-14
+    ],
+    [
+     5.2206849954217205e-12,
+     -1.2476131239225197e-14,
+     5.703181482075159e-07
+    ]
+   ]
+  },
+  "cyl_mast_a": {
+   "m": 0.36021137714762064,
+   "c": [
+    -0.5723985290657414,
+    2.325152617419953e-16,
+    2.3588022019851485
+   ],
+   "I": [
+    [
+     0.00034158646283533045,
+     1.1218149507300507e-16,
+     -0.0006103293409888133
+    ],
+    [
+     1.1218149507300507e-16,
+     0.0016145960599405207,
+     -2.152323844857675e-16
+    ],
+    [
+     -0.0006103293409888133,
+     -2.152323844857675e-16,
+     0.001308209351028114
+    ]
+   ]
+  },
+  "cyl_mast_b": {
+   "m": 0.22566529783310876,
+   "c": [
+    -0.5301648781715481,
+    -1.5637860242203327e-08,
+    2.376987530411756
+   ],
+   "I": [
+    [
+     0.00024216600270410282,
+     -1.5477289972419644e-10,
+     -0.0004913266013809592
+    ],
+    [
+     -1.5477289972419644e-10,
+     0.0012671806108128791,
+     -7.418825469755786e-11
+    ],
+    [
+     -0.0004913266013809592,
+     -7.418825469755786e-11,
+     0.0010324306302083863
+    ]
+   ]
+  },
+  "cyl_pinc_a.L": {
+   "m": 1.4580796077407823,
+   "c": [
+    0.16161405942873583,
+    0.900000035762785,
+    1.8262749291811435
+   ],
+   "I": [
+    [
+     0.011557340723414633,
+     -6.106226635438361e-16,
+     0.010277956426926138
+    ],
+    [
+     -6.106226635438361e-16,
+     0.021017849937527977,
+     -3.552713678800501e-15
+    ],
+    [
+     0.010277956426926138,
+     -3.552713678800501e-15,
+     0.009795063834703965
+    ]
+   ]
+  },
+  "cyl_pinc_b.L": {
+   "m": 0.6590544190592627,
+   "c": [
+    0.08356029117604168,
+    0.9000000357627184,
+    1.9124931464607626
+   ],
+   "I": [
+    [
+     0.0029031040908051864,
+     7.426698145351907e-14,
+     0.002618336078802838
+    ],
+    [
+     7.426698145351907e-14,
+     0.005300075688678518,
+     2.9531932455029164e-14
+    ],
+    [
+     0.002618336078802838,
+     2.9531932455029164e-14,
+     0.0024384893497828575
+    ]
+   ]
+  },
+  "cyl_pinc_a.R": {
+   "m": 1.4580796077405156,
+   "c": [
+    0.1616140594287188,
+    -0.9000000357628228,
+    1.8262749291812508
+   ],
+   "I": [
+    [
+     0.011557340723268972,
+     -4.718447854656915e-16,
+     0.010277956426917034
+    ],
+    [
+     -4.718447854656915e-16,
+     0.021017849937392974,
+     -4.263256414560601e-14
+    ],
+    [
+     0.010277956426917034,
+     -4.263256414560601e-14,
+     0.00979506383468709
+    ]
+   ]
+  },
+  "cyl_pinc_b.R": {
+   "m": 0.6590544190589434,
+   "c": [
+    0.08356029117601402,
+    -0.9000000357628275,
+    1.912493146461027
+   ],
+   "I": [
+    [
+     0.0029031040906608574,
+     7.460004836090661e-14,
+     0.00261833607879651
+    ],
+    [
+     7.460004836090661e-14,
+     0.005300075688557726,
+     5.218048215738236e-14
+    ],
+    [
+     0.00261833607879651,
+     5.218048215738236e-14,
+     0.002438489349756545
+    ]
+   ]
+  },
+  "cyl_rack_a.L": {
+   "m": 5.152267951439765,
+   "c": [
+    -1.2804280983150498,
+    0.4499999880790854,
+    1.6702909722432782
+   ],
+   "I": [
+    [
+     0.005002047305808333,
+     -8.43769498715119e-15,
+     0.0271953619915557
+    ],
+    [
+     -8.43769498715119e-15,
+     0.27483581614360375,
+     5.950795411990839e-14
+    ],
+    [
+     0.0271953619915557,
+     5.950795411990839e-14,
+     0.2720410220119973
+    ]
+   ]
+  },
+  "cyl_rack_b.L": {
+   "m": 1.3615692659985643,
+   "c": [
+    -1.5558583997985158,
+    0.44999998807907743,
+    1.6983904541970822
+   ],
+   "I": [
+    [
+     0.0002906402646152273,
+     1.0913492332065289e-13,
+     0.0013599148282450457
+    ],
+    [
+     1.0913492332065289e-13,
+     0.013737572059123515,
+     1.1826095658307167e-12
+    ],
+    [
+     0.0013599148282450457,
+     1.1826095658307167e-12,
+     0.013592180292275824
+    ]
+   ]
+  },
+  "cyl_rack_a.R": {
+   "m": 5.152344306533121,
+   "c": [
+    -1.2804340097988982,
+    -0.4499999880790636,
+    1.6702915738152644
+   ],
+   "I": [
+    [
+     0.005002203362167279,
+     -4.884981308350689e-15,
+     0.027196577844209813
+    ],
+    [
+     -4.884981308350689e-15,
+     0.27484800783024,
+     3.952393967665557e-14
+    ],
+    [
+     0.027196577844209813,
+     3.952393967665557e-14,
+     0.2720530908678782
+    ]
+   ]
+  },
+  "cyl_rack_b.R": {
+   "m": 1.3615223639080134,
+   "c": [
+    -1.5558643246743784,
+    -0.4499999880789752,
+    1.6983910537380893
+   ],
+   "I": [
+    [
+     0.00029062194012130504,
+     5.040412531798211e-14,
+     0.0013597750603651093
+    ],
+    [
+     5.040412531798211e-14,
+     0.013736172496900068,
+     1.2585488207150775e-12
+    ],
+    [
+     0.0013597750603651093,
+     1.2585488207150775e-12,
+     0.0135907948728895
+    ]
+   ]
+  },
+  "fan": {
+   "m": 1.376256160589793,
+   "c": [
+    -0.6303083332486292,
+    -1.1351563739622717e-08,
+    1.8600000091995559
+   ],
+   "I": [
+    [
+     0.002685999977941833,
+     -4.264973356653625e-10,
+     -1.8837464921261926e-10
+    ],
+    [
+     -4.264973356653625e-10,
+     0.004674781386220239,
+     -4.3354036023514644e-10
+    ],
+    [
+     -1.8837464921261926e-10,
+     -4.3354036023514644e-10,
+     0.00467478056325199
+    ]
+   ]
+  },
+  "hip_yaw.FL": {
+   "m": 22.752378292554752,
+   "c": [
+    0.3971148153898237,
+    0.2067027845846056,
+    0.8968419563690546
+   ],
+   "I": [
+    [
+     2.039394278497703,
+     0.07668223817545639,
+     0.02911166300954271
+    ],
+    [
+     0.07668223817545639,
+     2.1680824281790905,
+     0.06242980078079263
+    ],
+    [
+     0.02911166300954271,
+     0.06242980078079263,
+     0.2707381171907146
+    ]
+   ]
+  },
+  "hip_yaw.FR": {
+   "m": 22.75237810043579,
+   "c": [
+    0.3971148155079226,
+    -0.20670278451657298,
+    0.8968419607116161
+   ],
+   "I": [
+    [
+     2.039394226555441,
+     -0.07668223803875196,
+     0.029111663346233385
+    ],
+    [
+     -0.07668223803875196,
+     2.168082376190103,
+     -0.062429800217057796
+    ],
+    [
+     0.029111663346233385,
+     -0.062429800217057796,
+     0.2707381163543019
+    ]
+   ]
+  },
+  "hip_yaw.RL": {
+   "m": 22.752378157370693,
+   "c": [
+    -0.39711480807083294,
+    0.20670278838526218,
+    0.8968419580166432
+   ],
+   "I": [
+    [
+     2.0393942287863176,
+     -0.07668222076694442,
+     -0.02911165482820266
+    ],
+    [
+     -0.07668222076694442,
+     2.168082416710277,
+     0.06242980871327841
+    ],
+    [
+     -0.02911165482820266,
+     0.06242980871327841,
+     0.27073811584428054
+    ]
+   ]
+  },
+  "hip_yaw.RR": {
+   "m": 22.752378181631425,
+   "c": [
+    -0.3971148079594548,
+    -0.20670278847735707,
+    0.8968419572917511
+   ],
+   "I": [
+    [
+     2.0393942417061304,
+     0.07668222095909605,
+     -0.029111654518734653
+    ],
+    [
+     0.07668222095909605,
+     2.1680824298751915,
+     -0.06242980945134047
+    ],
+    [
+     -0.029111654518734653,
+     -0.06242980945134047,
+     0.2707381164084426
+    ]
+   ]
+  },
+  "ln_ank_cable_FL_1": {
+   "m": 0.020936566823202694,
+   "c": [
+    0.8775708416519905,
+    0.730507524205374,
+    0.6697874836628372
+   ],
+   "I": [
+    [
+     0.000808864707597827,
+     -0.00039306004059547553,
+     -0.00048571224640647434
+    ],
+    [
+     -0.00039306004059547553,
+     0.0009302330411019785,
+     -0.00040885051754739783
+    ],
+    [
+     -0.00048571224640647434,
+     -0.00040885051754739783,
+     0.000794725935961374
+    ]
+   ]
+  },
+  "ln_ank_cable_FL_4": {
+   "m": 0.011972932719030313,
+   "c": [
+    0.8646285226967995,
+    1.0125349538126487,
+    0.5123716872854687
+   ],
+   "I": [
+    [
+     -0.00044794652454633634,
+     0.0001018560961411688,
+     -4.978707742877772e-05
+    ],
+    [
+     0.0001018560961411688,
+     0.00013493287691580987,
+     7.757448616094523e-05
+    ],
+    [
+     -4.978707742877772e-05,
+     7.757448616094523e-05,
+     -0.00035259055177900775
+    ]
+   ]
+  },
+  "ln_ank_cable_FL_3": {
+   "m": 0.013202047540574868,
+   "c": [
+    0.9291747229553896,
+    0.9194667047602102,
+    0.5230816771743177
+   ],
+   "I": [
+    [
+     -0.00011420986582074723,
+     7.913076043859421e-05,
+     -0.00017242807912943876
+    ],
+    [
+     7.913076043859421e-05,
+     0.00023072751745537197,
+     -0.00010227961790818495
+    ],
+    [
+     -0.00017242807912943876,
+     -0.00010227961790818495,
+     -0.0001783479165408143
+    ]
+   ]
+  },
+  "ln_ank_cable_FL_2": {
+   "m": 0.013594161158435897,
+   "c": [
+    0.9619485747543051,
+    0.8537355831648321,
+    0.60050289182654
+   ],
+   "I": [
+    [
+     6.109481812228111e-05,
+     8.013117934415996e-05,
+     -0.00020288422850576852
+    ],
+    [
+     8.013117934415996e-05,
+     0.00021691023031925397,
+     -0.00014061675770974096
+    ],
+    [
+     -0.00020288422850576852,
+     -0.00014061675770974096,
+     -0.0001449201830040353
+    ]
+   ]
+  },
+  "lower.FL": {
+   "m": 32.972005908564576,
+   "c": [
+    0.8421616708120362,
+    1.15912562472863,
+    0.49289009861099514
+   ],
+   "I": [
+    [
+     2.801903531285376,
+     -0.4862426111228402,
+     0.5587488594645738
+    ],
+    [
+     -0.4862426111228402,
+     1.9749809119041224,
+     1.2067566137100307
+    ],
+    [
+     0.5587488594645738,
+     1.2067566137100307,
+     1.3329622504296168
+    ]
+   ]
+  },
+  "shin.FL": {
+   "m": 48.129858592972155,
+   "c": [
+    0.7308135010793646,
+    0.9200444163212411,
+    1.030942303547088
+   ],
+   "I": [
+    [
+     3.431050990418967,
+     0.3609007559278865,
+     -0.15644106746239572
+    ],
+    [
+     0.3609007559278865,
+     4.045535337702191,
+     -0.33045159060090157
+    ],
+    [
+     -0.15644106746239572,
+     -0.33045159060090157,
+     1.3394288705028288
+    ]
+   ]
+  },
+  "lower.FR": {
+   "m": 32.971995051816464,
+   "c": [
+    0.841080235233487,
+    -1.1596299647039916,
+    0.4928900470989929
+   ],
+   "I": [
+    [
+     2.7979832842258716,
+     0.4895271105650565,
+     0.5652430006994358
+    ],
+    [
+     0.4895271105650565,
+     1.9789192987958408,
+     -1.20372809899159
+    ],
+    [
+     0.5652430006994358,
+     -1.20372809899159,
+     1.3329809202284082
+    ]
+   ]
+  },
+  "ln_ank_cable_FR_3": {
+   "m": 0.01320854356836921,
+   "c": [
+    0.9291809854782446,
+    -0.9194451572881984,
+    0.5231072425340998
+   ],
+   "I": [
+    [
+     -0.0001141742888162555,
+     -7.913528117879827e-05,
+     -0.0001724338110559217
+    ],
+    [
+     -7.913528117879827e-05,
+     0.00023075077495469942,
+     0.00010226247125007248
+    ],
+    [
+     -0.0001724338110559217,
+     0.00010226247125007248,
+     -0.00017833198589401952
+    ]
+   ]
+  },
+  "ln_ank_cable_FR_1": {
+   "m": 0.020958278238362032,
+   "c": [
+    0.8776390617659676,
+    -0.7305700478488855,
+    0.6699112896037565
+   ],
+   "I": [
+    [
+     0.0008092651433642267,
+     0.0003931467244783094,
+     -0.0004858789672056805
+    ],
+    [
+     0.0003931467244783094,
+     0.0009306498859129216,
+     0.0004090055864672641
+    ],
+    [
+     -0.0004858789672056805,
+     0.0004090055864672641,
+     0.0007949020716659996
+    ]
+   ]
+  },
+  "ln_ank_cable_FR_4": {
+   "m": 0.011990819585125672,
+   "c": [
+    0.8646935819433128,
+    -1.0123881398974206,
+    0.5123953587996781
+   ],
+   "I": [
+    [
+     -0.00044776471556944204,
+     -0.00010193541298367595,
+     -4.9801344491278744e-05
+    ],
+    [
+     -0.00010193541298367595,
+     0.00013497683041841652,
+     -7.760391834474474e-05
+    ],
+    [
+     -4.9801344491278744e-05,
+     -7.760391834474474e-05,
+     -0.00035237714325427744
+    ]
+   ]
+  },
+  "shin.FR": {
+   "m": 48.129853452122994,
+   "c": [
+    0.7300668310293656,
+    -0.9203773700487159,
+    1.0309343554595323
+   ],
+   "I": [
+    [
+     3.4356401451710923,
+     -0.3643995528638442,
+     -0.15062359068824804
+    ],
+    [
+     -0.3643995528638442,
+     4.0414653565919565,
+     0.3333522271077882
+    ],
+    [
+     -0.15062359068824804,
+     0.3333522271077882,
+     1.339721481004048
+    ]
+   ]
+  },
+  "ln_ank_cable_FR_2": {
+   "m": 0.013598928442353445,
+   "c": [
+    0.9619489394425295,
+    -0.8537249392786542,
+    0.6005288341359346
+   ],
+   "I": [
+    [
+     6.112944288692336e-05,
+     -8.013135570364947e-05,
+     -0.00020288465488999333
+    ],
+    [
+     -8.013135570364947e-05,
+     0.00021693992440122156,
+     0.00014060470173624107
+    ],
+    [
+     -0.00020288465488999333,
+     0.00014060470173624107,
+     -0.00014491495976691124
+    ]
+   ]
+  },
+  "ln_ank_cable_RL_3": {
+   "m": 0.013208545867549968,
+   "c": [
+    -0.9291809475870486,
+    0.9194451481828504,
+    0.5231072095661117
+   ],
+   "I": [
+    [
+     -0.00011417405682830929,
+     -7.913506740520916e-05,
+     0.00017243395524246547
+    ],
+    [
+     -7.913506740520916e-05,
+     0.00023075109255550792,
+     -0.00010226261661579715
+    ],
+    [
+     0.00017243395524246547,
+     -0.00010226261661579715,
+     -0.00017833158451238326
+    ]
+   ]
+  },
+  "shin.RL": {
+   "m": 48.12986431413958,
+   "c": [
+    -0.7300668291609659,
+    0.9203773715555402,
+    1.0309343219483122
+   ],
+   "I": [
+    [
+     3.435640783931561,
+     -0.3643996016870581,
+     0.15062321104372245
+    ],
+    [
+     -0.3643996016870581,
+     4.041466171432134,
+     -0.33335253651945607
+    ],
+    [
+     0.15062321104372245,
+     -0.33335253651945607,
+     1.339721749678361
+    ]
+   ]
+  },
+  "ln_ank_cable_RL_2": {
+   "m": 0.01359893078727123,
+   "c": [
+    -0.961948913451382,
+    0.8537249326271918,
+    0.6005288094694313
+   ],
+   "I": [
+    [
+     6.1129676934224e-05,
+     -8.013116199779777e-05,
+     0.00020288479401141084
+    ],
+    [
+     -8.013116199779777e-05,
+     0.0002169402333958778,
+     -0.00014060482555451614
+    ],
+    [
+     0.00020288479401141084,
+     -0.00014060482555451614,
+     -0.00014491457171066438
+    ]
+   ]
+  },
+  "lower.RL": {
+   "m": 32.971989278913064,
+   "c": [
+    -0.8410802047999139,
+    1.159629978753638,
+    0.4928900589254975
+   ],
+   "I": [
+    [
+     2.79798313053233,
+     0.4895269510968845,
+     -0.5652428003292371
+    ],
+    [
+     0.4895269510968845,
+     1.9789189730113073,
+     1.2037280436489368
+    ],
+    [
+     -0.5652428003292371,
+     1.2037280436489368,
+     1.3329807569281087
+    ]
+   ]
+  },
+  "ln_ank_cable_RL_1": {
+   "m": 0.02095828276596491,
+   "c": [
+    -0.8776390436627945,
+    0.730570045138622,
+    0.6699112761289372
+   ],
+   "I": [
+    [
+     0.000809265479115643,
+     0.00039314697632603784,
+     0.00048587915683163604
+    ],
+    [
+     0.00039314697632603784,
+     0.0009306503301541001,
+     -0.0004090057441041538
+    ],
+    [
+     0.00048587915683163604,
+     -0.0004090057441041538,
+     0.0007949025884979692
+    ]
+   ]
+  },
+  "ln_ank_cable_RL_4": {
+   "m": 0.011990821442320202,
+   "c": [
+    -0.8646935208940592,
+    1.0123881271964654,
+    0.5123953277598595
+   ],
+   "I": [
+    [
+     -0.0004477645149067507,
+     -0.00010193515838571691,
+     4.980148272570005e-05
+    ],
+    [
+     -0.00010193515838571691,
+     0.0001349771621865694,
+     7.760379185182704e-05
+    ],
+    [
+     4.980148272570005e-05,
+     7.760379185182704e-05,
+     -0.0003523767574890105
+    ]
+   ]
+  },
+  "lower.RR": {
+   "m": 32.971999252322604,
+   "c": [
+    -0.8421616678659989,
+    -1.1591257030462518,
+    0.49289003999431436
+   ],
+   "I": [
+    [
+     2.8019033551155417,
+     -0.48624237684570915,
+     -0.5587485863484343
+    ],
+    [
+     -0.48624237684570915,
+     1.9749805358168864,
+     -1.2067565621604466
+    ],
+    [
+     -0.5587485863484343,
+     -1.2067565621604466,
+     1.332961987270906
+    ]
+   ]
+  },
+  "ln_ank_cable_RR_2": {
+   "m": 0.013594163503196423,
+   "c": [
+    -0.9619485487499534,
+    -0.853735576501541,
+    0.6005028671562062
+   ],
+   "I": [
+    [
+     6.109505214867486e-05,
+     8.01309856430718e-05,
+     0.00020288436760642486
+    ],
+    [
+     8.01309856430718e-05,
+     0.0002169105392817207,
+     0.00014061688151472632
+    ],
+    [
+     0.00020288436760642486,
+     0.00014061688151472632,
+     -0.00014491979496014315
+    ]
+   ]
+  },
+  "ln_ank_cable_RR_1": {
+   "m": 0.020936571350558684,
+   "c": [
+    -0.8775708235218461,
+    -0.730507521479137,
+    0.6697874702003898
+   ],
+   "I": [
+    [
+     0.0008088650431949881,
+     -0.0003930602923442536,
+     0.0004857124359029224
+    ],
+    [
+     -0.0003930602923442536,
+     0.0009302334851464776,
+     0.0004088506750887337
+    ],
+    [
+     0.0004857124359029224,
+     0.0004088506750887337,
+     0.0007947264525927748
+    ]
+   ]
+  },
+  "shin.RR": {
+   "m": 48.129864802790486,
+   "c": [
+    -0.7308135122321733,
+    -0.9200444017850418,
+    1.0309422888426176
+   ],
+   "I": [
+    [
+     3.4310513549923627,
+     0.3609007832485176,
+     0.1564408732782141
+    ],
+    [
+     0.3609007832485176,
+     4.045535852407582,
+     0.3304517187558176
+    ],
+    [
+     0.1564408732782141,
+     0.3304517187558176,
+     1.3394290480578803
+    ]
+   ]
+  },
+  "ln_ank_cable_RR_4": {
+   "m": 0.011972934576054934,
+   "c": [
+    -0.8646284615579904,
+    -1.0125349410397655,
+    0.5123716562032131
+   ],
+   "I": [
+    [
+     -0.0004479463237872048,
+     0.00010185584145553164,
+     4.978721561798606e-05
+    ],
+    [
+     0.00010185584145553164,
+     0.00013493320855717007,
+     -7.757435962544527e-05
+    ],
+    [
+     4.978721561798606e-05,
+     -7.757435962544527e-05,
+     -0.0003525901660066319
+    ]
+   ]
+  },
+  "ln_ank_cable_RR_3": {
+   "m": 0.013202049839667022,
+   "c": [
+    -0.9291746850420268,
+    -0.9194666956346744,
+    0.523081644195006
+   ],
+   "I": [
+    [
+     -0.00011420963383954909,
+     7.913054665763253e-05,
+     0.0001724282232937694
+    ],
+    [
+     7.913054665763253e-05,
+     0.00023072783501981026,
+     0.00010227976326874534
+    ],
+    [
+     0.0001724282232937694,
+     0.00010227976326874534,
+     -0.000178347515154699
+    ]
+   ]
+  },
+  "ln_head_cable_L_3": {
+   "m": 0.14017778994298627,
+   "c": [
+    0.2687110484994801,
+    0.04261061640221002,
+    1.2666858436979664
+   ],
+   "I": [
+    [
+     0.015006744152977813,
+     -0.00010583592122329847,
+     -0.00317440449963996
+    ],
+    [
+     -0.00010583592122329847,
+     0.01565199512036622,
+     -0.0005028004604004229
+    ],
+    [
+     -0.00317440449963996,
+     -0.0005028004604004229,
+     0.0006805608099092544
+    ]
+   ]
+  },
+  "ln_head_cable_L_4": {
+   "m": 0.007994760872532633,
+   "c": [
+    0.2525997113366861,
+    0.052471917749471186,
+    1.5912743178692712
+   ],
+   "I": [
+    [
+     0.0004532043125953407,
+     -1.1963822101314101e-05,
+     -0.0003566706578242286
+    ],
+    [
+     -1.1963822101314101e-05,
+     0.0004674683968573512,
+     -1.346334767025122e-05
+    ],
+    [
+     -0.0003566706578242286,
+     -1.346334767025122e-05,
+     1.5214942364436533e-05
+    ]
+   ]
+  },
+  "head_tilt": {
+   "m": 3.258862933597838,
+   "c": [
+    0.4926556743117235,
+    9.762734156366595e-17,
+    1.7089407446042848
+   ],
+   "I": [
+    [
+     0.02224777653555776,
+     9.436899999660188e-16,
+     -0.004376069049744302
+    ],
+    [
+     9.436899999660188e-16,
+     0.017903473790781277,
+     -8.1855808294519e-15
+    ],
+    [
+     -0.004376069049744302,
+     -8.1855808294519e-15,
+     0.011323828177700168
+    ]
+   ]
+  },
+  "ln_head_cable_R_3": {
+   "m": 0.1433081727911952,
+   "c": [
+    0.2687656640097323,
+    -0.040702711850972406,
+    1.266425663630914
+   ],
+   "I": [
+    [
+     0.015334921078864722,
+     0.0001051720850904225,
+     -0.003245406908311488
+    ],
+    [
+     0.0001051720850904225,
+     0.015996138859024317,
+     0.0004931534400984209
+    ],
+    [
+     -0.003245406908311488,
+     0.0004931534400984209,
+     0.0006948374488532361
+    ]
+   ]
+  },
+  "ln_head_cable_R_4": {
+   "m": 0.007994760873247927,
+   "c": [
+    0.25259971134658515,
+    -0.052471917755065135,
+    1.5912743178774778
+   ],
+   "I": [
+    [
+     0.00045320431260138794,
+     1.1963822109683695e-05,
+     -0.0003566706578313544
+    ],
+    [
+     1.1963822109683695e-05,
+     0.0004674683968710694,
+     1.3463347635687072e-05
+    ],
+    [
+     -0.0003566706578313544,
+     1.3463347635687072e-05,
+     1.5214942372592552e-05
+    ]
+   ]
+  },
+  "pelvis": {
+   "m": 116.65297870774951,
+   "c": [
+    -0.014127294962898738,
+    -0.0012062761770914115,
+    1.2082152644915425
+   ],
+   "I": [
+    [
+     2.4576338445945964,
+     -0.0014482182619460688,
+     0.1438277724687842
+    ],
+    [
+     -0.0014482182619460688,
+     4.185476842346617,
+     -0.022148397774971462
+    ],
+    [
+     0.1438277724687842,
+     -0.022148397774971462,
+     4.261287739449987
+    ]
+   ]
+  },
+  "ln_hip_hose_1_FL_3": {
+   "m": 0.005170149426169243,
+   "c": [
+    -0.1334096247122587,
+    0.2849091057277434,
+    1.9495093115455748
+   ],
+   "I": [
+    [
+     -0.006851704347520674,
+     9.094521564583831e-05,
+     -0.002049489241278209
+    ],
+    [
+     9.094521564583831e-05,
+     -0.007462128246458746,
+     -0.0004507464192591332
+    ],
+    [
+     -0.002049489241278209,
+     -0.0004507464192591332,
+     -0.0005544763941225039
+    ]
+   ]
+  },
+  "thigh.FL": {
+   "m": 94.09319162550989,
+   "c": [
+    0.5550349456254581,
+    0.5464107853860647,
+    1.0739260491152867
+   ],
+   "I": [
+    [
+     4.5210378281039425,
+     -1.5495715476217526,
+     -0.42456830358133146
+    ],
+    [
+     -1.5495715476217526,
+     1.9465276989627398,
+     -0.8904690439922476
+    ],
+    [
+     -0.42456830358133146,
+     -0.8904690439922476,
+     4.547281180443576
+    ]
+   ]
+  },
+  "ln_hip_hose_1_FL_4": {
+   "m": 0.03252383605811485,
+   "c": [
+    0.17352344094938013,
+    0.47037237204929866,
+    0.9206740361916418
+   ],
+   "I": [
+    [
+     0.0011295093374196416,
+     -0.0005401886490816791,
+     -0.0008308363494012455
+    ],
+    [
+     -0.0005401886490816791,
+     0.0008582241835956364,
+     -0.0003967566650110374
+    ],
+    [
+     -0.0008308363494012455,
+     -0.0003967566650110374,
+     -7.975239413789137e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_1_FR_3": {
+   "m": 0.005203426619873977,
+   "c": [
+    -0.13095193096482577,
+    -0.28586472629653814,
+    1.9432820427587374
+   ],
+   "I": [
+    [
+     -0.006819587172758658,
+     -8.90247679084495e-05,
+     -0.002037124016501186
+    ],
+    [
+     -8.90247679084495e-05,
+     -0.007425867232887564,
+     0.0004459432112521489
+    ],
+    [
+     -0.002037124016501186,
+     0.0004459432112521489,
+     -0.0005488078726631776
+    ]
+   ]
+  },
+  "thigh.FR": {
+   "m": 94.09320038733125,
+   "c": [
+    0.5550349554273569,
+    -0.5464107860793959,
+    1.0739260595020566
+   ],
+   "I": [
+    [
+     4.521038221553937,
+     1.5495717385530838,
+     -0.42456848970660843
+    ],
+    [
+     1.5495717385530838,
+     1.946528176637628,
+     0.8904691602885677
+    ],
+    [
+     -0.42456848970660843,
+     0.8904691602885677,
+     4.547281660487172
+    ]
+   ]
+  },
+  "ln_hip_hose_1_FR_4": {
+   "m": 0.03258494382588755,
+   "c": [
+    0.17381152339290423,
+    -0.4703997205378359,
+    0.9208424174566647
+   ],
+   "I": [
+    [
+     0.001130029283489653,
+     0.0005403293861968327,
+     -0.0008316913964436469
+    ],
+    [
+     0.0005403293861968327,
+     0.0008601939122115029,
+     0.0003968388792293786
+    ],
+    [
+     -0.0008316913964436469,
+     0.0003968388792293786,
+     -7.826817754667294e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_1_RL_3": {
+   "m": 0.005203426619873977,
+   "c": [
+    0.13095193096482577,
+    0.28586472629653814,
+    1.9432820427587374
+   ],
+   "I": [
+    [
+     -0.006819587172758658,
+     -8.90247679084495e-05,
+     0.002037124016501186
+    ],
+    [
+     -8.90247679084495e-05,
+     -0.007425867232887564,
+     -0.0004459432112521489
+    ],
+    [
+     0.002037124016501186,
+     -0.0004459432112521489,
+     -0.0005488078726631776
+    ]
+   ]
+  },
+  "thigh.RL": {
+   "m": 94.09321096281836,
+   "c": [
+    -0.5550349299728156,
+    0.5464108201138093,
+    1.07392607051848
+   ],
+   "I": [
+    [
+     4.52103911544134,
+     1.549571634533816,
+     0.42456851720233146
+    ],
+    [
+     1.549571634533816,
+     1.9465281445735343,
+     -0.8904693634094016
+    ],
+    [
+     0.42456851720233146,
+     -0.8904693634094016,
+     4.547282246891541
+    ]
+   ]
+  },
+  "ln_hip_hose_1_RL_4": {
+   "m": 0.03258494382588755,
+   "c": [
+    -0.17381152339290423,
+    0.4703997205378359,
+    0.9208424174566647
+   ],
+   "I": [
+    [
+     0.001130029283489653,
+     0.0005403293861968327,
+     0.0008316913964436469
+    ],
+    [
+     0.0005403293861968327,
+     0.0008601939122115029,
+     -0.0003968388792293786
+    ],
+    [
+     0.0008316913964436469,
+     -0.0003968388792293786,
+     -7.826817754667294e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_1_RR_3": {
+   "m": 0.005170149426169243,
+   "c": [
+    0.1334096247122587,
+    -0.2849091057277434,
+    1.9495093115455748
+   ],
+   "I": [
+    [
+     -0.006851704347520674,
+     9.094521564583831e-05,
+     0.002049489241278209
+    ],
+    [
+     9.094521564583831e-05,
+     -0.007462128246458746,
+     0.0004507464192591332
+    ],
+    [
+     0.002049489241278209,
+     0.0004507464192591332,
+     -0.0005544763941225039
+    ]
+   ]
+  },
+  "thigh.RR": {
+   "m": 94.09321133014133,
+   "c": [
+    -0.5550349084581659,
+    -0.5464108057497816,
+    1.0739260576477008
+   ],
+   "I": [
+    [
+     4.521039042489264,
+     -1.5495713679043384,
+     0.4245682681572731
+    ],
+    [
+     -1.5495713679043384,
+     1.9465276581364321,
+     0.8904692483666778
+    ],
+    [
+     0.4245682681572731,
+     0.8904692483666778,
+     4.547282000623589
+    ]
+   ]
+  },
+  "ln_hip_hose_1_RR_4": {
+   "m": 0.03252383605811485,
+   "c": [
+    -0.17352344094938013,
+    -0.47037237204929866,
+    0.9206740361916418
+   ],
+   "I": [
+    [
+     0.0011295093374196416,
+     -0.0005401886490816791,
+     0.0008308363494012455
+    ],
+    [
+     -0.0005401886490816791,
+     0.0008582241835956364,
+     0.0003967566650110374
+    ],
+    [
+     0.0008308363494012455,
+     0.0003967566650110374,
+     -7.975239413789137e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_2_FL_2": {
+   "m": 0.005537388063614174,
+   "c": [
+    0.033423523943945675,
+    0.43301330532239823,
+    2.3433646701975035
+   ],
+   "I": [
+    [
+     -0.013894527807830157,
+     -4.4275868430161244e-05,
+     -0.0007003914679314161
+    ],
+    [
+     -4.4275868430161244e-05,
+     -0.013855149099560673,
+     0.001061057454698722
+    ],
+    [
+     -0.0007003914679314161,
+     0.001061057454698722,
+     -0.00012923649167207742
+    ]
+   ]
+  },
+  "ln_hip_hose_2_FL_3": {
+   "m": 0.014545546931271414,
+   "c": [
+    -0.006965978879777332,
+    0.4249794298204605,
+    1.2300262371879358
+   ],
+   "I": [
+    [
+     -0.0024683618434912687,
+     -0.00014624224714354542,
+     -0.0014209226469186526
+    ],
+    [
+     -0.00014624224714354542,
+     -0.0031622254150510815,
+     -9.075836476136415e-05
+    ],
+    [
+     -0.0014209226469186526,
+     -9.075836476136415e-05,
+     -0.0003768349950441603
+    ]
+   ]
+  },
+  "ln_hip_hose_2_FL_4": {
+   "m": 0.04018429244954401,
+   "c": [
+    0.18510866809835336,
+    0.5443676073902732,
+    0.9136521310635074
+   ],
+   "I": [
+    [
+     0.001328123070861123,
+     -0.0007980865846666839,
+     -0.00104629806458458
+    ],
+    [
+     -0.0007980865846666839,
+     0.001090715164472185,
+     -0.0005108723732631937
+    ],
+    [
+     -0.00104629806458458,
+     -0.0005108723732631937,
+     -7.933911811988138e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_2_FR_4": {
+   "m": 0.04024398780104724,
+   "c": [
+    0.1853299708948069,
+    -0.5443806325174484,
+    0.9137786314316276
+   ],
+   "I": [
+    [
+     0.0013285799394161038,
+     0.0007981692978317077,
+     -0.0010470776534287135
+    ],
+    [
+     0.0007981692978317077,
+     0.0010925324633294375,
+     0.0005109195036575136
+    ],
+    [
+     -0.0010470776534287135,
+     0.0005109195036575136,
+     -7.796121439404557e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_2_FR_2": {
+   "m": 0.0055604392510496155,
+   "c": [
+    0.033863827234608526,
+    -0.43280891101360414,
+    2.33755115423624
+   ],
+   "I": [
+    [
+     -0.013849290010298287,
+     4.4176088865093715e-05,
+     -0.0006969713234951248
+    ],
+    [
+     4.4176088865093715e-05,
+     -0.013809731920969029,
+     -0.001059472193767781
+    ],
+    [
+     -0.0006969713234951248,
+     -0.001059472193767781,
+     -0.00012887199638441163
+    ]
+   ]
+  },
+  "ln_hip_hose_2_FR_3": {
+   "m": 0.014583798351826271,
+   "c": [
+    -0.0063365248126770295,
+    -0.42517084188482246,
+    1.2293072315221938
+   ],
+   "I": [
+    [
+     -0.0024652525759175682,
+     0.00014694623802896973,
+     -0.0014184268722333222
+    ],
+    [
+     0.00014694623802896973,
+     -0.0031571098798412883,
+     9.000683856804411e-05
+    ],
+    [
+     -0.0014184268722333222,
+     9.000683856804411e-05,
+     -0.00037435758645273714
+    ]
+   ]
+  },
+  "ln_hip_hose_2_RL_4": {
+   "m": 0.04024398780104724,
+   "c": [
+    -0.1853299708948069,
+    0.5443806325174484,
+    0.9137786314316276
+   ],
+   "I": [
+    [
+     0.0013285799394161038,
+     0.0007981692978317077,
+     0.0010470776534287135
+    ],
+    [
+     0.0007981692978317077,
+     0.0010925324633294375,
+     -0.0005109195036575136
+    ],
+    [
+     0.0010470776534287135,
+     -0.0005109195036575136,
+     -7.796121439404557e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_2_RL_2": {
+   "m": 0.0055604392510496155,
+   "c": [
+    -0.033863827234608526,
+    0.43280891101360414,
+    2.33755115423624
+   ],
+   "I": [
+    [
+     -0.013849290010298287,
+     4.4176088865093715e-05,
+     0.0006969713234951248
+    ],
+    [
+     4.4176088865093715e-05,
+     -0.013809731920969029,
+     0.001059472193767781
+    ],
+    [
+     0.0006969713234951248,
+     0.001059472193767781,
+     -0.00012887199638441163
+    ]
+   ]
+  },
+  "ln_hip_hose_2_RL_3": {
+   "m": 0.014583798351826271,
+   "c": [
+    0.0063365248126770295,
+    0.42517084188482246,
+    1.2293072315221938
+   ],
+   "I": [
+    [
+     -0.0024652525759175682,
+     0.00014694623802896973,
+     0.0014184268722333222
+    ],
+    [
+     0.00014694623802896973,
+     -0.0031571098798412883,
+     -9.000683856804411e-05
+    ],
+    [
+     0.0014184268722333222,
+     -9.000683856804411e-05,
+     -0.00037435758645273714
+    ]
+   ]
+  },
+  "ln_hip_hose_2_RR_3": {
+   "m": 0.014545546931271414,
+   "c": [
+    0.006965978879777332,
+    -0.4249794298204605,
+    1.2300262371879358
+   ],
+   "I": [
+    [
+     -0.0024683618434912687,
+     -0.00014624224714354542,
+     0.0014209226469186526
+    ],
+    [
+     -0.00014624224714354542,
+     -0.0031622254150510815,
+     9.075836476136415e-05
+    ],
+    [
+     0.0014209226469186526,
+     9.075836476136415e-05,
+     -0.0003768349950441603
+    ]
+   ]
+  },
+  "ln_hip_hose_2_RR_4": {
+   "m": 0.04018429244954401,
+   "c": [
+    -0.18510866809835336,
+    -0.5443676073902732,
+    0.9136521310635074
+   ],
+   "I": [
+    [
+     0.001328123070861123,
+     -0.0007980865846666839,
+     0.00104629806458458
+    ],
+    [
+     -0.0007980865846666839,
+     0.001090715164472185,
+     0.0005108723732631937
+    ],
+    [
+     0.00104629806458458,
+     0.0005108723732631937,
+     -7.933911811988138e-05
+    ]
+   ]
+  },
+  "ln_hip_hose_2_RR_2": {
+   "m": 0.005537388063614174,
+   "c": [
+    -0.033423523943945675,
+    -0.43301330532239823,
+    2.3433646701975035
+   ],
+   "I": [
+    [
+     -0.013894527807830157,
+     -4.4275868430161244e-05,
+     0.0007003914679314161
+    ],
+    [
+     -4.4275868430161244e-05,
+     -0.013855149099560673,
+     -0.001061057454698722
+    ],
+    [
+     0.0007003914679314161,
+     -0.001061057454698722,
+     -0.00012923649167207742
+    ]
+   ]
+  },
+  "ln_knee_hose_FL_4": {
+   "m": 0.14316267054504306,
+   "c": [
+    0.7338126040560399,
+    0.6775515880126312,
+    0.8661979848569917
+   ],
+   "I": [
+    [
+     0.011337127630560051,
+     -0.004584752846395618,
+     -0.0060191303024474535
+    ],
+    [
+     -0.004584752846395618,
+     0.012218968062695623,
+     -0.005416853728483065
+    ],
+    [
+     -0.0060191303024474535,
+     -0.005416853728483065,
+     0.00928449004099896
+    ]
+   ]
+  },
+  "ln_knee_hose_FL_1": {
+   "m": 0.031981470105712576,
+   "c": [
+    0.648163140712379,
+    0.5799539701924653,
+    1.133208683020383
+   ],
+   "I": [
+    [
+     0.001992120207953578,
+     -0.00073063718353664,
+     -0.0013535122309681173
+    ],
+    [
+     -0.00073063718353664,
+     0.002323339295230445,
+     -0.000953701721550522
+    ],
+    [
+     -0.0013535122309681173,
+     -0.000953701721550522,
+     0.001452901488311141
+    ]
+   ]
+  },
+  "ln_knee_hose_FL_2": {
+   "m": 0.026815049903866912,
+   "c": [
+    0.7609220081909809,
+    0.6180950996048172,
+    1.1519294733283363
+   ],
+   "I": [
+    [
+     0.0012847258651460386,
+     -0.0006532876954249891,
+     -0.000928883802332945
+    ],
+    [
+     -0.0006532876954249891,
+     0.001556055901352063,
+     -0.0007652278502650392
+    ],
+    [
+     -0.000928883802332945,
+     -0.0007652278502650392,
+     0.0013352410793222406
+    ]
+   ]
+  },
+  "ln_knee_hose_FL_3": {
+   "m": 0.03556081151909429,
+   "c": [
+    0.8081818506955502,
+    0.660628067812181,
+    1.0503450242370038
+   ],
+   "I": [
+    [
+     0.0023890708800739166,
+     -0.0009918850873374754,
+     -0.001343878574196447
+    ],
+    [
+     -0.0009918850873374754,
+     0.0026948944589998552,
+     -0.001165511934066235
+    ],
+    [
+     -0.001343878574196447,
+     -0.001165511934066235,
+     0.0020036791919912575
+    ]
+   ]
+  },
+  "ln_knee_hose_FR_4": {
+   "m": 0.143218984212982,
+   "c": [
+    0.735859349156824,
+    -0.6818170213697968,
+    0.8689806968060767
+   ],
+   "I": [
+    [
+     0.011382350270764924,
+     0.0046036819552051494,
+     -0.006033284931631397
+    ],
+    [
+     0.0046036819552051494,
+     0.012246943768572882,
+     0.0054372521813523395
+    ],
+    [
+     -0.006033284931631397,
+     0.0054372521813523395,
+     0.009326607968639905
+    ]
+   ]
+  },
+  "ln_knee_hose_FR_1": {
+   "m": 0.032016690726065326,
+   "c": [
+    0.6483410726552021,
+    -0.5800625476664512,
+    1.1333413384543902
+   ],
+   "I": [
+    [
+     0.0019929795048288443,
+     0.0007312022023494881,
+     -0.0013541957994724976
+    ],
+    [
+     0.0007312022023494881,
+     0.002324785420911843,
+     0.00095411957526172
+    ],
+    [
+     -0.0013541957994724976,
+     0.00095411957526172,
+     0.0014541793022398858
+    ]
+   ]
+  },
+  "ln_knee_hose_FR_3": {
+   "m": 0.035574417819179895,
+   "c": [
+    0.8082349611994041,
+    -0.6606795990462669,
+    1.0503893510197486
+   ],
+   "I": [
+    [
+     0.0023895077775902135,
+     0.0009921418824429089,
+     -0.0013440957845925264
+    ],
+    [
+     0.0009921418824429089,
+     0.0026953441430048047,
+     0.001165721375788003
+    ],
+    [
+     -0.0013440957845925264,
+     0.001165721375788003,
+     0.0020041948203285004
+    ]
+   ]
+  },
+  "ln_knee_hose_FR_2": {
+   "m": 0.026821760347479667,
+   "c": [
+    0.7609554087822682,
+    -0.6181226862639719,
+    1.1519455493046842
+   ],
+   "I": [
+    [
+     0.0012848376909885204,
+     0.0006533879212438608,
+     -0.0009289402542212062
+    ],
+    [
+     0.0006533879212438608,
+     0.001556206190613238,
+     0.000765274437139099
+    ],
+    [
+     -0.0009289402542212062,
+     0.000765274437139099,
+     0.001335445779729251
+    ]
+   ]
+  },
+  "ln_knee_hose_RL_3": {
+   "m": 0.035574419239741396,
+   "c": [
+    -0.8082348991922493,
+    0.6606796613542285,
+    1.050389343498106
+   ],
+   "I": [
+    [
+     0.0023895080903014523,
+     0.0009921419356980349,
+     0.0013440957490656082
+    ],
+    [
+     0.0009921419356980349,
+     0.0026953441284324267,
+     -0.0011657215382005343
+    ],
+    [
+     0.0013440957490656082,
+     -0.0011657215382005343,
+     0.002004194876958354
+    ]
+   ]
+  },
+  "ln_knee_hose_RL_1": {
+   "m": 0.03201669319361465,
+   "c": [
+    -0.6483410192990754,
+    0.5800625823927762,
+    1.133341325028016
+   ],
+   "I": [
+    [
+     0.0019929798975747495,
+     0.0007312022741816568,
+     0.0013541958277676902
+    ],
+    [
+     0.0007312022741816568,
+     0.002324785585770886,
+     -0.0009541198012232611
+    ],
+    [
+     0.0013541958277676902,
+     -0.0009541198012232611,
+     0.001454179409586389
+    ]
+   ]
+  },
+  "ln_knee_hose_RL_2": {
+   "m": 0.026821761569551888,
+   "c": [
+    -0.7609553531199946,
+    0.6181227380958353,
+    1.1519455392236042
+   ],
+   "I": [
+    [
+     0.0012848379545051733,
+     0.0006533879708377644,
+     0.0009289402424118923
+    ],
+    [
+     0.0006533879708377644,
+     0.0015562062404765112,
+     -0.0007652745746608916
+    ],
+    [
+     0.0009289402424118923,
+     -0.0007652745746608916,
+     0.0013354458324776573
+    ]
+   ]
+  },
+  "ln_knee_hose_RL_4": {
+   "m": 0.1432189948646368,
+   "c": [
+    -0.7358592808115659,
+    0.6818170786328265,
+    0.8689806935514087
+   ],
+   "I": [
+    [
+     0.011382351810679037,
+     0.004603682288948682,
+     0.0060332848370710235
+    ],
+    [
+     0.004603682288948682,
+     0.01224694374956109,
+     -0.005437253059413963
+    ],
+    [
+     0.0060332848370710235,
+     -0.005437253059413963,
+     0.009326608485348442
+    ]
+   ]
+  },
+  "ln_knee_hose_RR_2": {
+   "m": 0.026815051125869988,
+   "c": [
+    -0.760921952532382,
+    -0.6180951514339524,
+    1.1519294632455812
+   ],
+   "I": [
+    [
+     0.0012847261286271713,
+     -0.0006532877450111888,
+     0.0009288837905173791
+    ],
+    [
+     -0.0006532877450111888,
+     0.001556055951220034,
+     0.0007652279877718229
+    ],
+    [
+     0.0009288837905173791,
+     0.0007652279877718229,
+     0.0013352411320630593
+    ]
+   ]
+  },
+  "ln_knee_hose_RR_4": {
+   "m": 0.14316268119609782,
+   "c": [
+    -0.7338125362060567,
+    -0.6775516448501535,
+    0.8661979815151595
+   ],
+   "I": [
+    [
+     0.011337129159036063,
+     -0.004584753178865683,
+     0.006019130207112144
+    ],
+    [
+     -0.004584753178865683,
+     0.012218968041761147,
+     0.005416854600955756
+    ],
+    [
+     0.006019130207112144,
+     0.005416854600955756,
+     0.009284490552189217
+    ]
+   ]
+  },
+  "ln_knee_hose_RR_3": {
+   "m": 0.03556081293941473,
+   "c": [
+    -0.8081817886951663,
+    -0.6606281301175418,
+    1.0503450167145967
+   ],
+   "I": [
+    [
+     0.0023890711926983985,
+     -0.000991885140585548,
+     0.0013438785386640124
+    ],
+    [
+     -0.000991885140585548,
+     0.00269489444442908,
+     0.0011655120964381253
+    ],
+    [
+     0.0013438785386640124,
+     0.0011655120964381253,
+     0.002003679248608725
+    ]
+   ]
+  },
+  "ln_knee_hose_RR_1": {
+   "m": 0.03198147257292173,
+   "c": [
+    -0.6481630873751547,
+    -0.5799540049036709,
+    1.1332086695889656
+   ],
+   "I": [
+    [
+     0.0019921206004237177,
+     -0.0007306372552625794,
+     0.001353512259201741
+    ],
+    [
+     -0.0007306372552625794,
+     0.002323339460020675,
+     0.000953701947370364
+    ],
+    [
+     0.001353512259201741,
+     0.000953701947370364,
+     0.0014529015955642398
+    ]
+   ]
+  },
+  "ln_mast_cable_1": {
+   "m": 0.04810461297598178,
+   "c": [
+    -0.24299397731075087,
+    0.08970389090238524,
+    1.8248028313235498
+   ],
+   "I": [
+    [
+     0.010574207258562396,
+     6.647860430666701e-05,
+     0.001518958522795738
+    ],
+    [
+     6.647860430666701e-05,
+     0.010704844282418746,
+     -0.0005393027034695051
+    ],
+    [
+     0.001518958522795738,
+     -0.0005393027034695051,
+     0.00018248048109062963
+    ]
+   ]
+  },
+  "ln_mast_cable_3": {
+   "m": 0.015111949682906882,
+   "c": [
+    -0.3880934531874385,
+    0.11923157225587876,
+    2.0502672643689017
+   ],
+   "I": [
+    [
+     0.0031042136248706637,
+     4.047011032415576e-05,
+     0.0007221471607087426
+    ],
+    [
+     4.047011032415576e-05,
+     0.003250115632911707,
+     -0.000164334259123313
+    ],
+    [
+     0.0007221471607087426,
+     -0.000164334259123313,
+     0.0001629915109070232
+    ]
+   ]
+  },
+  "ln_mast_cable_4": {
+   "m": 0.014134819922936352,
+   "c": [
+    -0.46830548590202437,
+    0.09799947339992984,
+    2.0588497555815644
+   ],
+   "I": [
+    [
+     0.0028308649412743456,
+     2.354022352998614e-05,
+     0.0006704880147426259
+    ],
+    [
+     2.354022352998614e-05,
+     0.002984973415778344,
+     -0.00011008296911311187
+    ],
+    [
+     0.0006704880147426259,
+     -0.00011008296911311187,
+     0.0001691607573238098
+    ]
+   ]
+  },
+  "mast": {
+   "m": 2.913533535241263,
+   "c": [
+    -0.6299539744743137,
+    0.0010216952034880632,
+    2.374383403316294
+   ],
+   "I": [
+    [
+     0.006550118080671297,
+     -0.00018748578807903263,
+     -0.0027061884938355263
+    ],
+    [
+     -0.00018748578807903263,
+     0.13699250295497478,
+     -1.3296795250145564e-05
+    ],
+    [
+     -0.0027061884938355263,
+     -1.3296795250145564e-05,
+     0.14268394094300696
+    ]
+   ]
+  },
+  "ln_mast_cable_2": {
+   "m": 0.021892300690534088,
+   "c": [
+    -0.30083983612350246,
+    0.10584142640170938,
+    1.9582378966373957
+   ],
+   "I": [
+    [
+     0.004903847571190348,
+     5.0416175247560997e-05,
+     0.0009391674044142689
+    ],
+    [
+     5.0416175247560997e-05,
+     0.005023425979764254,
+     -0.00028169676622766086
+    ],
+    [
+     0.0009391674044142689,
+     -0.00028169676622766086,
+     0.00015179019844967527
+    ]
+   ]
+  },
+  "ln_rack_hose_L_3": {
+   "m": 0.15487423235082157,
+   "c": [
+    -1.3621327524290354,
+    0.23099422834185698,
+    1.409012699069963
+   ],
+   "I": [
+    [
+     0.0210532312429757,
+     0.003248288500193215,
+     0.01980707914494484
+    ],
+    [
+     0.003248288500193215,
+     0.03965591668105428,
+     -0.0033592323802159665
+    ],
+    [
+     0.01980707914494484,
+     -0.0033592323802159665,
+     0.019705912783178514
+    ]
+   ]
+  },
+  "rack.L": {
+   "m": 42.04238578383548,
+   "c": [
+    -1.4201997835282159,
+    0.4462634132542316,
+    1.871902469094793
+   ],
+   "I": [
+    [
+     1.7300158083891688,
+     0.13789022780772697,
+     0.5752432946432151
+    ],
+    [
+     0.13789022780772697,
+     7.10079987050986,
+     -0.18038299877926534
+    ],
+    [
+     0.5752432946432151,
+     -0.18038299877926534,
+     5.852022175519679
+    ]
+   ]
+  },
+  "ln_rack_hose_L_4": {
+   "m": 1.113015344888225,
+   "c": [
+    -1.3588125930403603,
+    0.2304718350225094,
+    1.3599228835692727
+   ],
+   "I": [
+    [
+     0.14118293414203142,
+     0.023237026665505423,
+     0.13713322619402435
+    ],
+    [
+     0.023237026665505423,
+     0.27424206854852606,
+     -0.023259519450856525
+    ],
+    [
+     0.13713322619402435,
+     -0.023259519450856525,
+     0.14097066521950063
+    ]
+   ]
+  },
+  "ln_rack_hose_R_3": {
+   "m": 0.14814849467757762,
+   "c": [
+    -1.3624684921566619,
+    -0.23168304757143887,
+    1.4091839239166006
+   ],
+   "I": [
+    [
+     0.020146485434964667,
+     -0.0031163470939169213,
+     0.01895325906813805
+    ],
+    [
+     -0.0031163470939169213,
+     0.03794693007768368,
+     0.0032225293211525716
+    ],
+    [
+     0.01895325906813805,
+     0.0032225293211525716,
+     0.0188615229667376
+    ]
+   ]
+  },
+  "ln_rack_hose_R_4": {
+   "m": 1.1130153448865192,
+   "c": [
+    -1.3588125930396688,
+    -0.23047183502238436,
+    1.3599228835685282
+   ],
+   "I": [
+    [
+     0.1411829341416193,
+     -0.02323702666544447,
+     0.13713322619365131
+    ],
+    [
+     -0.02323702666544447,
+     0.27424206854778,
+     0.023259519450788968
+    ],
+    [
+     0.13713322619365131,
+     0.023259519450788968,
+     0.1409706652191427
+    ]
+   ]
+  },
+  "rack.R": {
+   "m": 39.55610339297218,
+   "c": [
+    -1.435523982336781,
+    -0.4588327070104151,
+    1.9055063502473046
+   ],
+   "I": [
+    [
+     0.5715715800766077,
+     0.03908286159645513,
+     -0.02697006182449968
+    ],
+    [
+     0.03908286159645513,
+     5.372698335886582,
+     -0.16022616832946568
+    ],
+    [
+     -0.02697006182449968,
+     -0.16022616832946568,
+     5.078290572443876
+    ]
+   ]
+  },
+  "ln_ring_feed_L_3": {
+   "m": 0.08099011303553404,
+   "c": [
+    -0.6196727893861826,
+    0.4770969644896062,
+    1.7959989094594493
+   ],
+   "I": [
+    [
+     0.017835035035573044,
+     0.0017844814749878625,
+     0.005554955041839088
+    ],
+    [
+     0.0017844814749878625,
+     0.01844943880829142,
+     -0.004946428606388345
+    ],
+    [
+     0.005554955041839088,
+     -0.004946428606388345,
+     0.0029704800291457945
+    ]
+   ]
+  },
+  "ln_ring_feed_L_1": {
+   "m": 0.024840484244453422,
+   "c": [
+    -0.36177706168831025,
+    0.3759066614126905,
+    1.855622950376087
+   ],
+   "I": [
+    [
+     0.0046017474724769775,
+     1.9232387150077725e-05,
+     0.0019803138589249113
+    ],
+    [
+     1.9232387150077725e-05,
+     0.004106708377900822,
+     -0.0014463510425553258
+    ],
+    [
+     0.0019803138589249113,
+     -0.0014463510425553258,
+     -0.0001902736273391263
+    ]
+   ]
+  },
+  "ln_ring_feed_L_2": {
+   "m": 0.028605392262278113,
+   "c": [
+    -0.5029789524215554,
+    0.33261085372122934,
+    1.9064776502421232
+   ],
+   "I": [
+    [
+     0.00493246927792694,
+     0.00014791007159763777,
+     0.002169799402140831
+    ],
+    [
+     0.00014791007159763777,
+     0.005685406697275089,
+     -0.002149588298983339
+    ],
+    [
+     0.002169799402140831,
+     -0.002149588298983339,
+     0.00012473621709819735
+    ]
+   ]
+  },
+  "ring_roll.L": {
+   "m": 80.48591515089933,
+   "c": [
+    -0.6097196536841278,
+    1.2957481345919333,
+    2.4606455403624787
+   ],
+   "I": [
+    [
+     29.930125174293153,
+     0.19924076175681904,
+     -0.0044686547137331445
+    ],
+    [
+     0.19924076175681904,
+     9.77231543551602,
+     -0.9164819659216619
+    ],
+    [
+     -0.0044686547137331445,
+     -0.9164819659216619,
+     20.324181395121997
+    ]
+   ]
+  },
+  "ln_ring_feed_L_4": {
+   "m": 0.2606379518229723,
+   "c": [
+    -0.5384660244526223,
+    0.5607322335184183,
+    1.7724221536496247
+   ],
+   "I": [
+    [
+     0.05947162510225579,
+     0.005184576654388248,
+     0.01640104857868957
+    ],
+    [
+     0.005184576654388248,
+     0.0591892854818159,
+     -0.01716016452189384
+    ],
+    [
+     0.01640104857868957,
+     -0.01716016452189384,
+     0.01063840758723636
+    ]
+   ]
+  },
+  "ln_ring_feed_R_1": {
+   "m": 0.024835367701951168,
+   "c": [
+    -0.3617159702030326,
+    -0.3758694554243787,
+    1.8555590726447606
+   ],
+   "I": [
+    [
+     0.004601089312427795,
+     -1.8959131434487676e-05,
+     0.0019798442500193157
+    ],
+    [
+     -1.8959131434487676e-05,
+     0.00410576775860956,
+     0.001446065121783767
+    ],
+    [
+     0.0019798442500193157,
+     0.001446065121783767,
+     -0.00019088941833537206
+    ]
+   ]
+  },
+  "ln_ring_feed_R_2": {
+   "m": 0.028618137478657137,
+   "c": [
+    -0.5030867983406384,
+    -0.3327461371145915,
+    1.9066265375294333
+   ],
+   "I": [
+    [
+     0.00493507085231043,
+     -0.00014884766105359264,
+     0.002170830978507343
+    ],
+    [
+     -0.00014884766105359264,
+     0.005687579538421014,
+     0.0021508824323671384
+    ],
+    [
+     0.002170830978507343,
+     0.0021508824323671384,
+     0.00012666101462603316
+    ]
+   ]
+  },
+  "ln_ring_feed_R_3": {
+   "m": 0.08105623565641555,
+   "c": [
+    -0.6197804093478612,
+    -0.4772625140654164,
+    1.7963826285793558
+   ],
+   "I": [
+    [
+     0.017852412549245356,
+     -0.001786245793467759,
+     0.005559052431780398
+    ],
+    [
+     -0.001786245793467759,
+     0.018465222433110495,
+     0.004952748712333074
+    ],
+    [
+     0.005559052431780398,
+     0.004952748712333074,
+     0.0029743825994817813
+    ]
+   ]
+  },
+  "ring_roll.R": {
+   "m": 80.48591740327335,
+   "c": [
+    -0.6097196503503282,
+    -1.2957327283723972,
+    2.4606544029882893
+   ],
+   "I": [
+    [
+     29.930992079792986,
+     -0.19932908944080907,
+     -0.004519254595948041
+    ],
+    [
+     -0.19932908944080907,
+     9.771437468489353,
+     0.9167417321614835
+    ],
+    [
+     -0.004519254595948041,
+     0.9167417321614835,
+     20.325926388534583
+    ]
+   ]
+  },
+  "ln_ring_feed_R_4": {
+   "m": 0.26070461970831726,
+   "c": [
+    -0.5385149046088971,
+    -0.5655274049023071,
+    1.7698180037743243
+   ],
+   "I": [
+    [
+     0.059456624050397755,
+     -0.005186727056520457,
+     0.016407512996679557
+    ],
+    [
+     -0.005186727056520457,
+     0.059103657789758235,
+     0.01723771823791037
+    ],
+    [
+     0.016407512996679557,
+     0.01723771823791037,
+     0.010713644359827496
+    ]
+   ]
+  },
+  "ln_ring_sense_L_1": {
+   "m": 0.015586710215316579,
+   "c": [
+    -0.2828427955171359,
+    0.3692569502935776,
+    1.718414912316501
+   ],
+   "I": [
+    [
+     0.003197681120420348,
+     0.00010273004543283749,
+     0.0005122711242788042
+    ],
+    [
+     0.00010273004543283749,
+     0.003137832316213174,
+     -0.000661782834116045
+    ],
+    [
+     0.0005122711242788042,
+     -0.000661782834116045,
+     0.00021297675857235828
+    ]
+   ]
+  },
+  "ln_ring_sense_L_2": {
+   "m": 0.0689798000782379,
+   "c": [
+    -0.31394605417342447,
+    0.3888329751778733,
+    1.7580543683735388
+   ],
+   "I": [
+    [
+     0.014738815359664786,
+     0.0005716241463869405,
+     0.0025303092150012474
+    ],
+    [
+     0.0005716241463869405,
+     0.014499222960556196,
+     -0.0032144239206131978
+    ],
+    [
+     0.0025303092150012474,
+     -0.0032144239206131978,
+     0.001149928500365785
+    ]
+   ]
+  },
+  "ring_pan.L": {
+   "m": 13.442002313640925,
+   "c": [
+    -0.4341477221029598,
+    0.7398617724615688,
+    2.228998761454212
+   ],
+   "I": [
+    [
+     0.20240335862264658,
+     0.008395406194338761,
+     0.010752656200594402
+    ],
+    [
+     0.008395406194338761,
+     0.19784252016926018,
+     -0.03374655931090231
+    ],
+    [
+     0.010752656200594402,
+     -0.03374655931090231,
+     0.051040960368638366
+    ]
+   ]
+  },
+  "ring_pan.R": {
+   "m": 13.442185690169767,
+   "c": [
+    -0.43421848844858824,
+    -0.7398620602132611,
+    2.2290020498445924
+   ],
+   "I": [
+    [
+     0.20241394174732363,
+     -0.008204583744492844,
+     0.010380938679800167
+    ],
+    [
+     -0.008204583744492844,
+     0.19766363446544233,
+     0.03374840413681923
+    ],
+    [
+     0.010380938679800167,
+     0.03374840413681923,
+     0.0508675460575585
+    ]
+   ]
+  },
+  "ln_ring_sense_R_2": {
+   "m": 0.06897459545883,
+   "c": [
+    -0.31393864469410354,
+    -0.38882254554817886,
+    1.7580151527584065
+   ],
+   "I": [
+    [
+     0.014737309918685021,
+     -0.0005715535083184748,
+     0.0025300435667566304
+    ],
+    [
+     -0.0005715535083184748,
+     0.014497766611125645,
+     0.0032140500047283665
+    ],
+    [
+     0.0025300435667566304,
+     0.0032140500047283665,
+     0.0011497786935764885
+    ]
+   ]
+  },
+  "ln_ring_sense_R_1": {
+   "m": 0.015575157214594163,
+   "c": [
+    -0.2827573745659234,
+    -0.3691558126216524,
+    1.718025825044742
+   ],
+   "I": [
+    [
+     0.00319428289394557,
+     -0.00010254838193234387,
+     0.0005115723490551746
+    ],
+    [
+     -0.00010254838193234387,
+     0.003134495713299254,
+     0.0006609555756195585
+    ],
+    [
+     0.0005115723490551746,
+     0.0006609555756195585,
+     0.0002126076362869104
+    ]
+   ]
+  },
+  "ln_waist_line_1_2": {
+   "m": 0.02537409483573051,
+   "c": [
+    0.01954369129304828,
+    0.013680555662052042,
+    1.0985276121953713
+   ],
+   "I": [
+    [
+     0.0019710955333815255,
+     7.777457014903003e-05,
+     -9.179688207607267e-05
+    ],
+    [
+     7.777457014903003e-05,
+     0.001914431220274692,
+     -6.425779981539969e-05
+    ],
+    [
+     -9.179688207607267e-05,
+     -6.425779981539969e-05,
+     -0.00016409140160024012
+    ]
+   ]
+  },
+  "ln_waist_line_1_3": {
+   "m": 0.004419051423035284,
+   "c": [
+    0.1045965782454069,
+    0.07321766420439656,
+    1.220528704279984
+   ],
+   "I": [
+    [
+     0.0003728374019127201,
+     -3.898591196341281e-06,
+     -4.9003169940546056e-05
+    ],
+    [
+     -3.898591196341281e-06,
+     0.0003756779248182719,
+     -3.430221363169474e-05
+    ],
+    [
+     -4.9003169940546056e-05,
+     -3.430221363169474e-05,
+     9.108910129054066e-06
+    ]
+   ]
+  },
+  "ln_waist_line_1_4": {
+   "m": 0.019555572992189612,
+   "c": [
+    0.14328314918235296,
+    0.10029823660282298,
+    1.1798640133725915
+   ],
+   "I": [
+    [
+     0.0018169154429288487,
+     1.2126655290956316e-05,
+     -0.0002206579809988069
+    ],
+    [
+     1.2126655290956316e-05,
+     0.0018080803645908299,
+     -0.00015446065251774463
+    ],
+    [
+     -0.0002206579809988069,
+     -0.00015446065251774463,
+     -2.428521264218053e-05
+    ]
+   ]
+  },
+  "ln_waist_line_1_1": {
+   "m": 0.018744309471550983,
+   "c": [
+    0.10959396232720658,
+    0.07671585777647928,
+    1.0010547728858066
+   ],
+   "I": [
+    [
+     0.001257373522146183,
+     5.901574021227384e-06,
+     -0.00013714368698785218
+    ],
+    [
+     5.901574021227384e-06,
+     0.0012530738680021115,
+     -9.600068428316979e-05
+    ],
+    [
+     -0.00013714368698785218,
+     -9.600068428316979e-05,
+     -1.1084236388977204e-05
+    ]
+   ]
+  },
+  "ln_waist_line_2_4": {
+   "m": 0.019555635521448445,
+   "c": [
+    0.14328310541613437,
+    -0.10029820604230116,
+    1.179865198289898
+   ],
+   "I": [
+    [
+     0.0018169240777262674,
+     -1.2126647035371352e-05,
+     -0.00022065766417746083
+    ],
+    [
+     -1.2126647035371352e-05,
+     0.00180808900500087,
+     0.0001544604312996604
+    ],
+    [
+     -0.00022065766417746083,
+     0.0001544604312996604,
+     -2.4285187261531126e-05
+    ]
+   ]
+  },
+  "ln_waist_line_2_3": {
+   "m": 0.004454564046698513,
+   "c": [
+    0.10476992503534674,
+    -0.07333900596885415,
+    1.2223921154132202
+   ],
+   "I": [
+    [
+     0.00037477788502467916,
+     3.910240194745395e-06,
+     -4.918244609907819e-05
+    ],
+    [
+     3.910240194745395e-06,
+     0.000377626654861107,
+     3.442769817104985e-05
+    ],
+    [
+     -4.918244609907819e-05,
+     3.442769817104985e-05,
+     9.138138258212977e-06
+    ]
+   ]
+  },
+  "ln_waist_line_2_1": {
+   "m": 0.018746407722179496,
+   "c": [
+    0.10959295046357087,
+    -0.07671514946274892,
+    1.0010962308491087
+   ],
+   "I": [
+    [
+     0.001257661772060617,
+     -5.901464654649606e-06,
+     -0.00013713665821963586
+    ],
+    [
+     -5.901464654649606e-06,
+     0.0012533622626651093,
+     9.599576549528845e-05
+    ],
+    [
+     -0.00013713665821963586,
+     9.599576549528845e-05,
+     -1.1083714547756036e-05
+    ]
+   ]
+  },
+  "ln_waist_line_2_2": {
+   "m": 0.02542099248115685,
+   "c": [
+    0.01970452139601329,
+    -0.013793136790070373,
+    1.099108471766723
+   ],
+   "I": [
+    [
+     0.0019759220269267817,
+     -7.752480882905503e-05,
+     -9.308403082446159e-05
+    ],
+    [
+     -7.752480882905503e-05,
+     0.0019194398577062552,
+     6.51588105942508e-05
+    ],
+    [
+     -9.308403082446159e-05,
+     6.51588105942508e-05,
+     -0.00016355374530140475
+    ]
+   ]
+  },
+  "ln_waist_line_3_4": {
+   "m": 0.019541249736876484,
+   "c": [
+    -0.14339991953638964,
+    -7.05981154854298e-12,
+    1.17994423832316
+   ],
+   "I": [
+    [
+     0.0018243004067109922,
+     5.257125323373742e-14,
+     0.00022060845156727073
+    ],
+    [
+     5.257125323373742e-14,
+     0.0018068151054858941,
+     5.5461435933240524e-14
+    ],
+    [
+     0.00022060845156727073,
+     5.5461435933240524e-14,
+     -1.5959621174433628e-05
+    ]
+   ]
+  },
+  "ln_waist_line_3_3": {
+   "m": 0.007667195785890573,
+   "c": [
+    -0.09905769753926752,
+    -1.1164907449589202e-10,
+    1.1568595731277382
+   ],
+   "I": [
+    [
+     0.0006599349307498201,
+     4.2110686759891466e-11,
+     7.400879963914036e-05
+    ],
+    [
+     4.2110686759891466e-11,
+     0.0006676300700131244,
+     2.6136671207853387e-12
+    ],
+    [
+     7.400879963914036e-05,
+     2.6136671207853387e-12,
+     8.631147107111451e-06
+    ]
+   ]
+  },
+  "ln_waist_line_3_2": {
+   "m": 0.021324703107431175,
+   "c": [
+    -0.004930918859090311,
+    -2.1574593718496012e-11,
+    1.0924200450164638
+   ],
+   "I": [
+    [
+     0.0016904436508052324,
+     -3.1733323434377745e-11,
+     5.320211463147052e-05
+    ],
+    [
+     -3.1733323434377745e-11,
+     0.001548778673044253,
+     -1.8990595859213976e-12
+    ],
+    [
+     5.320211463147052e-05,
+     -1.8990595859213976e-12,
+     -0.0001403772359919821
+    ]
+   ]
+  },
+  "ln_waist_line_3_1": {
+   "m": 0.01885724711244324,
+   "c": [
+    -0.10966256783944307,
+    7.29622926370987e-13,
+    1.001387868659645
+   ],
+   "I": [
+    [
+     0.001270102975774682,
+     -1.0440256655532183e-11,
+     0.00013785047260789565
+    ],
+    [
+     -1.0440256655532183e-11,
+     0.0012615185008982392,
+     -3.3492500226339043e-13
+    ],
+    [
+     0.00013785047260789565,
+     -3.3492500226339043e-13,
+     -7.103301058809504e-06
+    ]
+   ]
+  },
+  "louvre_0": {
+   "m": 0.3372491532131857,
+   "c": [
+    -0.7766237722648751,
+    0.012933069284868192,
+    1.7329655968642892
+   ],
+   "I": [
+    [
+     0.0036507390803965922,
+     0.00010897665593986644,
+     -4.36206117376825e-06
+    ],
+    [
+     0.00010897665593986644,
+     6.529414457756566e-05,
+     3.474322329603558e-05
+    ],
+    [
+     -4.36206117376825e-06,
+     3.474322329603558e-05,
+     0.0036182609050284253
+    ]
+   ]
+  },
+  "louvre_1": {
+   "m": 0.3208841972414198,
+   "c": [
+    -0.7751765964977986,
+    0.00256080892771575,
+    1.7893718319386622
+   ],
+   "I": [
+    [
+     0.0029353226973838353,
+     9.715564181225268e-06,
+     -4.7439315548070127e-07
+    ],
+    [
+     9.715564181225268e-06,
+     5.0180617936046445e-05,
+     6.879361928524043e-06
+    ],
+    [
+     -4.7439315548070127e-07,
+     6.879361928524043e-06,
+     0.0028900865694833633
+    ]
+   ]
+  },
+  "louvre_2": {
+   "m": 0.3693716532252218,
+   "c": [
+    -0.7800162943402955,
+    -0.025163252453663867,
+    1.84427285809301
+   ],
+   "I": [
+    [
+     0.0048334571307357965,
+     -0.00032323604747390954,
+     -1.3475671992058125e-05
+    ],
+    [
+     -0.00032323604747390954,
+     0.00011534417330638647,
+     -6.759813457448555e-05
+    ],
+    [
+     -1.3475671992058125e-05,
+     -6.759813457448555e-05,
+     0.004846250779066336
+    ]
+   ]
+  },
+  "louvre_3": {
+   "m": 0.32088426889990573,
+   "c": [
+    -0.7751765991397791,
+    0.0025608472127016738,
+    1.9013718195021179
+   ],
+   "I": [
+    [
+     0.0029353248054047043,
+     9.715709525946769e-06,
+     -4.743969240772472e-07
+    ],
+    [
+     9.715709525946769e-06,
+     5.0180635697394393e-05,
+     6.879416515788439e-06
+    ],
+    [
+     -4.743969240772472e-07,
+     6.879416515788439e-06,
+     0.0028900886922208213
+    ]
+   ]
+  },
+  "louvre_4": {
+   "m": 0.33724922487167175,
+   "c": [
+    -0.7766237744711525,
+    0.012933103508174074,
+    1.9569655731181077
+   ],
+   "I": [
+    [
+     0.0036507409410517777,
+     0.00010897677578911979,
+     -4.362064165985835e-06
+    ],
+    [
+     0.00010897677578911979,
+     6.529415981115783e-05,
+     3.474326988868286e-05
+    ],
+    [
+     -4.362064165985835e-06,
+     3.474326988868286e-05,
+     0.00361826277832597
+    ]
+   ]
+  },
+  "msl.L.0": {
+   "m": 2.534245080472736,
+   "c": [
+    -1.4453855398564626,
+    0.3700000047683691,
+    1.8150000572204386
+   ],
+   "I": [
+    [
+     0.000425313773858349,
+     7.327471962526033e-15,
+     4.1744385725905886e-14
+    ],
+    [
+     7.327471962526033e-15,
+     0.2143885686461644,
+     -2.9976021664879227e-12
+    ],
+    [
+     4.1744385725905886e-14,
+     -2.9976021664879227e-12,
+     0.21438856820637753
+    ]
+   ]
+  },
+  "msl.L.1": {
+   "m": 2.534245080472531,
+   "c": [
+    -1.445385539856507,
+    0.44999998807907543,
+    1.8150000572204668
+   ],
+   "I": [
+    [
+     0.00042531377391519243,
+     -1.5765166949677223e-14,
+     -3.2862601528904634e-14
+    ],
+    [
+     -1.5765166949677223e-14,
+     0.21438856864607203,
+     -2.9873881146613712e-12
+    ],
+    [
+     -3.2862601528904634e-14,
+     -2.9873881146613712e-12,
+     0.21438856820622387
+    ]
+   ]
+  },
+  "msl.L.10": {
+   "m": 2.5342327847734847,
+   "c": [
+    -1.44538547726032,
+    0.4499999880790837,
+    2.144999980926567
+   ],
+   "I": [
+    [
+     0.0004253096210611318,
+     -2.90878432451791e-14,
+     -1.305622276959184e-13
+    ],
+    [
+     -2.90878432451791e-14,
+     0.21438757234219352,
+     6.177280909014371e-12
+    ],
+    [
+     -1.305622276959184e-13,
+     6.177280909014371e-12,
+     0.21438757454579083
+    ]
+   ]
+  },
+  "msl.L.11": {
+   "m": 2.5342311072269514,
+   "c": [
+    -1.4453854777520283,
+    0.5299999713897784,
+    2.1449999809265172
+   ],
+   "I": [
+    [
+     0.00042530905927051776,
+     -5.995204332975845e-15,
+     -1.3322676295501878e-14
+    ],
+    [
+     -5.995204332975845e-15,
+     0.21438742968263114,
+     5.837552663479073e-12
+    ],
+    [
+     -1.3322676295501878e-14,
+     5.837552663479073e-12,
+     0.21438743146616712
+    ]
+   ]
+  },
+  "msl.L.12": {
+   "m": 2.534232784774342,
+   "c": [
+    -1.4453854772601935,
+    0.37000000476834827,
+    2.2449998855589453
+   ],
+   "I": [
+    [
+     0.0004253096215496299,
+     2.864375403532904e-14,
+     2.0605739337042905e-13
+    ],
+    [
+     2.864375403532904e-14,
+     0.21438757234297157,
+     6.09956529729061e-12
+    ],
+    [
+     2.0605739337042905e-13,
+     6.09956529729061e-12,
+     0.21438757454611057
+    ]
+   ]
+  },
+  "msl.L.13": {
+   "m": 2.534232784774068,
+   "c": [
+    -1.4453854772602437,
+    0.44999998807905905,
+    2.244999885559017
+   ],
+   "I": [
+    [
+     0.00042530962129738725,
+     3.9968028886505635e-15,
+     1.0658141036401503e-14
+    ],
+    [
+     3.9968028886505635e-15,
+     0.21438757234256656,
+     6.155076448521868e-12
+    ],
+    [
+     1.0658141036401503e-14,
+     6.155076448521868e-12,
+     0.2143875745459427
+    ]
+   ]
+  },
+  "msl.L.14": {
+   "m": 2.5342311072264847,
+   "c": [
+    -1.4453854777520503,
+    0.5299999713897956,
+    2.2449998855591886
+   ],
+   "I": [
+    [
+     0.00042530905893300996,
+     -1.176836406102666e-14,
+     -8.526512829121202e-14
+    ],
+    [
+     -1.176836406102666e-14,
+     0.21438742968220126,
+     5.857092588712476e-12
+    ],
+    [
+     -8.526512829121202e-14,
+     5.857092588712476e-12,
+     0.21438743146606143
+    ]
+   ]
+  },
+  "msl.L.15": {
+   "m": 2.534232784774099,
+   "c": [
+    -1.4453854772602268,
+    0.37000000476835726,
+    2.3450000286101305
+   ],
+   "I": [
+    [
+     0.00042530962163489505,
+     2.19824158875781e-14,
+     1.5276668818842154e-13
+    ],
+    [
+     2.19824158875781e-14,
+     0.21438757234299644,
+     6.10000938650046e-12
+    ],
+    [
+     1.5276668818842154e-13,
+     6.10000938650046e-12,
+     0.21438757454604662
+    ]
+   ]
+  },
+  "msl.L.16": {
+   "m": 2.5342327847747215,
+   "c": [
+    -1.4453854772601429,
+    0.4499999880790282,
+    2.3450000286099955
+   ],
+   "I": [
+    [
+     0.00042530962180364895,
+     5.3512749786932545e-14,
+     3.232969447708456e-13
+    ],
+    [
+     5.3512749786932545e-14,
+     0.2143875723433304,
+     6.0538241086760536e-12
+    ],
+    [
+     3.232969447708456e-13,
+     6.0538241086760536e-12,
+     0.21438757454622692
+    ]
+   ]
+  },
+  "msl.L.17": {
+   "m": 2.534231107227288,
+   "c": [
+    -1.4453854777519655,
+    0.5299999713897557,
+    2.3450000286101598
+   ],
+   "I": [
+    [
+     0.0004253090593930864,
+     1.4210854715202004e-14,
+     4.085620730620576e-14
+    ],
+    [
+     1.4210854715202004e-14,
+     0.21438742968279811,
+     5.7767124417296145e-12
+    ],
+    [
+     4.085620730620576e-14,
+     5.7767124417296145e-12,
+     0.21438743146625772
+    ]
+   ]
+  },
+  "msl.L.2": {
+   "m": 2.5342434029795076,
+   "c": [
+    -1.4453855404376728,
+    0.5299999713897716,
+    1.8150000572204312
+   ],
+   "I": [
+    [
+     0.00042531321197358807,
+     -3.1086244689504383e-15,
+     6.483702463810914e-14
+    ],
+    [
+     -3.1086244689504383e-15,
+     0.21438842601603447,
+     -3.355982158836923e-12
+    ],
+    [
+     6.483702463810914e-14,
+     -3.355982158836923e-12,
+     0.21438842515623868
+    ]
+   ]
+  },
+  "msl.L.3": {
+   "m": 2.5342450804727585,
+   "c": [
+    -1.4453855398564597,
+    0.37000000476836636,
+    1.914999961852997
+   ],
+   "I": [
+    [
+     0.0004253137739045343,
+     1.2878587085651816e-14,
+     5.3290705182007514e-14
+    ],
+    [
+     1.2878587085651816e-14,
+     0.21438856864619105,
+     -3.0035973708208985e-12
+    ],
+    [
+     5.3290705182007514e-14,
+     -3.0035973708208985e-12,
+     0.21438856820636065
+    ]
+   ]
+  },
+  "msl.L.4": {
+   "m": 2.534245080472446,
+   "c": [
+    -1.4453855398565116,
+    0.4499999880790764,
+    1.9149999618530575
+   ],
+   "I": [
+    [
+     0.0004253137737926238,
+     -5.773159728050814e-15,
+     -5.1514348342607263e-14
+    ],
+    [
+     -5.773159728050814e-15,
+     0.21438856864593525,
+     -2.9944935420189722e-12
+    ],
+    [
+     -5.1514348342607263e-14,
+     -2.9944935420189722e-12,
+     0.21438856820620789
+    ]
+   ]
+  },
+  "msl.L.5": {
+   "m": 2.5342434029795995,
+   "c": [
+    -1.4453855404376759,
+    0.529999971389765,
+    1.9149999618529874
+   ],
+   "I": [
+    [
+     0.00042531321197891714,
+     -7.327471962526033e-15,
+     4.884981308350689e-14
+    ],
+    [
+     -7.327471962526033e-15,
+     0.2143884260160629,
+     -3.3653080322437745e-12
+    ],
+    [
+     4.884981308350689e-14,
+     -3.3653080322437745e-12,
+     0.21438842515627599
+    ]
+   ]
+  },
+  "msl.L.6": {
+   "m": 2.5342391120191308,
+   "c": [
+    -1.4453854742375947,
+    0.3700000047409326,
+    2.0150000642581576
+   ],
+   "I": [
+    [
+     0.0004253117408179463,
+     -2.0406121237215302e-11,
+     -1.496474055784347e-10
+    ],
+    [
+     -2.0406121237215302e-11,
+     0.21438811233827515,
+     5.193179219986632e-12
+    ],
+    [
+     -1.496474055784347e-10,
+     5.193179219986632e-12,
+     0.2143881132246772
+    ]
+   ]
+  },
+  "msl.L.7": {
+   "m": 2.5342391120182217,
+   "c": [
+    -1.4453854742376864,
+    0.4499999880516707,
+    2.0150000642583317
+   ],
+   "I": [
+    [
+     0.0004253117404893203,
+     -2.0445201087682108e-11,
+     -1.4983392304657173e-10
+    ],
+    [
+     -2.0445201087682108e-11,
+     0.21438811233771027,
+     5.2589044230444415e-12
+    ],
+    [
+     -1.4983392304657173e-10,
+     5.2589044230444415e-12,
+     0.21438811322441698
+    ]
+   ]
+  },
+  "msl.L.8": {
+   "m": 2.5342374352917774,
+   "c": [
+    -1.445385474931153,
+    0.5299999713624927,
+    2.0150000642580284
+   ],
+   "I": [
+    [
+     0.00042531117935773466,
+     -1.9738433110205733e-11,
+     -1.503659419199721e-10
+    ],
+    [
+     -1.9738433110205733e-11,
+     0.2143879698938438,
+     4.7841730577147246e-12
+    ],
+    [
+     -1.503659419199721e-10,
+     4.7841730577147246e-12,
+     0.21438797036001755
+    ]
+   ]
+  },
+  "msl.L.9": {
+   "m": 2.534232784774428,
+   "c": [
+    -1.4453854772602244,
+    0.37000000476835004,
+    2.1449999809263685
+   ],
+   "I": [
+    [
+     0.0004253096214767993,
+     1.2878587085651816e-14,
+     1.2256862191861728e-13
+    ],
+    [
+     1.2878587085651816e-14,
+     0.21438757234280104,
+     6.114664330425512e-12
+    ],
+    [
+     1.2256862191861728e-13,
+     6.114664330425512e-12,
+     0.21438757454600665
+    ]
+   ]
+  },
+  "msl.R.0": {
+   "m": 2.534245080472692,
+   "c": [
+    -1.4453855398564677,
+    -0.370000004768368,
+    1.815000057220441
+   ],
+   "I": [
+    [
+     0.0004253137739045343,
+     -1.709743457922741e-14,
+     5.950795411990839e-14
+    ],
+    [
+     -1.709743457922741e-14,
+     0.21438856864625144,
+     -2.9944935420189722e-12
+    ],
+    [
+     5.950795411990839e-14,
+     -2.9944935420189722e-12,
+     0.21438856820642282
+    ]
+   ]
+  },
+  "msl.R.1": {
+   "m": 2.5342450804724015,
+   "c": [
+    -1.4453855398565492,
+    -0.44999998807907726,
+    1.8150000572204954
+   ],
+   "I": [
+    [
+     0.00042531377374643853,
+     2.4424906541753444e-14,
+     -8.704148513061227e-14
+    ],
+    [
+     2.4424906541753444e-14,
+     0.21438856864584288,
+     -3.0171420917213254e-12
+    ],
+    [
+     -8.704148513061227e-14,
+     -3.0171420917213254e-12,
+     0.21438856820616436
+    ]
+   ]
+  },
+  "msl.R.10": {
+   "m": 2.534232784773364,
+   "c": [
+    -1.4453854772602728,
+    -0.44999998807908814,
+    2.144999980926584
+   ],
+   "I": [
+    [
+     0.000425309621101988,
+     9.992007221626409e-15,
+     -6.039613253960852e-14
+    ],
+    [
+     9.992007221626409e-15,
+     0.21438757234222905,
+     6.148859199583967e-12
+    ],
+    [
+     -6.039613253960852e-14,
+     6.148859199583967e-12,
+     0.21438757454578727
+    ]
+   ]
+  },
+  "msl.R.11": {
+   "m": 2.5342311072270327,
+   "c": [
+    -1.4453854777520088,
+    -0.5299999713897705,
+    2.144999980926517
+   ],
+   "I": [
+    [
+     0.0004253090591692654,
+     3.774758283725532e-15,
+     -3.375077994860476e-14
+    ],
+    [
+     3.774758283725532e-15,
+     0.21438742968251745,
+     5.7984728130122676e-12
+    ],
+    [
+     -3.375077994860476e-14,
+     5.7984728130122676e-12,
+     0.21438743146617512
+    ]
+   ]
+  },
+  "msl.R.12": {
+   "m": 2.534232784774239,
+   "c": [
+    -1.4453854772602082,
+    -0.3700000047683548,
+    2.244999885558953
+   ],
+   "I": [
+    [
+     0.00042530962164732955,
+     -1.9761969838327786e-14,
+     1.971756091734278e-13
+    ],
+    [
+     -1.9761969838327786e-14,
+     0.21438757234303552,
+     6.1954885666182236e-12
+    ],
+    [
+     1.971756091734278e-13,
+     6.1954885666182236e-12,
+     0.21438757454606794
+    ]
+   ]
+  },
+  "msl.R.13": {
+   "m": 2.5342327847743435,
+   "c": [
+    -1.4453854772601786,
+    -0.4499999880790456,
+    2.2449998855589475
+   ],
+   "I": [
+    [
+     0.00042530962150699736,
+     -3.863576125695545e-14,
+     2.0250467969162855e-13
+    ],
+    [
+     -3.863576125695545e-14,
+     0.21438757234291828,
+     6.203482172395525e-12
+    ],
+    [
+     2.0250467969162855e-13,
+     6.203482172395525e-12,
+     0.2143875745461008
+    ]
+   ]
+  },
+  "msl.R.14": {
+   "m": 2.534231107226946,
+   "c": [
+    -1.445385477752034,
+    -0.5299999713897724,
+    2.24499988555909
+   ],
+   "I": [
+    [
+     0.0004253090592065689,
+     1.5543122344752192e-15,
+     -1.9539925233402755e-14
+    ],
+    [
+     1.5543122344752192e-15,
+     0.21438742968251745,
+     5.784706047506916e-12
+    ],
+    [
+     -1.9539925233402755e-14,
+     5.784706047506916e-12,
+     0.21438743146613426
+    ]
+   ]
+  },
+  "msl.R.15": {
+   "m": 2.5342327847743045,
+   "c": [
+    -1.445385477260192,
+    -0.37000000476835343,
+    2.3450000286100927
+   ],
+   "I": [
+    [
+     0.00042530962154430085,
+     -1.687538997430238e-14,
+     1.687538997430238e-13
+    ],
+    [
+     -1.687538997430238e-14,
+     0.21438757234291472,
+     6.189715406890173e-12
+    ],
+    [
+     1.687538997430238e-13,
+     6.189715406890173e-12,
+     0.21438757454605284
+    ]
+   ]
+  },
+  "msl.R.16": {
+   "m": 2.534232784774382,
+   "c": [
+    -1.4453854772601225,
+    -0.4499999880790443,
+    2.345000028610077
+   ],
+   "I": [
+    [
+     0.00042530962154074814,
+     -5.81756864903582e-14,
+     3.019806626980426e-13
+    ],
+    [
+     -5.81756864903582e-14,
+     0.2143875723430675,
+     6.205702618444775e-12
+    ],
+    [
+     3.019806626980426e-13,
+     6.205702618444775e-12,
+     0.21438757454622426
+    ]
+   ]
+  },
+  "msl.R.17": {
+   "m": 2.534231107226934,
+   "c": [
+    -1.4453854777519497,
+    -0.5299999713897756,
+    2.345000028610239
+   ],
+   "I": [
+    [
+     0.000425309059261636,
+     -1.4876988529977098e-14,
+     7.815970093361102e-14
+    ],
+    [
+     -1.4876988529977098e-14,
+     0.21438742968273772,
+     5.799805080641818e-12
+    ],
+    [
+     7.815970093361102e-14,
+     5.799805080641818e-12,
+     0.2143874314662888
+    ]
+   ]
+  },
+  "msl.R.2": {
+   "m": 2.5342434029793557,
+   "c": [
+    -1.445385540437677,
+    -0.5299999713897697,
+    1.815000057220469
+   ],
+   "I": [
+    [
+     0.00042531321187055937,
+     -4.440892098500626e-16,
+     -3.019806626980426e-14
+    ],
+    [
+     -4.440892098500626e-16,
+     0.21438842601591013,
+     -3.348876731479322e-12
+    ],
+    [
+     -3.019806626980426e-14,
+     -3.348876731479322e-12,
+     0.2143884251562298
+    ]
+   ]
+  },
+  "msl.R.3": {
+   "m": 2.534245080472728,
+   "c": [
+    -1.4453855398564677,
+    -0.3700000047683655,
+    1.9149999618530085
+   ],
+   "I": [
+    [
+     0.0004253137738388091,
+     -7.105427357601002e-15,
+     6.217248937900877e-15
+    ],
+    [
+     -7.105427357601002e-15,
+     0.2143885686461271,
+     -2.9904967391303217e-12
+    ],
+    [
+     6.217248937900877e-15,
+     -2.9904967391303217e-12,
+     0.2143885682063651
+    ]
+   ]
+  },
+  "msl.R.4": {
+   "m": 2.534245080472504,
+   "c": [
+    -1.4453855398565425,
+    -0.44999998807907304,
+    1.914999961853039
+   ],
+   "I": [
+    [
+     0.0004253137738672308,
+     2.220446049250313e-14,
+     -4.529709940470639e-14
+    ],
+    [
+     2.220446049250313e-14,
+     0.21438856864595834,
+     -2.9958258096485224e-12
+    ],
+    [
+     -4.529709940470639e-14,
+     -2.9958258096485224e-12,
+     0.21438856820615815
+    ]
+   ]
+  },
+  "msl.R.5": {
+   "m": 2.534243402979088,
+   "c": [
+    -1.445385540437663,
+    -0.5299999713897869,
+    1.9149999618530917
+   ],
+   "I": [
+    [
+     0.000425313211689371,
+     2.2648549702353193e-14,
+     -6.128431095930864e-14
+    ],
+    [
+     2.2648549702353193e-14,
+     0.2143884260157467,
+     -3.4026115258711798e-12
+    ],
+    [
+     -6.128431095930864e-14,
+     -3.4026115258711798e-12,
+     0.2143884251562076
+    ]
+   ]
+  },
+  "msl.R.6": {
+   "m": 2.534239112019617,
+   "c": [
+    -1.4453854742375118,
+    -0.3700000047957702,
+    2.0150000642580363
+   ],
+   "I": [
+    [
+     0.0004253117412229557,
+     -2.0450752202805234e-11,
+     -1.4941203829721417e-10
+    ],
+    [
+     -2.0450752202805234e-11,
+     0.2143881123388809,
+     5.282441151166495e-12
+    ],
+    [
+     -1.4941203829721417e-10,
+     5.282441151166495e-12,
+     0.2143881132248877
+    ]
+   ]
+  },
+  "msl.R.7": {
+   "m": 2.534239112018938,
+   "c": [
+    -1.4453854742375722,
+    -0.44999998810649094,
+    2.0150000642581722
+   ],
+   "I": [
+    [
+     0.00042531174091919866,
+     -2.0426549340868405e-11,
+     -1.4952838967019488e-10
+    ],
+    [
+     -2.0426549340868405e-11,
+     0.21438811233839417,
+     5.232259070453438e-12
+    ],
+    [
+     -1.4952838967019488e-10,
+     5.232259070453438e-12,
+     0.21438811322468787
+    ]
+   ]
+  },
+  "msl.R.8": {
+   "m": 2.534237435291586,
+   "c": [
+    -1.445385474931181,
+    -0.5299999714169529,
+    2.0150000642580634
+   ],
+   "I": [
+    [
+     0.0004253111792991149,
+     -1.9835022513348122e-11,
+     -1.503845936667858e-10
+    ],
+    [
+     -1.9835022513348122e-11,
+     0.21438796989376918,
+     4.9631410092843e-12
+    ],
+    [
+     -1.503845936667858e-10,
+     4.9631410092843e-12,
+     0.2143879703600149
+    ]
+   ]
+  },
+  "msl.R.9": {
+   "m": 2.534232784774041,
+   "c": [
+    -1.4453854772601997,
+    -0.37000000476836276,
+    2.1449999809264395
+   ],
+   "I": [
+    [
+     0.00042530962150344465,
+     -1.9317880628477724e-14,
+     1.7852386235972517e-13
+    ],
+    [
+     -1.9317880628477724e-14,
+     0.21438757234286498,
+     6.1874949608409224e-12
+    ],
+    [
+     1.7852386235972517e-13,
+     6.1874949608409224e-12,
+     0.2143875745460413
+    ]
+   ]
+  },
+  "pad.FL": {
+   "m": 1.0445311240109243,
+   "c": [
+    0.9865317155954998,
+    1.4707115109362607,
+    0.0313235524118203
+   ],
+   "I": [
+    [
+     0.0013590306377131434,
+     -0.00024278270378430555,
+     9.998445128102385e-05
+    ],
+    [
+     -0.00024278270378430555,
+     0.0009515931060386507,
+     0.00021441735076579982
+    ],
+    [
+     9.998445128102385e-05,
+     0.00021441735076579982,
+     0.0014901440428038981
+    ]
+   ]
+  },
+  "pad.FR": {
+   "m": 1.0445309518863837,
+   "c": [
+    0.9865317187147103,
+    -1.4707115148822174,
+    0.0313235451584087
+   ],
+   "I": [
+    [
+     0.0013590301280332895,
+     0.00024278260869148305,
+     9.998432018596543e-05
+    ],
+    [
+     0.00024278260869148305,
+     0.0009515926875107716,
+     -0.00021441711339251907
+    ],
+    [
+     9.998432018596543e-05,
+     -0.00021441711339251907,
+     0.0014901438351482277
+    ]
+   ]
+  },
+  "pad.RL": {
+   "m": 1.0445309594909562,
+   "c": [
+    -0.986531718336045,
+    1.4707115150715055,
+    0.03132354515840967
+   ],
+   "I": [
+    [
+     0.0013590302095467521,
+     0.00024278255795429082,
+     -9.998429271102643e-05
+    ],
+    [
+     0.00024278255795429082,
+     0.0009515926336960412,
+     0.0002144171290550806
+    ],
+    [
+     -9.998429271102643e-05,
+     0.0002144171290550806,
+     0.0014901438568730718
+    ]
+   ]
+  },
+  "pad.RR": {
+   "m": 1.0445311316153516,
+   "c": [
+    -0.986531715216868,
+    -1.4707115111256042,
+    0.03132355241182041
+   ],
+   "I": [
+    [
+     0.0013590307191844175,
+     -0.00024278265302712931,
+     -9.998442380610567e-05
+    ],
+    [
+     -0.00024278265302712931,
+     0.0009515930522119298,
+     -0.00021441736642850706
+    ],
+    [
+     -9.998442380610567e-05,
+     -0.00021441736642850706,
+     0.0014901440644745634
+    ]
+   ]
+  },
+  "head_pan": {
+   "m": 1.2565496657993205,
+   "c": [
+    0.5123195959043165,
+    -0.014706066855207442,
+    1.7517121709196675
+   ],
+   "I": [
+    [
+     0.025503770148212812,
+     -0.0021271899118431607,
+     0.00248084492046452
+    ],
+    [
+     -0.0021271899118431607,
+     0.01649981044765525,
+     -0.005975929302184962
+    ],
+    [
+     0.00248084492046452,
+     -0.005975929302184962,
+     0.003023425468195007
+    ]
+   ]
+  },
+  "latch.L": {
+   "m": 0.556863086230406,
+   "c": [
+    -1.2102123975621923,
+    0.6248257291417193,
+    2.419269108980436
+   ],
+   "I": [
+    [
+     0.005944952662865877,
+     -0.00032475929354419675,
+     -0.001309191264966092
+    ],
+    [
+     -0.00032475929354419675,
+     0.003071804854712923,
+     -0.0012640731731254906
+    ],
+    [
+     -0.001309191264966092,
+     -0.0012640731731254906,
+     -0.0017332605311932703
+    ]
+   ]
+  },
+  "latch.R": {
+   "m": 0.5568630844233812,
+   "c": [
+    -1.2102598993563527,
+    -0.624825729630177,
+    2.4192691108912276
+   ],
+   "I": [
+    [
+     0.005944951564513801,
+     0.00032468588833528544,
+     -0.0013090883493342975
+    ],
+    [
+     0.00032468588833528544,
+     0.0030712620373991584,
+     0.0012640729084490987
+    ],
+    [
+     -0.0013090883493342975,
+     0.0012640729084490987,
+     -0.0017338023861592777
+    ]
+   ]
+  },
+  "lid.L": {
+   "m": 26.85107179810404,
+   "c": [
+    -1.4251683884599522,
+    0.42206153112129213,
+    2.4234646055936926
+   ],
+   "I": [
+    [
+     0.2565045476641785,
+     0.00044286691604611406,
+     5.668335580821804e-05
+    ],
+    [
+     0.00044286691604611406,
+     3.470303751163982,
+     0.0007538576730716784
+    ],
+    [
+     5.668335580821804e-05,
+     0.0007538576730716784,
+     3.723294145405255
+    ]
+   ]
+  },
+  "lid.R": {
+   "m": 26.85107179810398,
+   "c": [
+    -1.425168388459955,
+    -0.42206153112129247,
+    2.4234646055936833
+   ],
+   "I": [
+    [
+     0.25650454766551434,
+     -0.0004428669160532195,
+     5.668333770358913e-05
+    ],
+    [
+     -0.0004428669160532195,
+     3.4703037511653747,
+     -0.0007538576729189117
+    ],
+    [
+     5.668333770358913e-05,
+     -0.0007538576729189117,
+     3.7232941454052266
+    ]
+   ]
+  },
+  "radar": {
+   "m": 3.0536607669814737,
+   "c": [
+    -0.98572819736437,
+    -1.39176623754799e-15,
+    2.369999885559088
+   ],
+   "I": [
+    [
+     0.03661332138106488,
+     8.110407644029456e-16,
+     -1.1546319456101628e-14
+    ],
+    [
+     8.110407644029456e-16,
+     0.00293287171906087,
+     2.9600129549124404e-15
+    ],
+    [
+     -1.1546319456101628e-14,
+     2.9600129549124404e-15,
+     0.036183249670886486
+    ]
+   ]
+  },
+  "stubs.L": {
+   "m": 2.3080181282461645,
+   "c": [
+    2.4955627728627486e-10,
+    0.3808967330903897,
+    2.262943550370317
+   ],
+   "I": [
+    [
+     0.009784015540311941,
+     -5.1699581992227496e-05,
+     -6.319898295609779e-11
+    ],
+    [
+     -5.1699581992227496e-05,
+     0.008022072463999663,
+     -0.0005196245103018526
+    ],
+    [
+     -6.319898295609779e-11,
+     -0.0005196245103018526,
+     0.005834136286284819
+    ]
+   ]
+  },
+  "stubs.R": {
+   "m": 2.3080177875534376,
+   "c": [
+    -2.83576049224318e-10,
+    -0.3808967307945874,
+    2.262943530810854
+   ],
+   "I": [
+    [
+     0.009784011233772816,
+     -5.16995735002269e-05,
+     7.0777224082222e-11
+    ],
+    [
+     -5.16995735002269e-05,
+     0.008022067866788163,
+     0.0005196243392715516
+    ],
+    [
+     7.0777224082222e-11,
+     0.0005196243392715516,
+     0.005834136524065503
+    ]
+   ]
+  },
+  "wh_aerial_mid_1_1": {
+   "m": 0.511195891500913,
+   "c": [
+    0.09898778558471008,
+    -0.04572135407453891,
+    2.2823240363964756
+   ],
+   "I": [
+    [
+     0.0015707287662598546,
+     -0.00040014156319867554,
+     0.0005265476941246627
+    ],
+    [
+     -0.00040014156319867554,
+     0.0013215888925355301,
+     0.000715395407762498
+    ],
+    [
+     0.0005265476941246627,
+     0.000715395407762498,
+     0.0009238509443510153
+    ]
+   ]
+  },
+  "wh_aerial_mid_1_2": {
+   "m": 0.43467164611076586,
+   "c": [
+    0.016496708360600812,
+    -0.1577980958940352,
+    2.42980621648475
+   ],
+   "I": [
+    [
+     0.0013288846853538594,
+     -0.00034136618286205293,
+     0.00044920496361946713
+    ],
+    [
+     -0.00034136618286205293,
+     0.00111634008756889,
+     0.0006103135041208574
+    ],
+    [
+     0.00044920496361946713,
+     0.0006103135041208574,
+     0.0007770244611615962
+    ]
+   ]
+  },
+  "wh_aerial_mid_1_3": {
+   "m": 0.3643520468204135,
+   "c": [
+    -0.06597736725809626,
+    -0.2698517291243715,
+    2.577258000154495
+   ],
+   "I": [
+    [
+     0.0011086186838551448,
+     -0.00028697649873231975,
+     0.00037763338631586346
+    ],
+    [
+     -0.00028697649873231975,
+     0.0009299386988326219,
+     0.0005130725928105262
+    ],
+    [
+     0.00037763338631586346,
+     0.0005130725928105262,
+     0.0006446860425145286
+    ]
+   ]
+  },
+  "wh_aerial_mid_1_4": {
+   "m": 0.4236111764051552,
+   "c": [
+    -0.15956724765659072,
+    -0.3970079143513515,
+    2.7445832263587535
+   ],
+   "I": [
+    [
+     0.0015837147527344442,
+     -0.0004121383225393384,
+     0.000542334271290329
+    ],
+    [
+     -0.0004121383225393384,
+     0.0013271053454206871,
+     0.0007368438832933699
+    ],
+    [
+     0.000542334271290329,
+     0.0007368438832933699,
+     0.000917442701207416
+    ]
+   ]
+  },
+  "wh_aerial_mid_2_1": {
+   "m": 0.5111958915009047,
+   "c": [
+    0.09898778558471101,
+    0.15327865246707148,
+    2.2823240363964854
+   ],
+   "I": [
+    [
+     0.0015707287662509728,
+     -0.0004001415631986567,
+     0.0005265476941253011
+    ],
+    [
+     -0.0004001415631986567,
+     0.0013215888925266484,
+     0.0007153954077621927
+    ],
+    [
+     0.0005265476941253011,
+     0.0007153954077621927,
+     0.0009238509443512226
+    ]
+   ]
+  },
+  "wh_aerial_mid_2_2": {
+   "m": 0.4346716461107585,
+   "c": [
+    0.016496708360600396,
+    0.04120191251021882,
+    2.429806216484761
+   ],
+   "I": [
+    [
+     0.0013288846853503067,
+     -0.00034136618286203987,
+     0.0004492049636194012
+    ],
+    [
+     -0.00034136618286203987,
+     0.0011163400875657814,
+     0.000610313504120788
+    ],
+    [
+     0.0004492049636194012,
+     0.000610313504120788,
+     0.0007770244611619566
+    ]
+   ]
+  },
+  "wh_aerial_mid_2_3": {
+   "m": 0.3643520468204191,
+   "c": [
+    -0.06597736725809729,
+    -0.07085172817069957,
+    2.5772580001544836
+   ],
+   "I": [
+    [
+     0.001108618683871132,
+     -0.00028697649873226294,
+     0.00037763338631557203
+    ],
+    [
+     -0.00028697649873226294,
+     0.0009299386988486091,
+     0.0005130725928094021
+    ],
+    [
+     0.00037763338631557203,
+     0.0005130725928094021,
+     0.0006446860425144041
+    ]
+   ]
+  },
+  "wh_aerial_mid_2_4": {
+   "m": 0.42361117640509344,
+   "c": [
+    -0.15956724765659683,
+    -0.19800789849652717,
+    2.744583226358851
+   ],
+   "I": [
+    [
+     0.001583714752688259,
+     -0.0004121383225390886,
+     0.0005423342712875534
+    ],
+    [
+     -0.0004121383225390886,
+     0.0013271053453758341,
+     0.0007368438832881796
+    ],
+    [
+     0.0005423342712875534,
+     0.0007368438832881796,
+     0.0009174427012069129
+    ]
+   ]
+  },
+  "wh_aerial_out_L_1": {
+   "m": 0.7334022376761866,
+   "c": [
+    -0.4140000079625719,
+    0.8235295859696456,
+    2.5249346504252825
+   ],
+   "I": [
+    [
+     0.0036680750309070476,
+     6.736916580152297e-11,
+     7.630429621485746e-11
+    ],
+    [
+     6.736916580152297e-11,
+     0.002126957145299535,
+     -0.0017453119040831133
+    ],
+    [
+     7.630429621485746e-11,
+     -0.0017453119040831133,
+     0.0016915139447853944
+    ]
+   ]
+  },
+  "wh_aerial_out_L_2": {
+   "m": 0.6401945072900546,
+   "c": [
+    -0.4140000079571522,
+    0.9813343833546854,
+    2.7036481744578515
+   ],
+   "I": [
+    [
+     0.0031930449080279644,
+     5.896128030258296e-11,
+     6.678912978230755e-11
+    ],
+    [
+     5.896128030258296e-11,
+     0.0018443677947379555,
+     -0.0015273732415614916
+    ],
+    [
+     6.678912978230755e-11,
+     -0.0015273732415614916,
+     0.001463298777086064
+    ]
+   ]
+  },
+  "wh_aerial_out_L_3": {
+   "m": 0.5533212545871625,
+   "c": [
+    -0.4140000079510077,
+    1.1391204977135456,
+    2.882340540013357
+   ],
+   "I": [
+    [
+     0.002752482319204219,
+     5.1060711214745425e-11,
+     5.781097822676884e-11
+    ],
+    [
+     5.1060711214745425e-11,
+     0.001584124322339342,
+     -0.0013231623219982502
+    ],
+    [
+     5.781097822676884e-11,
+     -0.0013231623219982502,
+     0.0012540045113288434
+    ]
+   ]
+  },
+  "wh_aerial_out_L_4": {
+   "m": 0.47278252951324834,
+   "c": [
+    -0.4140000079437104,
+    1.2968834103988103,
+    3.0610065622326514
+   ],
+   "I": [
+    [
+     0.0023459266023460046,
+     4.372974204969182e-11,
+     4.953004673069472e-11
+    ],
+    [
+     4.372974204969182e-11,
+     0.0013455640084742981,
+     -0.0011329079752424587
+    ],
+    [
+     4.953004673069472e-11,
+     -0.0011329079752424587,
+     0.001062911335644512
+    ]
+   ]
+  },
+  "wh_aerial_out_L_5": {
+   "m": 0.5402067279901677,
+   "c": [
+    -0.4140000087840775,
+    1.4740355340216622,
+    3.261630949239709
+   ],
+   "I": [
+    [
+     0.00331848941647106,
+     6.20656304128886e-11,
+     7.027245452206898e-11
+    ],
+    [
+     6.20656304128886e-11,
+     0.0018982945563497111,
+     -0.0016083668993549516
+    ],
+    [
+     7.027245452206898e-11,
+     -0.0016083668993549516,
+     0.0014970181837987706
+    ]
+   ]
+  },
+  "wh_aerial_out_R_1": {
+   "m": 0.7334022376761765,
+   "c": [
+    -0.4140000079625739,
+    -0.8235295859696502,
+    2.5249346504252914
+   ],
+   "I": [
+    [
+     0.0036680750308875076,
+     -6.73692213126742e-11,
+     7.630251985801806e-11
+    ],
+    [
+     -6.73692213126742e-11,
+     0.002126957145279995,
+     0.001745311904076674
+    ],
+    [
+     7.630251985801806e-11,
+     0.001745311904076674,
+     0.0016915139447848393
+    ]
+   ]
+  },
+  "wh_aerial_out_R_2": {
+   "m": 0.6401945072894533,
+   "c": [
+    -0.4140000079572521,
+    -0.9813343833549198,
+    2.7036481744584924
+   ],
+   "I": [
+    [
+     0.0031930449075359135,
+     -5.893480148344565e-11,
+     6.671807550873154e-11
+    ],
+    [
+     -5.893480148344565e-11,
+     0.0018443677942947545,
+     0.001527373241399399
+    ],
+    [
+     6.671807550873154e-11,
+     0.001527373241399399,
+     0.0014632987770124561
+    ]
+   ]
+  },
+  "wh_aerial_out_R_3": {
+   "m": 0.5533212545876458,
+   "c": [
+    -0.4140000079509109,
+    -1.1391204977132703,
+    2.882340540012697
+   ],
+   "I": [
+    [
+     0.0027524823197051518,
+     -5.1085025098984715e-11,
+     5.787104129240106e-11
+    ],
+    [
+     -5.1085025098984715e-11,
+     0.0015841243227807666,
+     0.001323162322165894
+    ],
+    [
+     5.787104129240106e-11,
+     0.001323162322165894,
+     0.0012540045114071141
+    ]
+   ]
+  },
+  "wh_aerial_out_R_4": {
+   "m": 0.47278252951276273,
+   "c": [
+    -0.41400000794382663,
+    -1.2968834103991251,
+    3.0610065622334273
+   ],
+   "I": [
+    [
+     0.002345926601810433,
+     -4.370326323055451e-11,
+     4.94673191298034e-11
+    ],
+    [
+     -4.370326323055451e-11,
+     0.0013455640080115572,
+     0.001132907975049502
+    ],
+    [
+     4.94673191298034e-11,
+     0.001132907975049502,
+     0.0010629113355523634
+    ]
+   ]
+  },
+  "wh_aerial_out_R_5": {
+   "m": 0.5402067279903373,
+   "c": [
+    -0.4140000087840422,
+    -1.4740355340215436,
+    3.2616309492394113
+   ],
+   "I": [
+    [
+     0.003318489416720638,
+     -6.207662162083238e-11,
+     7.029665738400581e-11
+    ],
+    [
+     -6.207662162083238e-11,
+     0.001898294556562874,
+     0.0016083668994459899
+    ],
+    [
+     7.029665738400581e-11,
+     0.0016083668994459899,
+     0.0014970181838434016
+    ]
+   ]
+  },
+  "wh_hose_FL_1_1": {
+   "m": 0.06688817761574704,
+   "c": [
+    0.5907765043641913,
+    0.3806591331958857,
+    0.8930712749031571
+   ],
+   "I": [
+    [
+     1.1517479389253071e-05,
+     1.5612511283791264e-16,
+     3.1403352140912943e-13
+    ],
+    [
+     1.5612511283791264e-16,
+     1.1517479389044905e-05,
+     2.498001805406602e-16
+    ],
+    [
+     3.1403352140912943e-13,
+     2.498001805406602e-16,
+     7.3642167947099435e-06
+    ]
+   ]
+  },
+  "wh_hose_FL_1_2": {
+   "m": 0.012484903932638462,
+   "c": [
+    0.5907765049985589,
+    0.38065913319579114,
+    0.8380000106988306
+   ],
+   "I": [
+    [
+     3.0116409065316513e-06,
+     -2.6150956400350367e-16,
+     1.7533023644045187e-13
+    ],
+    [
+     -2.6150956400350367e-16,
+     3.0116409067883904e-06,
+     -3.660266534311063e-16
+    ],
+    [
+     1.7533023644045187e-13,
+     -3.660266534311063e-16,
+     6.81592363753307e-07
+    ]
+   ]
+  },
+  "wh_hose_FL_1_3": {
+   "m": 0.2709819582335987,
+   "c": [
+    0.5907765051557808,
+    0.38065913319589467,
+    0.7892531266581247
+   ],
+   "I": [
+    [
+     0.00010099233375254757,
+     1.2212453270876722e-15,
+     5.7568116940132086e-12
+    ],
+    [
+     1.2212453270876722e-15,
+     0.00010099233375165939,
+     1.3877787807814457e-15
+    ],
+    [
+     5.7568116940132086e-12,
+     1.3877787807814457e-15,
+     2.4767378739659618e-05
+    ]
+   ]
+  },
+  "wh_hose_FL_2_1": {
+   "m": 0.06853092745683459,
+   "c": [
+    0.6288121356110379,
+    0.4622268378734354,
+    0.892182642728176
+   ],
+   "I": [
+    [
+     1.3771882661703372e-05,
+     -4.3021142204224816e-16,
+     4.760497551714593e-13
+    ],
+    [
+     -4.3021142204224816e-16,
+     1.377188266196705e-05,
+     -7.28583859910259e-16
+    ],
+    [
+     4.760497551714593e-13,
+     -7.28583859910259e-16,
+     7.453899964718347e-06
+    ]
+   ]
+  },
+  "wh_hose_FL_2_2": {
+   "m": 0.014127653773693573,
+   "c": [
+    0.6288121364301005,
+    0.4622268378734005,
+    0.8280000183730382
+   ],
+   "I": [
+    [
+     4.2555681676447604e-06,
+     -1.8821749714348357e-16,
+     2.6271693154278353e-13
+    ],
+    [
+     -1.8821749714348357e-16,
+     4.255568167752313e-06,
+     -2.697495005143935e-16
+    ],
+    [
+     2.6271693154278353e-13,
+     -2.697495005143935e-16,
+     7.71275532329696e-07
+    ]
+   ]
+  },
+  "wh_hose_FL_2_3": {
+   "m": 0.272624694728728,
+   "c": [
+    0.6288121368250151,
+    0.4622268378735447,
+    0.7694383527179486
+   ],
+   "I": [
+    [
+     0.0001025868966203769,
+     5.7592819402429996e-15,
+     5.878186826180354e-12
+    ],
+    [
+     5.7592819402429996e-15,
+     0.0001025868966166299,
+     7.299716386910404e-15
+    ],
+    [
+     5.878186826180354e-12,
+     7.299716386910404e-15,
+     2.485706117957842e-05
+    ]
+   ]
+  },
+  "wh_hose_FL_3_1": {
+   "m": 0.06524542685684329,
+   "c": [
+    0.6668478262703665,
+    0.5437945127485001,
+    0.8938368021295519
+   ],
+   "I": [
+    [
+     9.90969536944497e-06,
+     -3.833738881908744e-15,
+     1.9283186158958188e-13
+    ],
+    [
+     -3.833738881908744e-15,
+     9.909695371151939e-06,
+     -5.002942504717112e-15
+    ],
+    [
+     1.9283186158958188e-13,
+     -5.002942504717112e-15,
+     7.274533584081255e-06
+    ]
+   ]
+  },
+  "wh_hose_FL_3_2": {
+   "m": 0.010842153173604416,
+   "c": [
+    0.6668478267113653,
+    0.5437945127487714,
+    0.8480000048876256
+   ],
+   "I": [
+    [
+     2.045155264886883e-06,
+     1.474514954580286e-16,
+     1.0989820165008268e-13
+    ],
+    [
+     1.474514954580286e-16,
+     2.0451552648348414e-06,
+     1.4311468676808659e-16
+    ],
+    [
+     1.0989820165008268e-13,
+     1.4311468676808659e-16,
+     5.919091439939017e-07
+    ]
+   ]
+  },
+  "wh_hose_FL_3_3": {
+   "m": 0.2693391929015457,
+   "c": [
+    0.6668478266278043,
+    0.543794512748726,
+    0.8091062453841783
+   ],
+   "I": [
+    [
+     9.998301758751271e-05,
+     6.245004513516506e-16,
+     5.686784376734977e-12
+    ],
+    [
+     6.245004513516506e-16,
+     9.998301758673556e-05,
+     7.771561172376096e-16
+    ],
+    [
+     5.686784376734977e-12,
+     7.771561172376096e-16,
+     2.4677694376390447e-05
+    ]
+   ]
+  },
+  "wh_hose_FR_1_1": {
+   "m": 0.0668881776156921,
+   "c": [
+    0.4058896912005126,
+    -0.466873258352393,
+    0.8930712749033337
+   ],
+   "I": [
+    [
+     1.1517479383854612e-05,
+     -1.1986939218999737e-15,
+     3.158168171424336e-13
+    ],
+    [
+     -1.1986939218999737e-15,
+     1.1517479384215434e-05,
+     -2.5916768731093498e-15
+    ],
+    [
+     3.158168171424336e-13,
+     -2.5916768731093498e-15,
+     7.364216792690725e-06
+    ]
+   ]
+  },
+  "wh_hose_FR_1_2": {
+   "m": 0.01248490393261927,
+   "c": [
+    0.4058896918350054,
+    -0.4668732583523441,
+    0.8380000106991411
+   ],
+   "I": [
+    [
+     3.0116409049305015e-06,
+     -1.3097162243624894e-16,
+     1.76142954388947e-13
+    ],
+    [
+     -1.3097162243624894e-16,
+     3.0116409049634613e-06,
+     -2.6194324487249787e-16
+    ],
+    [
+     1.76142954388947e-13,
+     -2.6194324487249787e-16,
+     6.815923628885473e-07
+    ]
+   ]
+  },
+  "wh_hose_FR_1_3": {
+   "m": 0.2709819582338884,
+   "c": [
+    0.4058896919919068,
+    -0.46687325835217175,
+    0.7892531266579168
+   ],
+   "I": [
+    [
+     0.00010099233377605654,
+     4.739264536368637e-15,
+     5.746986220245276e-12
+    ],
+    [
+     4.739264536368637e-15,
+     0.00010099233377477979,
+     9.076073226310655e-15
+    ],
+    [
+     5.746986220245276e-12,
+     9.076073226310655e-15,
+     2.4767378751913705e-05
+    ]
+   ]
+  },
+  "wh_hose_FR_2_1": {
+   "m": 0.06853092745683985,
+   "c": [
+    0.4439253224472789,
+    -0.5484409332274889,
+    0.8921826427281613
+   ],
+   "I": [
+    [
+     1.377188266234175e-05,
+     5.585809592645319e-16,
+     4.760566940653632e-13
+    ],
+    [
+     5.585809592645319e-16,
+     1.3771882662036439e-05,
+     1.1657341758564144e-15
+    ],
+    [
+     4.760566940653632e-13,
+     1.1657341758564144e-15,
+     7.453899965099986e-06
+    ]
+   ]
+  },
+  "wh_hose_FR_2_2": {
+   "m": 0.01412765377370166,
+   "c": [
+    0.4439253232662969,
+    -0.5484409332273993,
+    0.8280000183729302
+   ],
+   "I": [
+    [
+     4.255568168392426e-06,
+     3.5084782301630923e-16,
+     2.625252445986881e-13
+    ],
+    [
+     3.5084782301630923e-16,
+     4.255568168264057e-06,
+     6.409803243734302e-16
+    ],
+    [
+     2.625252445986881e-13,
+     6.409803243734302e-16,
+     7.712755326358747e-07
+    ]
+   ]
+  },
+  "wh_hose_FR_2_3": {
+   "m": 0.2726246947289749,
+   "c": [
+    0.4439253236611261,
+    -0.548440933227516,
+    0.7694383527177695
+   ],
+   "I": [
+    [
+     0.00010258689664141563,
+     9.159339953157541e-16,
+     5.866890306904793e-12
+    ],
+    [
+     9.159339953157541e-16,
+     0.00010258689664094378,
+     1.9845236565174673e-15
+    ],
+    [
+     5.866890306904793e-12,
+     1.9845236565174673e-15,
+     2.4857061193872543e-05
+    ]
+   ]
+  },
+  "wh_hose_FR_3_1": {
+   "m": 0.06524542685674245,
+   "c": [
+    0.48196101310687406,
+    -0.6300086975097418,
+    0.8938368021298813
+   ],
+   "I": [
+    [
+     9.909695359189286e-06,
+     2.498001805406602e-16,
+     1.9874379919571084e-13
+    ],
+    [
+     2.498001805406602e-16,
+     9.909695358856219e-06,
+     4.510281037539698e-16
+    ],
+    [
+     1.9874379919571084e-13,
+     4.510281037539698e-16,
+     7.274533576843989e-06
+    ]
+   ]
+  },
+  "wh_hose_FR_3_2": {
+   "m": 0.010842153173623605,
+   "c": [
+    0.48196101354737264,
+    -0.6300086975095267,
+    0.8480000048872606
+   ],
+   "I": [
+    [
+     2.0451552670483486e-06,
+     4.948298715223842e-16,
+     1.0903864616773618e-13
+    ],
+    [
+     4.948298715223842e-16,
+     2.0451552667777317e-06,
+     8.734332701543224e-16
+    ],
+    [
+     1.0903864616773618e-13,
+     8.734332701543224e-16,
+     5.919091453192304e-07
+    ]
+   ]
+  },
+  "wh_hose_FR_3_3": {
+   "m": 0.2693391929014785,
+   "c": [
+    0.4819610134640694,
+    -0.6300086975098128,
+    0.8091062453842108
+   ],
+   "I": [
+    [
+     9.998301758257222e-05,
+     -2.1510571102112408e-15,
+     5.688061133213296e-12
+    ],
+    [
+     -2.1510571102112408e-15,
+     9.998301758384898e-05,
+     -3.6637359812630166e-15
+    ],
+    [
+     5.688061133213296e-12,
+     -3.6637359812630166e-15,
+     2.4677694373059778e-05
+    ]
+   ]
+  },
+  "wh_hose_RL_1_1": {
+   "m": 0.06688817761570934,
+   "c": [
+    -0.40588968864431685,
+    0.4668732583523587,
+    0.8930712749032789
+   ],
+   "I": [
+    [
+     1.1517479385547702e-05,
+     -8.795048023202412e-16,
+     3.119345060031975e-13
+    ],
+    [
+     -8.795048023202412e-16,
+     1.151747938581138e-05,
+     1.9186041644303486e-15
+    ],
+    [
+     3.119345060031975e-13,
+     1.9186041644303486e-15,
+     7.364216793346451e-06
+    ]
+   ]
+  },
+  "wh_hose_RL_1_2": {
+   "m": 0.012484903932636236,
+   "c": [
+    -0.4058896880096378,
+    0.46687325835218946,
+    0.8380000106988786
+   ],
+   "I": [
+    [
+     3.0116409063980776e-06,
+     1.8865117801247777e-16,
+     1.762409662653397e-13
+    ],
+    [
+     1.8865117801247777e-16,
+     3.0116409063564442e-06,
+     -3.677613769070831e-16
+    ],
+    [
+     1.762409662653397e-13,
+     -3.677613769070831e-16,
+     6.815923635486096e-07
+    ]
+   ]
+  },
+  "wh_hose_RL_1_3": {
+   "m": 0.2709819582334729,
+   "c": [
+    -0.4058896878527354,
+    0.4668732583523554,
+    0.7892531266582168
+   ],
+   "I": [
+    [
+     0.00010099233374166738,
+     -3.490263633665336e-15,
+     5.749012377265217e-12
+    ],
+    [
+     -3.490263633665336e-15,
+     0.00010099233374219474,
+     6.106226635438361e-15
+    ],
+    [
+     5.749012377265217e-12,
+     6.106226635438361e-15,
+     2.4767378735301993e-05
+    ]
+   ]
+  },
+  "wh_hose_RL_2_1": {
+   "m": 0.06853092745684199,
+   "c": [
+    -0.44392531975692334,
+    0.5484409332274913,
+    0.8921826427281597
+   ],
+   "I": [
+    [
+     1.3771882662425017e-05,
+     6.210310043996969e-16,
+     4.780516260627365e-13
+    ],
+    [
+     6.210310043996969e-16,
+     1.3771882662313994e-05,
+     -1.1726730697603216e-15
+    ],
+    [
+     4.780516260627365e-13,
+     -1.1726730697603216e-15,
+     7.453899965086108e-06
+    ]
+   ]
+  },
+  "wh_hose_RL_2_2": {
+   "m": 0.014127653773691741,
+   "c": [
+    -0.4439253189378347,
+    0.5484409332274859,
+    0.8280000183730789
+   ],
+   "I": [
+    [
+     4.2555681674747575e-06,
+     1.192622389734055e-16,
+     2.632217360742928e-13
+    ],
+    [
+     1.192622389734055e-16,
+     4.255568167389756e-06,
+     -2.2724877535296173e-16
+    ],
+    [
+     2.632217360742928e-13,
+     -2.2724877535296173e-16,
+     7.712755321822445e-07
+    ]
+   ]
+  },
+  "wh_hose_RL_2_3": {
+   "m": 0.2726246947287897,
+   "c": [
+    -0.44392531854319617,
+    0.5484409332276106,
+    0.7694383527179042
+   ],
+   "I": [
+    [
+     0.00010258689662401288,
+     -3.3861802251067274e-15,
+     5.863615148982149e-12
+    ],
+    [
+     -3.3861802251067274e-15,
+     0.00010258689662553944,
+     6.217248937900877e-15
+    ],
+    [
+     5.863615148982149e-12,
+     6.217248937900877e-15,
+     2.4857061184713203e-05
+    ]
+   ]
+  },
+  "wh_hose_RL_3_1": {
+   "m": 0.06524542685673695,
+   "c": [
+    -0.48196101066630753,
+    0.6300086975097674,
+    0.8938368021299056
+   ],
+   "I": [
+    [
+     9.90969535821784e-06,
+     -2.7755575615628914e-17,
+     1.9894502711892414e-13
+    ],
+    [
+     -2.7755575615628914e-17,
+     9.909695358231718e-06,
+     9.71445146547012e-17
+    ],
+    [
+     1.9894502711892414e-13,
+     9.71445146547012e-17,
+     7.274533576170916e-06
+    ]
+   ]
+  },
+  "wh_hose_RL_3_2": {
+   "m": 0.010842153173585618,
+   "c": [
+    -0.48196101022589066,
+    0.6300086975100705,
+    0.8480000048880032
+   ],
+   "I": [
+    [
+     2.0451552627635816e-06,
+     -6.557254739192331e-16,
+     1.0881399947759718e-13
+    ],
+    [
+     -6.557254739192331e-16,
+     2.045155263093179e-06,
+     1.1483869410966463e-15
+    ],
+    [
+     1.0881399947759718e-13,
+     1.1483869410966463e-15,
+     5.919091429383225e-07
+    ]
+   ]
+  },
+  "wh_hose_RL_3_3": {
+   "m": 0.2693391929016666,
+   "c": [
+    -0.4819610103091122,
+    0.6300086975096967,
+    0.8091062453840736
+   ],
+   "I": [
+    [
+     9.998301760194561e-05,
+     3.3029134982598407e-15,
+     5.689837490052696e-12
+    ],
+    [
+     3.3029134982598407e-15,
+     9.998301759991945e-05,
+     -5.828670879282072e-15
+    ],
+    [
+     5.689837490052696e-12,
+     -5.828670879282072e-15,
+     2.4677694384800386e-05
+    ]
+   ]
+  },
+  "wh_hose_RR_1_1": {
+   "m": 0.06688817761573865,
+   "c": [
+    -0.5907765018080493,
+    -0.3806591331959043,
+    0.8930712749031913
+   ],
+   "I": [
+    [
+     1.1517479388281626e-05,
+     4.475586568020162e-16,
+     3.1252778143198157e-13
+    ],
+    [
+     4.475586568020162e-16,
+     1.1517479387809781e-05,
+     -6.279698983036042e-16
+    ],
+    [
+     3.1252778143198157e-13,
+     -6.279698983036042e-16,
+     7.36421679410626e-06
+    ]
+   ]
+  },
+  "wh_hose_RR_1_2": {
+   "m": 0.0124849039326173,
+   "c": [
+    -0.590776501173586,
+    -0.38065913319594114,
+    0.8380000106991762
+   ],
+   "I": [
+    [
+     3.011640904833357e-06,
+     1.973247953923618e-16,
+     1.7547248376548197e-13
+    ],
+    [
+     1.973247953923618e-16,
+     3.01164090462519e-06,
+     -2.654126918244515e-16
+    ],
+    [
+     1.7547248376548197e-13,
+     -2.654126918244515e-16,
+     6.815923627289527e-07
+    ]
+   ]
+  },
+  "wh_hose_RR_1_3": {
+   "m": 0.27098195823364946,
+   "c": [
+    -0.5907765010164232,
+    -0.38065913319587663,
+    0.7892531266581038
+   ],
+   "I": [
+    [
+     0.00010099233375443495,
+     4.163336342344337e-17,
+     5.754507981237111e-12
+    ],
+    [
+     4.163336342344337e-17,
+     0.00010099233375437944,
+     -2.220446049250313e-16
+    ],
+    [
+     5.754507981237111e-12,
+     -2.220446049250313e-16,
+     2.4767378742268642e-05
+    ]
+   ]
+  },
+  "wh_hose_RR_2_1": {
+   "m": 0.06853092745679046,
+   "c": [
+    -0.6288121329207831,
+    -0.4622268378735048,
+    0.8921826427283203
+   ],
+   "I": [
+    [
+     1.377188265719309e-05,
+     7.28583859910259e-16,
+     4.756195437494171e-13
+    ],
+    [
+     7.28583859910259e-16,
+     1.377188265676288e-05,
+     -1.0685896612017132e-15
+    ],
+    [
+     4.756195437494171e-13,
+     -1.0685896612017132e-15,
+     7.453899962310551e-06
+    ]
+   ]
+  },
+  "wh_hose_RR_2_2": {
+   "m": 0.01412765377369795,
+   "c": [
+    -0.6288121321015032,
+    -0.46222683787337077,
+    0.8280000183729878
+   ],
+   "I": [
+    [
+     4.255568167929255e-06,
+     -3.139849491518021e-16,
+     2.636094467711736e-13
+    ],
+    [
+     -3.139849491518021e-16,
+     4.255568168139157e-06,
+     3.8337388819087437e-16
+    ],
+    [
+     2.636094467711736e-13,
+     3.8337388819087437e-16,
+     7.712755325829657e-07
+    ]
+   ]
+  },
+  "wh_hose_RR_2_3": {
+   "m": 0.27262469472905365,
+   "c": [
+    -0.6288121317068359,
+    -0.46222683787340896,
+    0.769438352717721
+   ],
+   "I": [
+    [
+     0.00010258689664657816,
+     -3.2335245592207684e-15,
+     5.87427329001855e-12
+    ],
+    [
+     -3.2335245592207684e-15,
+     0.00010258689664865983,
+     4.218847493575595e-15
+    ],
+    [
+     5.87427329001855e-12,
+     4.218847493575595e-15,
+     2.4857061198563235e-05
+    ]
+   ]
+  },
+  "wh_hose_RR_3_1": {
+   "m": 0.06524542685665548,
+   "c": [
+    -0.6668478238302706,
+    -0.5437945127488886,
+    0.89383680213017
+   ],
+   "I": [
+    [
+     9.909695349946679e-06,
+     2.9837243786801082e-15,
+     1.9427515152159458e-13
+    ],
+    [
+     2.9837243786801082e-15,
+     9.909695348697678e-06,
+     -3.788636071533347e-15
+    ],
+    [
+     1.9427515152159458e-13,
+     -3.788636071533347e-15,
+     7.2745335701410174e-06
+    ]
+   ]
+  },
+  "wh_hose_RR_3_2": {
+   "m": 0.010842153173584713,
+   "c": [
+    -0.6668478233897398,
+    -0.5437945127490037,
+    0.8480000048880102
+   ],
+   "I": [
+    [
+     2.045155262937054e-06,
+     8.187894806610529e-16,
+     1.0847486103804371e-13
+    ],
+    [
+     8.187894806610529e-16,
+     2.045155262630008e-06,
+     -1.0373646386341306e-15
+    ],
+    [
+     1.0847486103804371e-13,
+     -1.0373646386341306e-15,
+     5.91909142618266e-07
+    ]
+   ]
+  },
+  "wh_hose_RR_3_3": {
+   "m": 0.2693391929015337,
+   "c": [
+    -0.6668478234729327,
+    -0.5437945127487261,
+    0.8091062453841814
+   ],
+   "I": [
+    [
+     9.998301758701311e-05,
+     7.632783294297951e-16,
+     5.683786774568489e-12
+    ],
+    [
+     7.632783294297951e-16,
+     9.998301758618044e-05,
+     -1.1379786002407855e-15
+    ],
+    [
+     5.683786774568489e-12,
+     -1.1379786002407855e-15,
+     2.4677694375585535e-05
+    ]
+   ]
+  },
+  "wh_tail_1_1": {
+   "m": 0.3039540373502557,
+   "c": [
+    0.17000000407114624,
+    -0.04500000178813942,
+    0.9697606609420226
+   ],
+   "I": [
+    [
+     0.0003241425662576236,
+     -8.673617379884035e-19,
+     1.618285366822292e-11
+    ],
+    [
+     -8.673617379884035e-19,
+     0.0003241425662576236,
+     -1.9081958235744878e-17
+    ],
+    [
+     1.618285366822292e-11,
+     -1.9081958235744878e-17,
+     0.0001097936680845759
+    ]
+   ]
+  },
+  "wh_tail_1_2": {
+   "m": 0.10567433991737894,
+   "c": [
+    0.17000000622993267,
+    -0.04500000178813942,
+    0.8275000117719177
+   ],
+   "I": [
+    [
+     0.0001324388246693592,
+     -9.75781955236954e-19,
+     8.41140178342581e-12
+    ],
+    [
+     -9.75781955236954e-19,
+     0.0001324388246693592,
+     -3.469446951953614e-18
+    ],
+    [
+     8.41140178342581e-12,
+     -3.469446951953614e-18,
+     2.1026271792019824e-05
+    ]
+   ]
+  },
+  "wh_tail_1_3": {
+   "m": 0.10567433991737935,
+   "c": [
+    0.17000000622993264,
+    -0.04500000178813934,
+    0.7138333581387999
+   ],
+   "I": [
+    [
+     0.00013243882466924817,
+     -1.0842021724855044e-19,
+     8.411426069554473e-12
+    ],
+    [
+     -1.0842021724855044e-19,
+     0.00013243882466924817,
+     -2.168404344971009e-18
+    ],
+    [
+     8.411426069554473e-12,
+     -2.168404344971009e-18,
+     2.102627179202156e-05
+    ]
+   ]
+  },
+  "wh_tail_1_4": {
+   "m": 0.10567433991737937,
+   "c": [
+    0.1700000062299326,
+    -0.04500000178813934,
+    0.600166704505682
+   ],
+   "I": [
+    [
+     0.00013243882466930368,
+     2.168404344971009e-19,
+     8.411417395937093e-12
+    ],
+    [
+     2.168404344971009e-19,
+     0.00013243882466931062,
+     -1.3010426069826053e-18
+    ],
+    [
+     8.411417395937093e-12,
+     -1.3010426069826053e-18,
+     2.1026271792013752e-05
+    ]
+   ]
+  },
+  "wh_tail_1_5": {
+   "m": 0.1056743399173793,
+   "c": [
+    0.17000000622993272,
+    -0.045000001788139364,
+    0.48649999126791954
+   ],
+   "I": [
+    [
+     0.0001324388246693141,
+     -7.589415207398531e-19,
+     8.411419130660569e-12
+    ],
+    [
+     -7.589415207398531e-19,
+     0.0001324388246693141,
+     0.0
+    ],
+    [
+     8.411419130660569e-12,
+     0.0,
+     2.102627179200985e-05
+    ]
+   ]
+  },
+  "wh_tail_1_6": {
+   "m": 1.0478000222535724,
+   "c": [
+    0.1700000086520715,
+    -0.045000001788139364,
+    0.3407511347631762
+   ],
+   "I": [
+    [
+     0.0007263804315927325,
+     -1.734723475976807e-18,
+     2.909800178585442e-11
+    ],
+    [
+     -1.734723475976807e-18,
+     0.0007263804315927325,
+     -3.469446951953614e-18
+    ],
+    [
+     2.909800178585442e-11,
+     -3.469446951953614e-18,
+     0.0003409653800578935
+    ]
+   ]
+  },
+  "wh_tail_2_1": {
+   "m": 0.30395403735026044,
+   "c": [
+    0.17000000407114588,
+    0.045000001788139316,
+    0.9697606609420205
+   ],
+   "I": [
+    [
+     0.0003241425662571795,
+     2.6020852139652106e-18,
+     1.6182992446100997e-11
+    ],
+    [
+     2.6020852139652106e-18,
+     0.0003241425662571795,
+     1.734723475976807e-17
+    ],
+    [
+     1.6182992446100997e-11,
+     1.734723475976807e-17,
+     0.00010979366808460886
+    ]
+   ]
+  },
+  "wh_tail_2_2": {
+   "m": 0.10567433991737993,
+   "c": [
+    0.17000000622993236,
+    0.04500000178813935,
+    0.8275000117719163
+   ],
+   "I": [
+    [
+     0.00013243882466933143,
+     1.0842021724855044e-19,
+     8.411412191766665e-12
+    ],
+    [
+     1.0842021724855044e-19,
+     0.00013243882466933143,
+     1.734723475976807e-18
+    ],
+    [
+     8.411412191766665e-12,
+     1.734723475976807e-18,
+     2.1026271792015053e-05
+    ]
+   ]
+  },
+  "wh_tail_2_3": {
+   "m": 0.10567433991737898,
+   "c": [
+    0.1700000062299327,
+    0.04500000178813937,
+    0.7138333581388001
+   ],
+   "I": [
+    [
+     0.00013243882466930368,
+     2.168404344971009e-19,
+     8.411413926490141e-12
+    ],
+    [
+     2.168404344971009e-19,
+     0.00013243882466930368,
+     1.3010426069826053e-18
+    ],
+    [
+     8.411413926490141e-12,
+     1.3010426069826053e-18,
+     2.1026271792018523e-05
+    ]
+   ]
+  },
+  "wh_tail_2_4": {
+   "m": 0.10567433991737944,
+   "c": [
+    0.17000000622993242,
+    0.04500000178813934,
+    0.6001667045056817
+   ],
+   "I": [
+    [
+     0.00013243882466935225,
+     -4.336808689942018e-19,
+     8.41140178342581e-12
+    ],
+    [
+     -4.336808689942018e-19,
+     0.00013243882466935225,
+     -8.673617379884035e-19
+    ],
+    [
+     8.41140178342581e-12,
+     -8.673617379884035e-19,
+     2.1026271792017222e-05
+    ]
+   ]
+  },
+  "wh_tail_2_5": {
+   "m": 0.10567433991737929,
+   "c": [
+    0.1700000062299325,
+    0.045000001788139336,
+    0.48649999126791954
+   ],
+   "I": [
+    [
+     0.00013243882466930715,
+     -5.421010862427522e-19,
+     8.411406987596237e-12
+    ],
+    [
+     -5.421010862427522e-19,
+     0.0001324388246693141,
+     -4.336808689942018e-19
+    ],
+    [
+     8.411406987596237e-12,
+     -4.336808689942018e-19,
+     2.1026271792016354e-05
+    ]
+   ]
+  },
+  "wh_tail_2_6": {
+   "m": 1.0478000222535726,
+   "c": [
+    0.17000000865207146,
+    0.04500000178813931,
+    0.34075113476317626
+   ],
+   "I": [
+    [
+     0.0007263804315927047,
+     -5.204170427930421e-18,
+     2.9097994846960518e-11
+    ],
+    [
+     -5.204170427930421e-18,
+     0.0007263804315927325,
+     -1.0408340855860843e-17
+    ],
+    [
+     2.9097994846960518e-11,
+     -1.0408340855860843e-17,
+     0.0003409653800579282
+    ]
+   ]
+  }
+ }
+}

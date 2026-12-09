@@ -1,0 +1,6 @@
+gunwalker: 25812 kg (notes 25809, +0.0 %), com [ 0.07  -0.01   3.243] (notes [0.07, -0.01, 3.242])
+  bodies 13, hinges 12, actuators 12; sole 0.87 x 0.75 m at z 0.000; unknown materials {}; inertia repaired []
+  standing torque (N m): {'hip_ab': 24273, 'thigh': 7426, 'shank': 67285, 'foot': 17347, 'foot_roll': 4120}
+  one-foot hold (N m):   {'hip_ab': 160427, 'thigh': 19710, 'shank': 136251, 'foot': 46072, 'foot_roll': 224326}
+  torque limits (N m):   {'hip_ab': 299140, 'thigh': 297920, 'shank': 204380, 'foot': 78630, 'foot_roll': 143320}
+  rule: {'hip_ab': 'sideways-force floor', 'thigh': 'sideways-force floor', 'shank': '1.5 x one-foot hold', 'foot': 'sideways-force floor', 'foot_roll': 'ground-reaction cap (1.5 x one-foot hold asked for more)'}

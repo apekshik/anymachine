@@ -1,0 +1,421 @@
+{
+ "train_minutes": 0.0,
+ "rollouts": {
+  "accel": {
+   "frames": 240,
+   "fell_at_s": null,
+   "cmd": [
+    [
+     0.0,
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     0.5,
+     [
+      5.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "travel_xy": [
+    37.4,
+    7.329
+   ],
+   "yaw_deg": 16.3,
+   "mean_speed": 3.827,
+   "frames_com_outside": 239,
+   "min_margin": -2.017,
+   "frames_foot_up": 240,
+   "peak_torque_ratio": 1.0,
+   "hull_z_range": [
+    0.855,
+    1.228
+   ],
+   "top_speed_1s_m_s": 4.801,
+   "peak_speed_m_s": 5.474,
+   "froude": 2.14,
+   "leg_length_m": 1.098,
+   "grf_peak_total_x_weight": 4.38,
+   "grf_peak_foot_x_weight": 4.25,
+   "grf_peak_horizontal_x_weight": 3.53,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.436,
+   "duty_factor_when_fast": 0.177,
+   "stride_period_s": 0.917,
+   "stride_length_m": 4.4,
+   "pitch_deg": [
+    -18.7,
+    22.1
+   ],
+   "roll_deg": [
+    -17.7,
+    5.7
+   ],
+   "hull_vz_m_s": [
+    -1.06,
+    1.31
+   ],
+   "torque_peak_kNm": {
+    "hip_yaw": 28.0,
+    "thigh": 88.8,
+    "shin": 39.1,
+    "lower": 44.9
+   },
+   "torque_limit_kNm": {
+    "hip_yaw": 28.0,
+    "thigh": 88.8,
+    "shin": 39.1,
+    "lower": 44.9
+   },
+   "torque_at_limit_share": {
+    "hip_yaw": 0.1,
+    "thigh": 0.098,
+    "shin": 0.077,
+    "lower": 0.071
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_yaw": 4.21,
+    "thigh": 5.47,
+    "shin": 6.36,
+    "lower": 10.92
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_yaw": 4.0,
+    "thigh": 4.0,
+    "shin": 4.0,
+    "lower": 4.0
+   },
+   "joint_speed_over_limit_share": {
+    "hip_yaw": 0.0001,
+    "thigh": 0.0051,
+    "shin": 0.0045,
+    "lower": 0.0248
+   },
+   "joint_power_peak_kW": {
+    "hip_yaw": 117.8,
+    "thigh": 485.7,
+    "shin": 249.0,
+    "lower": 490.1
+   },
+   "power_total_peak_kW": 1784.1,
+   "power_total_mean_when_fast_kW": 277.6,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -32.5,
+     35.0,
+     -35.0,
+     35.0
+    ],
+    "thigh": [
+     -19.3,
+     27.4,
+     -22.0,
+     29.999999999999996
+    ],
+    "shin": [
+     -36.6,
+     16.9,
+     -40.0,
+     40.0
+    ],
+    "lower": [
+     -36.1,
+     17.4,
+     -40.0,
+     40.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_yaw": 0.0179,
+    "thigh": 0.0,
+    "shin": 0.0,
+    "lower": 0.0
+   }
+  },
+  "stop": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    [
+     0.0,
+     [
+      5.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     2.5,
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "travel_xy": [
+    15.622,
+    2.67
+   ],
+   "yaw_deg": 13.0,
+   "mean_speed": 1.991,
+   "frames_com_outside": 192,
+   "min_margin": -1.975,
+   "frames_foot_up": 192,
+   "peak_torque_ratio": 1.0,
+   "hull_z_range": [
+    0.859,
+    1.215
+   ],
+   "top_speed_1s_m_s": 4.802,
+   "peak_speed_m_s": 5.339,
+   "froude": 2.14,
+   "leg_length_m": 1.098,
+   "grf_peak_total_x_weight": 4.75,
+   "grf_peak_foot_x_weight": 4.22,
+   "grf_peak_horizontal_x_weight": 3.51,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.402,
+   "duty_factor_when_fast": 0.184,
+   "stride_period_s": 0.917,
+   "stride_length_m": 4.4,
+   "pitch_deg": [
+    -8.7,
+    22.1
+   ],
+   "roll_deg": [
+    -15.5,
+    3.6
+   ],
+   "hull_vz_m_s": [
+    -1.02,
+    1.4
+   ],
+   "torque_peak_kNm": {
+    "hip_yaw": 28.0,
+    "thigh": 88.8,
+    "shin": 39.1,
+    "lower": 44.9
+   },
+   "torque_limit_kNm": {
+    "hip_yaw": 28.0,
+    "thigh": 88.8,
+    "shin": 39.1,
+    "lower": 44.9
+   },
+   "torque_at_limit_share": {
+    "hip_yaw": 0.07,
+    "thigh": 0.056,
+    "shin": 0.041,
+    "lower": 0.051
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_yaw": 4.07,
+    "thigh": 5.82,
+    "shin": 6.3,
+    "lower": 9.01
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_yaw": 4.0,
+    "thigh": 4.0,
+    "shin": 4.0,
+    "lower": 4.0
+   },
+   "joint_speed_over_limit_share": {
+    "hip_yaw": 0.0003,
+    "thigh": 0.0019,
+    "shin": 0.0022,
+    "lower": 0.0184
+   },
+   "joint_power_peak_kW": {
+    "hip_yaw": 113.9,
+    "thigh": 516.8,
+    "shin": 246.5,
+    "lower": 404.5
+   },
+   "power_total_peak_kW": 1788.0,
+   "power_total_mean_when_fast_kW": 297.0,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -32.3,
+     34.8,
+     -35.0,
+     35.0
+    ],
+    "thigh": [
+     -16.3,
+     27.5,
+     -22.0,
+     29.999999999999996
+    ],
+    "shin": [
+     -33.3,
+     21.7,
+     -40.0,
+     40.0
+    ],
+    "lower": [
+     -36.2,
+     17.5,
+     -40.0,
+     40.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_yaw": 0.0126,
+    "thigh": 0.0,
+    "shin": 0.0,
+    "lower": 0.0
+   }
+  },
+  "turn": {
+   "frames": 240,
+   "fell_at_s": null,
+   "cmd": [
+    [
+     0.0,
+     [
+      3.5,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     2.0,
+     [
+      3.5,
+      0.0,
+      0.5
+     ]
+    ],
+    [
+     8.0,
+     [
+      3.5,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "travel_xy": [
+    8.579,
+    18.328
+   ],
+   "yaw_deg": 138.3,
+   "mean_speed": 2.032,
+   "frames_com_outside": 240,
+   "min_margin": -1.923,
+   "frames_foot_up": 240,
+   "peak_torque_ratio": 1.0,
+   "hull_z_range": [
+    0.951,
+    1.167
+   ],
+   "top_speed_1s_m_s": 3.86,
+   "peak_speed_m_s": 4.487,
+   "froude": 1.383,
+   "leg_length_m": 1.098,
+   "grf_peak_total_x_weight": 5.29,
+   "grf_peak_foot_x_weight": 4.34,
+   "grf_peak_horizontal_x_weight": 4.18,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.384,
+   "duty_factor_when_fast": 0.199,
+   "stride_period_s": 0.937,
+   "stride_length_m": 3.62,
+   "pitch_deg": [
+    -8.5,
+    21.0
+   ],
+   "roll_deg": [
+    -11.1,
+    12.6
+   ],
+   "hull_vz_m_s": [
+    -1.04,
+    1.21
+   ],
+   "torque_peak_kNm": {
+    "hip_yaw": 28.0,
+    "thigh": 88.8,
+    "shin": 39.1,
+    "lower": 44.9
+   },
+   "torque_limit_kNm": {
+    "hip_yaw": 28.0,
+    "thigh": 88.8,
+    "shin": 39.1,
+    "lower": 44.9
+   },
+   "torque_at_limit_share": {
+    "hip_yaw": 0.097,
+    "thigh": 0.088,
+    "shin": 0.053,
+    "lower": 0.061
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_yaw": 3.98,
+    "thigh": 6.25,
+    "shin": 6.48,
+    "lower": 9.58
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_yaw": 4.0,
+    "thigh": 4.0,
+    "shin": 4.0,
+    "lower": 4.0
+   },
+   "joint_speed_over_limit_share": {
+    "hip_yaw": 0.0,
+    "thigh": 0.0041,
+    "shin": 0.0028,
+    "lower": 0.022
+   },
+   "joint_power_peak_kW": {
+    "hip_yaw": 111.5,
+    "thigh": 554.9,
+    "shin": 253.5,
+    "lower": 429.9
+   },
+   "power_total_peak_kW": 1589.6,
+   "power_total_mean_when_fast_kW": 224.8,
+   "joint_range_deg": {
+    "hip_yaw": [
+     -32.0,
+     34.5,
+     -35.0,
+     35.0
+    ],
+    "thigh": [
+     -11.8,
+     26.9,
+     -22.0,
+     29.999999999999996
+    ],
+    "shin": [
+     -31.7,
+     21.9,
+     -40.0,
+     40.0
+    ],
+    "lower": [
+     -37.4,
+     14.9,
+     -40.0,
+     40.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_yaw": 0.0007,
+    "thigh": 0.0,
+    "shin": 0.0,
+    "lower": 0.0
+   }
+  }
+ }
+}

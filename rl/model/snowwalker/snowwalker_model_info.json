@@ -1,0 +1,663 @@
+{
+ "robot": "snowwalker",
+ "commit": "6a5f71b",
+ "blend": "snowwalker.blend",
+ "arm_rest_vs_rig_mm": 2.9802322387695312e-05,
+ "total_kg": 6319.651,
+ "com_rest": [
+  0.0382940094160263,
+  0.005927654133115917,
+  3.4042626465574863
+ ],
+ "ref_total_kg": 6298,
+ "ref_com": [
+  0.039,
+  0.006,
+  3.396
+ ],
+ "ref_from": "NOTES.md (6,298 kg after round 2) and snowwalker_info.json mass.com_rest at the commit",
+ "mass_error_pct": 0.343775801841852,
+ "com_error_m": [
+  -0.0007059905839736993,
+  -7.234586688408332e-05,
+  0.00826264655748643
+ ],
+ "bodies": {
+  "hull": 3459.34,
+  "hip_ab.L": 105.012,
+  "thigh.L": 412.914,
+  "shank.L": 172.51,
+  "strut.L": 340.916,
+  "foot.L": 26.137,
+  "foot_roll.L": 372.606,
+  "hip_ab.R": 104.58,
+  "thigh.R": 412.404,
+  "shank.R": 172.785,
+  "strut.R": 341.322,
+  "foot.R": 26.39,
+  "foot_roll.R": 372.735
+ },
+ "njoint_hinge": 12,
+ "nu": 12,
+ "actuators": [
+  "hip_ab.L",
+  "thigh.L",
+  "shank.L",
+  "strut.L",
+  "foot.L",
+  "foot_roll.L",
+  "hip_ab.R",
+  "thigh.R",
+  "shank.R",
+  "strut.R",
+  "foot.R",
+  "foot_roll.R"
+ ],
+ "joints": {
+  "hip_ab.L": {
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "range_deg": [
+    -14,
+    14
+   ],
+   "rig_state_key": "hip_ab.L",
+   "drive": "powered"
+  },
+  "thigh.L": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -45,
+    45
+   ],
+   "rig_state_key": "thigh.L",
+   "drive": "powered"
+  },
+  "shank.L": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -50,
+    45
+   ],
+   "rig_state_key": "shank.L",
+   "drive": "powered"
+  },
+  "strut.L": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -45.0,
+    50.0
+   ],
+   "rig_state_key": "strut.L",
+   "drive": "coupled to shank x -1 (linkage; do-nothing actuator)"
+  },
+  "foot.L": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -32,
+    32
+   ],
+   "rig_state_key": "foot.L",
+   "drive": "powered"
+  },
+  "foot_roll.L": {
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "range_deg": [
+    -15,
+    15
+   ],
+   "rig_state_key": "foot_roll.L",
+   "drive": "passive in the build, powered here"
+  },
+  "hip_ab.R": {
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "range_deg": [
+    -14,
+    14
+   ],
+   "rig_state_key": "hip_ab.R",
+   "drive": "powered"
+  },
+  "thigh.R": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -45,
+    45
+   ],
+   "rig_state_key": "thigh.R",
+   "drive": "powered"
+  },
+  "shank.R": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -50,
+    45
+   ],
+   "rig_state_key": "shank.R",
+   "drive": "powered"
+  },
+  "strut.R": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -45.0,
+    50.0
+   ],
+   "rig_state_key": "strut.R",
+   "drive": "coupled to shank x -1 (linkage; do-nothing actuator)"
+  },
+  "foot.R": {
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "range_deg": [
+    -32,
+    32
+   ],
+   "rig_state_key": "foot.R",
+   "drive": "powered"
+  },
+  "foot_roll.R": {
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "range_deg": [
+    -15,
+    15
+   ],
+   "rig_state_key": "foot_roll.R",
+   "drive": "passive in the build, powered here"
+  }
+ },
+ "static_torque": {
+  "hip_ab.L": -3561.6861389699216,
+  "thigh.L": 1198.9177465746623,
+  "shank.L": -11646.06047321856,
+  "strut.L": 0.0004862266069835525,
+  "foot.L": 6056.5362066865955,
+  "foot_roll.L": 1.1229565502737144,
+  "hip_ab.R": 3371.047075864578,
+  "thigh.R": 1231.5526983123093,
+  "shank.R": -11467.577779386758,
+  "strut.R": 0.0004818570817103504,
+  "foot.R": 6037.064629175507,
+  "foot_roll.R": -39.826145745952665
+ },
+ "static_worst": {
+  "hip_ab": 3561.6861389699216,
+  "thigh": 1231.5526983123093,
+  "shank": 11646.06047321856,
+  "foot": 6056.5362066865955,
+  "foot_roll": 39.826145745952665
+ },
+ "single_foot_hold_torque": {
+  "hip_ab": 37374.620306655655,
+  "thigh": 2388.0053947559095,
+  "shank": 27128.242168431163,
+  "foot": 12914.286604212155,
+  "foot_roll": 57997.33448969641
+ },
+ "sideways_force_floor": {
+  "hip_ab": 109444.85311601346,
+  "thigh": 109618.57429928135,
+  "shank": 87794.185732281,
+  "foot": 29025.316610315458,
+  "foot_roll": 14453.960901287503
+ },
+ "ground_reaction_cap": {
+  "hip_ab": 237371.97854174752,
+  "thigh": 239355.843593249,
+  "shank": 214123.56662089034,
+  "foot": 79406.7292848915,
+  "foot_roll": 40225.393039642404
+ },
+ "torque_rule": {
+  "hip_ab": "sideways-force floor",
+  "thigh": "sideways-force floor",
+  "shank": "sideways-force floor",
+  "foot": "sideways-force floor",
+  "foot_roll": "ground-reaction cap (1.5 x one-foot hold asked for more)"
+ },
+ "torque_limit": {
+  "hip_ab": 109440.0,
+  "thigh": 109620.0,
+  "shank": 87790.0,
+  "foot": 29030.0,
+  "foot_roll": 40230.0
+ },
+ "kp": {
+  "hip_ab": 2090150.0366372429,
+  "thigh": 2093587.7834080278,
+  "shank": 1676665.4944844989,
+  "foot": 554432.1597549266,
+  "foot_roll": 768336.4032704339
+ },
+ "kd": {
+  "hip_ab": 250818.00439646913,
+  "thigh": 251230.53400896332,
+  "shank": 201199.85933813985,
+  "foot": 66531.85917059118,
+  "foot_roll": 92200.36839245206
+ },
+ "armature": {
+  "hip_ab": 36.287327024952134,
+  "thigh": 36.34701012861159,
+  "shank": 29.10877594591144,
+  "foot": 9.625558329078586,
+  "foot_roll": 13.339173667889478,
+  "strut": 2.910877594591144
+ },
+ "joint_damping": {
+  "hip_ab": 209.0150036637243,
+  "thigh": 209.3587783408028,
+  "shank": 167.6665494484499,
+  "foot": 55.44321597549266,
+  "foot_roll": 76.8336403270434,
+  "strut": 167.6665494484499
+ },
+ "margin": 3.0,
+ "single_support_margin": 1.5,
+ "floor_factor": 0.8999999999999999,
+ "saturation_deg": 3.0,
+ "stand_ctrl": [
+  -0.0017040337184119916,
+  0.0005726617990782383,
+  -0.006945965376832195,
+  0.0,
+  0.010923854433991964,
+  1.4615428157429939e-06,
+  0.0016128254033323454,
+  0.0005882498494080518,
+  -0.006839514391576679,
+  0.0,
+  0.010888734578174627,
+  -5.183425590201396e-05
+ ],
+ "hip_z": 3.851050913333893,
+ "hull_z": 3.851050913333893,
+ "ground_offset_z": 0.0010510087013244629,
+ "leg_length": 4.021487437915875,
+ "lowest_body_z": 0.40105101466178894,
+ "soles": {
+  "foot_roll.L": {
+   "x": [
+    -0.773,
+    0.78
+   ],
+   "y": [
+    0.688,
+    1.248
+   ],
+   "z": -0.0010510087013244629
+  },
+  "foot_roll.R": {
+   "x": [
+    -0.773,
+    0.78
+   ],
+   "y": [
+    -1.248,
+    -0.688
+   ],
+   "z": -0.0010510087013244629
+  }
+ },
+ "sole_size": [
+  1.553,
+  0.56
+ ],
+ "sole_half_width": 0.28,
+ "track_width": 1.840000033378601,
+ "unknown_materials": {},
+ "inertia_repaired": [],
+ "folded": {
+  "foot.L": [
+   "foot.L",
+   "cyl_ank_b.L"
+  ],
+  "foot.R": [
+   "foot.R",
+   "cyl_ank_b.R"
+  ],
+  "hull": [
+   "beam",
+   "pelvis",
+   "shoulder.L",
+   "shoulder.R",
+   "rack.R",
+   "rack.L",
+   "waist",
+   "forearm.L",
+   "forearm.R",
+   "radar",
+   "pod.L",
+   "pod.R",
+   "arm_ab.R",
+   "arm_ab.L",
+   "hand.R",
+   "hand.L",
+   "cyl_neck_a.L",
+   "cyl_neck_a.R",
+   "pod_pan.R",
+   "pod_pan.L",
+   "neck_pitch",
+   "cyl_ab_a.R",
+   "cyl_ab_a.L",
+   "cyl_neck_b.L",
+   "cyl_neck_b.R",
+   "finger_1_a.L",
+   "finger_2_a.L",
+   "finger_2_a.R",
+   "finger_1_a.R",
+   "thumb_a.L",
+   "thumb_a.R",
+   "cyl_rack_a.R",
+   "cyl_rack_a.L",
+   "blade",
+   "cyl_wri_a.R",
+   "cyl_wri_a.L",
+   "finger_1_b.L",
+   "finger_2_b.L",
+   "finger_2_b.R",
+   "finger_1_b.R",
+   "cyl_wri_b.L",
+   "cyl_wri_b.R",
+   "lid_d.R",
+   "lid_d.L",
+   "lid_u.L",
+   "lid_u.R",
+   "cyl_rack_b.R",
+   "cyl_rack_b.L",
+   "ln_neck_hose_3_4",
+   "ln_neck_hose_2_4",
+   "ln_neck_hose_3_1",
+   "ln_neck_hose_2_1",
+   "ln_neck_hose_1_4",
+   "ln_neck_hose_1_1",
+   "ln_neck_hose_3_3",
+   "ln_neck_hose_2_3",
+   "ln_neck_hose_1_3",
+   "ln_neck_hose_1_2",
+   "ln_neck_hose_3_2",
+   "ln_neck_hose_2_2",
+   "ln_hang_cable_4_4",
+   "ln_hang_cable_4_1",
+   "ln_hang_cable_4_2",
+   "ln_hang_cable_4_3",
+   "ln_hang_cable_2_4",
+   "ln_hang_cable_2_1",
+   "ln_hang_cable_2_2",
+   "ln_hang_cable_2_3",
+   "ln_neck_hose_5_4",
+   "ln_neck_hose_4_4",
+   "ln_neck_hose_5_1",
+   "ln_neck_hose_4_1",
+   "ln_sho_hose_2_R_4",
+   "ln_sho_hose_2_L_4",
+   "ln_sho_loop_L_1",
+   "ln_sho_loop_R_1",
+   "ln_sho_hose_2_R_1",
+   "ln_sho_hose_2_L_1",
+   "ln_sho_loop_L_2",
+   "ln_sho_loop_R_2",
+   "ln_sho_loop_L_3",
+   "ln_sho_loop_R_3",
+   "ln_sho_loop_L_4",
+   "ln_sho_loop_R_4",
+   "ln_sho_hose_2_R_2",
+   "ln_sho_hose_2_L_2",
+   "ln_sho_hose_1_R_4",
+   "ln_sho_hose_1_L_4",
+   "ln_hang_cable_3_4",
+   "ln_sho_hose_2_R_3",
+   "ln_sho_hose_2_L_3",
+   "ln_neck_hose_5_3",
+   "ln_neck_hose_4_3",
+   "ln_pod_cable_R_4",
+   "ln_pod_cable_L_4",
+   "ln_sho_hose_1_R_1",
+   "ln_sho_hose_1_L_1",
+   "ln_hang_cable_3_1",
+   "ln_hang_cable_3_3",
+   "ln_hang_cable_3_2",
+   "ln_pod_cable_R_1",
+   "ln_pod_cable_L_1",
+   "ln_sho_hose_1_R_2",
+   "ln_sho_hose_1_L_2",
+   "ln_hip_hose_1_R_4",
+   "ln_hip_hose_1_L_4",
+   "ln_neck_hose_5_2",
+   "ln_neck_hose_4_2",
+   "ln_hip_hose_1_R_3",
+   "ln_hip_hose_1_L_3",
+   "ln_sho_hose_1_R_3",
+   "ln_sho_hose_1_L_3",
+   "ln_hip_hose_2_R_4",
+   "ln_hip_hose_2_L_4",
+   "ln_pod_cable_R_3",
+   "ln_pod_cable_L_3",
+   "ln_pod_cable_R_2",
+   "ln_pod_cable_L_2",
+   "ln_hip_hose_2_R_3",
+   "ln_hip_hose_2_L_3",
+   "ln_hip_hose_1_R_2",
+   "ln_hip_hose_1_L_2",
+   "ln_hip_hose_2_R_1",
+   "ln_hip_hose_2_L_1",
+   "ln_hip_hose_1_R_1",
+   "ln_hip_hose_1_L_1",
+   "ln_hip_hose_2_R_2",
+   "ln_hip_hose_2_L_2",
+   "ln_hang_cable_1_4",
+   "ln_hang_cable_1_1",
+   "ln_hang_cable_1_3",
+   "ln_hang_cable_1_2",
+   "ln_elb_hose_R_4",
+   "ln_elb_hose_L_4",
+   "ln_elb_hose_R_1",
+   "ln_elb_hose_L_1",
+   "ln_elb_hose_R_3",
+   "ln_elb_hose_L_3",
+   "ln_elb_hose_R_2",
+   "ln_elb_hose_L_2",
+   "ln_wri_cable_R_4",
+   "ln_wri_cable_L_4",
+   "ln_wri_cable_R_1",
+   "ln_wri_cable_L_1",
+   "ln_wri_cable_R_3",
+   "ln_wri_cable_L_3",
+   "ln_wri_cable_R_2",
+   "ln_wri_cable_L_2",
+   "ln_rack_cable_L_4",
+   "ln_rack_cable_R_4",
+   "ln_rack_cable_L_1",
+   "ln_rack_cable_R_1",
+   "ln_rack_cable_L_3",
+   "ln_rack_cable_R_3",
+   "ln_rack_cable_L_2",
+   "ln_rack_cable_R_2"
+  ],
+  "hip_ab.L": [
+   "hip_ab.L",
+   "cyl_hip_a.L",
+   "cyl_ab_b.L"
+  ],
+  "hip_ab.R": [
+   "hip_ab.R",
+   "cyl_hip_a.R",
+   "cyl_ab_b.R"
+  ],
+  "strut.L": [
+   "strut.L",
+   "strut_rod.L",
+   "fin.L",
+   "cyl_ank_a.L",
+   "cyl_fin_a.L",
+   "cyl_fin_b.L",
+   "ln_foot_cable_L_1",
+   "ln_foot_cable_L_4",
+   "ln_foot_cable_L_3",
+   "ln_foot_cable_L_2"
+  ],
+  "strut.R": [
+   "strut.R",
+   "strut_rod.R",
+   "fin.R",
+   "cyl_ank_a.R",
+   "cyl_fin_a.R",
+   "cyl_fin_b.R",
+   "ln_foot_cable_R_1",
+   "ln_foot_cable_R_4",
+   "ln_foot_cable_R_3",
+   "ln_foot_cable_R_2"
+  ],
+  "thigh.L": [
+   "thigh.L",
+   "cyl_knee_a.L",
+   "tie.L",
+   "cyl_hip_b.L",
+   "ln_knee_hose_L_4",
+   "ln_knee_hose_L_1",
+   "ln_knee_hose_L_2",
+   "ln_knee_hose_L_3"
+  ],
+  "thigh.R": [
+   "thigh.R",
+   "cyl_knee_a.R",
+   "tie.R",
+   "cyl_hip_b.R",
+   "ln_knee_hose_R_4",
+   "ln_knee_hose_R_1",
+   "ln_knee_hose_R_2",
+   "ln_knee_hose_R_3"
+  ],
+  "shank.L": [
+   "shank.L",
+   "cyl_knee_b.L",
+   "ln_hock_cable_L_4",
+   "ln_hock_cable_L_1",
+   "ln_hock_cable_L_3",
+   "ln_hock_cable_L_2"
+  ],
+  "shank.R": [
+   "shank.R",
+   "cyl_knee_b.R",
+   "ln_hock_cable_R_4",
+   "ln_hock_cable_R_1",
+   "ln_hock_cable_R_3",
+   "ln_hock_cable_R_2"
+  ],
+  "foot_roll.L": [
+   "foot_roll.L",
+   "spike.L",
+   "cyl_spike_a.L",
+   "cyl_spike_b.L",
+   "ln_spike_hose_L_4",
+   "ln_spike_hose_L_1",
+   "ln_spike_hose_L_2",
+   "ln_spike_hose_L_3"
+  ],
+  "foot_roll.R": [
+   "foot_roll.R",
+   "spike.R",
+   "cyl_spike_a.R",
+   "cyl_spike_b.R",
+   "ln_spike_hose_R_4",
+   "ln_spike_hose_R_1",
+   "ln_spike_hose_R_2",
+   "ln_spike_hose_R_3"
+  ]
+ },
+ "heaviest_bones": [
+  [
+   1088,
+   "beam"
+  ],
+  [
+   878,
+   "pelvis"
+  ],
+  [
+   371,
+   "thigh.L"
+  ],
+  [
+   370,
+   "thigh.R"
+  ],
+  [
+   350,
+   "foot_roll.R"
+  ],
+  [
+   350,
+   "foot_roll.L"
+  ],
+  [
+   201,
+   "strut.R"
+  ],
+  [
+   201,
+   "strut.L"
+  ],
+  [
+   167,
+   "shank.R"
+  ],
+  [
+   167,
+   "shank.L"
+  ],
+  [
+   127,
+   "shoulder.R"
+  ],
+  [
+   127,
+   "shoulder.L"
+  ]
+ ]
+}

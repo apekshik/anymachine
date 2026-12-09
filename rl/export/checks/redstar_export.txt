@@ -1,0 +1,6 @@
+redstar: 15297 kg (notes 15283, +0.1 %), com [-0.232  0.004  2.551] (notes [-0.232, 0.004, 2.551])
+  bodies 13, hinges 12, actuators 12; sole 1.05 x 0.96 m at z -0.120; unknown materials {'M_Amber': 2}; inertia repaired []
+  standing torque (N m): {'hip_yaw': 0, 'hip_ab': 110, 'thigh': 18374, 'shin': 24914, 'foot': 17824, 'foot_roll': 139}
+  one-foot hold (N m):   {'hip_yaw': 338, 'hip_ab': 99601, 'thigh': 36225, 'shin': 50568, 'foot': 36267, 'foot_roll': 99758}
+  torque limits (N m):   {'hip_yaw': 51890, 'hip_ab': 149400, 'thigh': 129410, 'shin': 78720, 'foot': 54400, 'foot_roll': 115250}
+  rule: {'hip_yaw': 'sideways-force floor', 'hip_ab': '1.5 x one-foot hold', 'thigh': 'sideways-force floor', 'shin': 'sideways-force floor', 'foot': '1.5 x one-foot hold', 'foot_roll': 'ground-reaction cap (1.5 x one-foot hold asked for more)'}

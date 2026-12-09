@@ -1,0 +1,43 @@
+{
+ "name": "pipebot",
+ "source": "D:/Developer/anymachine/.claude/worktrees/robot-pipebot/pipebot, branch claude/robot-pipebot",
+ "commit": "9eb4d4d",
+ "blend_note": "pipebot.blend is a build output (not in git). The copy used was built 2026-12-07 11:40 from the working tree, whose rig and part scripts (pb_rig, pb_parts, pb_detail, pb_r2, pb_r3) are identical to commit 9eb4d4d; only animation and scene scripts differ.",
+ "src": "src/pipebot",
+ "blend": "pipebot.blend",
+ "rig_module": "pb_rig",
+ "hull_bone": "body",
+ "sides": ["FL", "FR", "RL", "RR"],
+ "leg_chain": ["hip_ab", "thigh", "shin", "ankle", "foot_roll", "foot"],
+ "coupled": {},
+ "passive": ["foot_roll"],
+ "mirror_right": [],
+ "foot": {"body": "foot", "sole_tol": 0.03},
+ "mass": {
+  "materials": {"prop": "pb_mats"},
+  "default": {"type": "solid", "rho": 3000},
+  "rules": {
+   "M_Paint": {"type": "solid", "rho": 1256.0}, "M_Steel": {"type": "solid", "rho": 3140.0}, "M_Dark": {"type": "solid", "rho": 2355.0},
+   "M_Pipe": {"type": "solid", "rho": 2355.0}, "M_Brass": {"type": "solid", "rho": 6800.0}, "M_Chrome": {"type": "solid", "rho": 7850.0},
+   "M_Rubber": {"type": "solid", "rho": 960.0}, "M_Green": {"type": "solid", "rho": 960.0}, "M_Hazard": {"type": "solid", "rho": 600.0},
+   "M_Glass": {"type": "solid", "rho": 2500.0}, "M_Lens": {"type": "solid", "rho": 2500.0}
+  },
+  "lumps": [],
+  "source": "mass_pipebot.py (RHO): enclosed volume x material density x fill factor per part and material; other materials 3000 kg/m3"
+ },
+ "ref": {"total_kg": 126442, "bone_table": "pipebot_mass.json", "from": "pipebot_mass.json at the commit (per-bone mass and local centre of mass, put through the rig's rest frames); NOTES.md still gives the round-1 figure of 122,400 kg"},
+ "fk_poses": [
+  {"name": "rest", "joints": {}},
+  {"name": "crouch_lean", "joints": {"hip_ab.FL": 10, "thigh.FL": -20, "shin.FL": 30, "ankle.FL": -10, "foot_roll.FL": 8, "foot.FL": 20,
+                                     "hip_ab.FR": 10, "thigh.FR": 15, "shin.FR": -25, "ankle.FR": 10, "foot_roll.FR": 8, "foot.FR": -15,
+                                     "hip_ab.RL": -8, "thigh.RL": 25, "shin.RL": -40, "ankle.RL": 15, "foot_roll.RL": -6, "foot.RL": 30,
+                                     "hip_ab.RR": -8, "thigh.RR": -30, "shin.RR": 45, "ankle.RR": -15, "foot_roll.RR": -6, "foot.RR": -30}},
+  {"name": "stride", "joints": {"hip_ab.FL": -15, "thigh.FL": 40, "shin.FL": -50, "ankle.FL": 30, "foot_roll.FL": -15, "foot.FL": -30,
+                                "hip_ab.FR": 18, "thigh.FR": -45, "shin.FR": 55, "ankle.FR": -40, "foot_roll.FR": 18, "foot.FR": 33,
+                                "hip_ab.RL": 12, "thigh.RL": -35, "shin.RL": 50, "ankle.RL": -45, "foot_roll.RL": 12, "foot.RL": -20,
+                                "hip_ab.RR": -18, "thigh.RR": 50, "shin.RR": -60, "ankle.RR": 50, "foot_roll.RR": -18, "foot.RR": 25}}
+ ],
+ "action": "A_PB_Walk",
+ "action_frames": [1, 13, 31],
+ "slide_bones": []
+}

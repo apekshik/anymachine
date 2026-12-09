@@ -1,0 +1,2168 @@
+{
+ "train_minutes": 0.0,
+ "rollouts": {
+  "forward": {
+   "frames": 240,
+   "fell_at_s": null,
+   "cmd": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.365,
+   "slip_loaded_mean_mm_s": 6.66,
+   "slip_loaded_peak_mm_s": 51.9,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0515,
+    "R": 0.0376
+   },
+   "cmd_speed": [
+    0.5,
+    0.0
+   ],
+   "speed_forward_steady": 0.454,
+   "yaw_rate_steady": 0.0004,
+   "speed_ratio": 0.91,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 125,
+   "min_com_margin_exact": -0.131,
+   "cop_min_margin": 0.0,
+   "frames_cop_within_2cm_of_edge": 18,
+   "frames_single_support": 125,
+   "frames_no_support": 0,
+   "frames_edge_contact": 18,
+   "foot_lift_max_m": {
+    "L": 0.141,
+    "R": 0.155
+   },
+   "steps_taken": {
+    "L": 2,
+    "R": 3
+   },
+   "slip_m_per_foot": {
+    "L": 0.0796,
+    "R": 0.0853
+   },
+   "slip_mean_mm_s": 11.14,
+   "slip_peak_m_s": 0.29,
+   "travel_xy": [
+    4.519,
+    -0.207
+   ],
+   "yaw_deg": 0.5,
+   "mean_speed": 0.454,
+   "frames_com_outside": 118,
+   "min_margin": -0.131,
+   "frames_foot_up": 125,
+   "peak_torque_ratio": 1.0,
+   "torque_share_p99": {
+    "hip_ab": 0.97,
+    "thigh": 0.31,
+    "shank": 0.74,
+    "foot": 0.61,
+    "foot_roll": 0.89
+   },
+   "hull_z_range": [
+    2.506,
+    2.575
+   ],
+   "top_speed_1s_m_s": 0.586,
+   "peak_speed_m_s": 0.747,
+   "froude": 0.014,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.4,
+   "grf_peak_foot_x_weight": 1.4,
+   "grf_peak_horizontal_x_weight": 0.25,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.723,
+   "stride_period_s": 1.75,
+   "stride_length_m": 1.03,
+   "pitch_deg": [
+    -5.4,
+    -2.9
+   ],
+   "roll_deg": [
+    -3.8,
+    3.2
+   ],
+   "hull_vz_m_s": [
+    -0.18,
+    0.18
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 298.1,
+    "thigh": 151.9,
+    "shank": 194.9,
+    "strut": 0.0,
+    "foot": 52.2,
+    "foot_roll": 132.1
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.004,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.94,
+    "thigh": 1.41,
+    "shank": 1.06,
+    "strut": 1.08,
+    "foot": 1.5,
+    "foot_roll": 0.79
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0003,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 129.7,
+    "thigh": 198.7,
+    "shank": 103.4,
+    "strut": 0.0,
+    "foot": 63.5,
+    "foot_roll": 43.0
+   },
+   "power_total_peak_kW": 343.4,
+   "power_total_mean_when_fast_kW": 48.7,
+   "joint_range_deg": {
+    "hip_ab": [
+     -7.3,
+     7.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -13.1,
+     18.2,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -7.5,
+     12.4,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -12.4,
+     7.5,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -15.7,
+     18.6,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -10.6,
+     11.0,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.5,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.306
+   }
+  },
+  "walk20": {
+   "frames": 480,
+   "fell_at_s": null,
+   "cmd": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.364,
+   "slip_loaded_mean_mm_s": 7.63,
+   "slip_loaded_peak_mm_s": 107.9,
+   "slip_loaded_m_per_foot": {
+    "L": 0.1119,
+    "R": 0.0892
+   },
+   "cmd_speed": [
+    0.5,
+    0.0
+   ],
+   "speed_forward_steady": 0.453,
+   "yaw_rate_steady": 0.0012,
+   "speed_ratio": 0.91,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 248,
+   "min_com_margin_exact": -0.156,
+   "cop_min_margin": 0.0,
+   "frames_cop_within_2cm_of_edge": 40,
+   "frames_single_support": 248,
+   "frames_no_support": 0,
+   "frames_edge_contact": 47,
+   "foot_lift_max_m": {
+    "L": 0.149,
+    "R": 0.157
+   },
+   "steps_taken": {
+    "L": 6,
+    "R": 5
+   },
+   "slip_m_per_foot": {
+    "L": 0.2174,
+    "R": 0.4861
+   },
+   "slip_mean_mm_s": 23.71,
+   "slip_peak_m_s": 1.907,
+   "travel_xy": [
+    9.253,
+    0.069
+   ],
+   "yaw_deg": 1.0,
+   "mean_speed": 0.464,
+   "frames_com_outside": 246,
+   "min_margin": -0.156,
+   "frames_foot_up": 248,
+   "peak_torque_ratio": 1.0,
+   "torque_share_p99": {
+    "hip_ab": 0.97,
+    "thigh": 0.34,
+    "shank": 0.75,
+    "foot": 0.64,
+    "foot_roll": 0.87
+   },
+   "hull_z_range": [
+    2.485,
+    2.593
+   ],
+   "top_speed_1s_m_s": 0.693,
+   "peak_speed_m_s": 0.891,
+   "froude": 0.019,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.85,
+   "grf_peak_foot_x_weight": 1.44,
+   "grf_peak_horizontal_x_weight": 0.57,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.733,
+   "stride_period_s": 2.271,
+   "stride_length_m": 1.57,
+   "pitch_deg": [
+    -5.5,
+    -1.1
+   ],
+   "roll_deg": [
+    -3.8,
+    3.2
+   ],
+   "hull_vz_m_s": [
+    -0.23,
+    0.3
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 298.4,
+    "thigh": 174.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 132.2
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.004,
+    "thigh": 0.0,
+    "shank": 0.001,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 1.08,
+    "thigh": 1.42,
+    "shank": 1.32,
+    "strut": 1.35,
+    "foot": 1.51,
+    "foot_roll": 1.03
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0005,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 149.2,
+    "thigh": 198.7,
+    "shank": 150.0,
+    "strut": 0.0,
+    "foot": 65.2,
+    "foot_roll": 71.4
+   },
+   "power_total_peak_kW": 518.1,
+   "power_total_mean_when_fast_kW": 51.0,
+   "joint_range_deg": {
+    "hip_ab": [
+     -7.3,
+     7.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -18.2,
+     23.4,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -13.8,
+     12.4,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -12.4,
+     13.8,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -19.9,
+     21.6,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -10.6,
+     11.0,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.4796,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.2883
+   }
+  },
+  "start_stop": {
+   "frames": 240,
+   "fell_at_s": null,
+   "cmd": [
+    [
+     0.0,
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     1.5,
+     [
+      0.5,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     7.0,
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.364,
+   "slip_loaded_mean_mm_s": 5.7,
+   "slip_loaded_peak_mm_s": 71.8,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0471,
+    "R": 0.0432
+   },
+   "cmd_speed": null,
+   "speed_forward_steady": 0.158,
+   "yaw_rate_steady": -0.0022,
+   "speed_ratio": null,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 66,
+   "min_com_margin_exact": -0.245,
+   "cop_min_margin": -0.0,
+   "frames_cop_within_2cm_of_edge": 15,
+   "frames_single_support": 65,
+   "frames_no_support": 0,
+   "frames_edge_contact": 19,
+   "foot_lift_max_m": {
+    "L": 0.151,
+    "R": 0.157
+   },
+   "steps_taken": {
+    "L": 2,
+    "R": 1
+   },
+   "slip_m_per_foot": {
+    "L": 0.1124,
+    "R": 0.3965
+   },
+   "slip_mean_mm_s": 29.43,
+   "slip_peak_m_s": 1.908,
+   "travel_xy": [
+    2.602,
+    -0.047
+   ],
+   "yaw_deg": -0.8,
+   "mean_speed": 0.261,
+   "frames_com_outside": 66,
+   "min_margin": -0.229,
+   "frames_foot_up": 65,
+   "peak_torque_ratio": 1.0,
+   "torque_share_p99": {
+    "hip_ab": 0.97,
+    "thigh": 0.41,
+    "shank": 0.78,
+    "foot": 0.9,
+    "foot_roll": 0.81
+   },
+   "hull_z_range": [
+    2.483,
+    2.591
+   ],
+   "top_speed_1s_m_s": 0.696,
+   "peak_speed_m_s": 0.896,
+   "froude": 0.019,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 2.13,
+   "grf_peak_foot_x_weight": 1.52,
+   "grf_peak_horizontal_x_weight": 0.59,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.727,
+   "stride_period_s": 1.19,
+   "stride_length_m": 0.83,
+   "pitch_deg": [
+    -5.5,
+    -0.3
+   ],
+   "roll_deg": [
+    -3.7,
+    3.2
+   ],
+   "hull_vz_m_s": [
+    -0.24,
+    0.3
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 190.3,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 130.9
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.006,
+    "thigh": 0.0,
+    "shank": 0.002,
+    "strut": 0.0,
+    "foot": 0.01,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 1.07,
+    "thigh": 1.42,
+    "shank": 1.32,
+    "strut": 1.35,
+    "foot": 2.77,
+    "foot_roll": 1.03
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0006,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 149.4,
+    "thigh": 197.7,
+    "shank": 156.3,
+    "strut": 0.0,
+    "foot": 217.4,
+    "foot_roll": 71.6
+   },
+   "power_total_peak_kW": 518.5,
+   "power_total_mean_when_fast_kW": 61.4,
+   "joint_range_deg": {
+    "hip_ab": [
+     -7.3,
+     7.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -18.4,
+     23.5,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -13.8,
+     12.3,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -12.3,
+     13.8,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -20.0,
+     21.7,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -10.6,
+     10.9,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.3835,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.1501
+   }
+  },
+  "shove": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.956,
+   "slip_loaded_mean_mm_s": 0.48,
+   "slip_loaded_peak_mm_s": 12.2,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0033,
+    "R": 0.0042
+   },
+   "cmd_speed": [
+    0.0,
+    0.0
+   ],
+   "speed_forward_steady": 0.0,
+   "yaw_rate_steady": -0.0,
+   "speed_ratio": null,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 0,
+   "min_com_margin_exact": 0.344,
+   "cop_min_margin": 0.332,
+   "frames_cop_within_2cm_of_edge": 0,
+   "frames_single_support": 0,
+   "frames_no_support": 0,
+   "frames_edge_contact": 0,
+   "foot_lift_max_m": {
+    "L": -0.001,
+    "R": 0.001
+   },
+   "steps_taken": {
+    "L": 0,
+    "R": 0
+   },
+   "slip_m_per_foot": {
+    "L": 0.0034,
+    "R": 0.0052
+   },
+   "slip_mean_mm_s": 0.54,
+   "slip_peak_m_s": 0.016,
+   "travel_xy": [
+    0.0,
+    -0.026
+   ],
+   "yaw_deg": -0.0,
+   "mean_speed": 0.003,
+   "frames_com_outside": 0,
+   "min_margin": 0.344,
+   "frames_foot_up": 0,
+   "peak_torque_ratio": 0.57,
+   "torque_share_p99": {
+    "hip_ab": 0.11,
+    "thigh": 0.04,
+    "shank": 0.47,
+    "foot": 0.23,
+    "foot_roll": 0.12
+   },
+   "hull_z_range": [
+    2.531,
+    2.534
+   ],
+   "top_speed_1s_m_s": 0.019,
+   "peak_speed_m_s": 0.062,
+   "froude": 0.0,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.14,
+   "grf_peak_foot_x_weight": 0.85,
+   "grf_peak_horizontal_x_weight": 0.23,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 1.0,
+   "stride_period_s": null,
+   "stride_length_m": null,
+   "pitch_deg": [
+    -1.1,
+    -1.0
+   ],
+   "roll_deg": [
+    -0.4,
+    -0.3
+   ],
+   "hull_vz_m_s": [
+    -0.02,
+    0.02
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 46.7,
+    "thigh": 17.6,
+    "shank": 117.1,
+    "strut": 0.0,
+    "foot": 18.8,
+    "foot_roll": 22.2
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.04,
+    "thigh": 0.02,
+    "shank": 0.07,
+    "strut": 0.08,
+    "foot": 0.03,
+    "foot_roll": 0.1
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 0.9,
+    "thigh": 0.2,
+    "shank": 4.2,
+    "strut": 0.0,
+    "foot": 0.5,
+    "foot_roll": 2.2
+   },
+   "power_total_peak_kW": 6.2,
+   "power_total_mean_when_fast_kW": 3.1,
+   "joint_range_deg": {
+    "hip_ab": [
+     1.5,
+     2.4,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     1.0,
+     1.2,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     1.1,
+     2.1,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -2.1,
+     -1.1,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -0.0,
+     0.1,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -2.0,
+     -1.1,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   }
+  },
+  "shove_walk": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.363,
+   "slip_loaded_mean_mm_s": 8.23,
+   "slip_loaded_peak_mm_s": 75.8,
+   "slip_loaded_m_per_foot": {
+    "L": 0.049,
+    "R": 0.0419
+   },
+   "cmd_speed": [
+    0.5,
+    0.0
+   ],
+   "speed_forward_steady": 0.448,
+   "yaw_rate_steady": 0.0017,
+   "speed_ratio": 0.9,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 91,
+   "min_com_margin_exact": -0.143,
+   "cop_min_margin": 0.001,
+   "frames_cop_within_2cm_of_edge": 22,
+   "frames_single_support": 95,
+   "frames_no_support": 0,
+   "frames_edge_contact": 18,
+   "foot_lift_max_m": {
+    "L": 0.141,
+    "R": 0.155
+   },
+   "steps_taken": {
+    "L": 2,
+    "R": 2
+   },
+   "slip_m_per_foot": {
+    "L": 0.0723,
+    "R": 0.0901
+   },
+   "slip_mean_mm_s": 13.44,
+   "slip_peak_m_s": 0.513,
+   "travel_xy": [
+    3.588,
+    0.062
+   ],
+   "yaw_deg": 0.5,
+   "mean_speed": 0.451,
+   "frames_com_outside": 86,
+   "min_margin": -0.142,
+   "frames_foot_up": 95,
+   "peak_torque_ratio": 1.0,
+   "torque_share_p99": {
+    "hip_ab": 0.97,
+    "thigh": 0.32,
+    "shank": 0.75,
+    "foot": 0.65,
+    "foot_roll": 0.89
+   },
+   "hull_z_range": [
+    2.503,
+    2.578
+   ],
+   "top_speed_1s_m_s": 0.587,
+   "peak_speed_m_s": 0.748,
+   "froude": 0.014,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.7,
+   "grf_peak_foot_x_weight": 1.43,
+   "grf_peak_horizontal_x_weight": 0.27,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.737,
+   "stride_period_s": 1.371,
+   "stride_length_m": 0.8,
+   "pitch_deg": [
+    -5.5,
+    -2.8
+   ],
+   "roll_deg": [
+    -4.0,
+    3.2
+   ],
+   "hull_vz_m_s": [
+    -0.18,
+    0.19
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 298.1,
+    "thigh": 151.9,
+    "shank": 197.1,
+    "strut": 0.0,
+    "foot": 62.8,
+    "foot_roll": 132.1
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.004,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.94,
+    "thigh": 1.41,
+    "shank": 1.06,
+    "strut": 1.09,
+    "foot": 1.5,
+    "foot_roll": 0.79
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0003,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 129.9,
+    "thigh": 198.4,
+    "shank": 104.3,
+    "strut": 0.0,
+    "foot": 63.5,
+    "foot_roll": 42.7
+   },
+   "power_total_peak_kW": 341.3,
+   "power_total_mean_when_fast_kW": 49.8,
+   "joint_range_deg": {
+    "hip_ab": [
+     -7.3,
+     7.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -13.1,
+     18.7,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -8.0,
+     12.5,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -12.4,
+     8.0,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -16.2,
+     18.6,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -10.6,
+     11.2,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.5,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.3134
+   }
+  },
+  "back": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    -0.25,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.374,
+   "slip_loaded_mean_mm_s": 4.84,
+   "slip_loaded_peak_mm_s": 27.0,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0225,
+    "R": 0.0288
+   },
+   "cmd_speed": [
+    -0.25,
+    0.0
+   ],
+   "speed_forward_steady": -0.179,
+   "yaw_rate_steady": -0.0002,
+   "speed_ratio": 0.71,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 108,
+   "min_com_margin_exact": -0.1,
+   "cop_min_margin": 0.001,
+   "frames_cop_within_2cm_of_edge": 6,
+   "frames_single_support": 108,
+   "frames_no_support": 0,
+   "frames_edge_contact": 19,
+   "foot_lift_max_m": {
+    "L": 0.151,
+    "R": 0.148
+   },
+   "steps_taken": {
+    "L": 3,
+    "R": 2
+   },
+   "slip_m_per_foot": {
+    "L": 0.0534,
+    "R": 0.0422
+   },
+   "slip_mean_mm_s": 8.36,
+   "slip_peak_m_s": 0.205,
+   "travel_xy": [
+    -1.411,
+    0.079
+   ],
+   "yaw_deg": -0.2,
+   "mean_speed": 0.178,
+   "frames_com_outside": 108,
+   "min_margin": -0.1,
+   "frames_foot_up": 108,
+   "peak_torque_ratio": 0.97,
+   "torque_share_p99": {
+    "hip_ab": 0.95,
+    "thigh": 0.2,
+    "shank": 0.71,
+    "foot": 0.82,
+    "foot_roll": 0.81
+   },
+   "hull_z_range": [
+    2.482,
+    2.592
+   ],
+   "top_speed_1s_m_s": 0.302,
+   "peak_speed_m_s": 0.418,
+   "froude": 0.004,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.49,
+   "grf_peak_foot_x_weight": 1.29,
+   "grf_peak_horizontal_x_weight": 0.19,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.718,
+   "stride_period_s": 3.5,
+   "stride_length_m": 1.06,
+   "pitch_deg": [
+    -1.7,
+    -0.1
+   ],
+   "roll_deg": [
+    -3.6,
+    3.3
+   ],
+   "hull_vz_m_s": [
+    -0.26,
+    0.19
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 291.2,
+    "thigh": 70.3,
+    "shank": 173.0,
+    "strut": 0.0,
+    "foot": 69.5,
+    "foot_roll": 117.7
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.4,
+    "thigh": 0.43,
+    "shank": 0.73,
+    "strut": 0.73,
+    "foot": 0.51,
+    "foot_roll": 0.4
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 36.0,
+    "thigh": 17.8,
+    "shank": 60.6,
+    "strut": 0.0,
+    "foot": 14.5,
+    "foot_roll": 13.0
+   },
+   "power_total_peak_kW": 119.0,
+   "power_total_mean_when_fast_kW": 31.2,
+   "joint_range_deg": {
+    "hip_ab": [
+     -7.2,
+     7.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -4.8,
+     9.1,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -1.1,
+     13.1,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -13.1,
+     1.1,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -9.9,
+     8.2,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -10.7,
+     10.9,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.4104,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.3155
+   }
+  },
+  "shove_side_06": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.951,
+   "slip_loaded_mean_mm_s": 0.66,
+   "slip_loaded_peak_mm_s": 19.0,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0044,
+    "R": 0.0059
+   },
+   "cmd_speed": [
+    0.0,
+    0.0
+   ],
+   "speed_forward_steady": 0.0,
+   "yaw_rate_steady": -0.0,
+   "speed_ratio": null,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 0,
+   "min_com_margin_exact": 0.345,
+   "cop_min_margin": 0.229,
+   "frames_cop_within_2cm_of_edge": 0,
+   "frames_single_support": 0,
+   "frames_no_support": 0,
+   "frames_edge_contact": 0,
+   "foot_lift_max_m": {
+    "L": -0.0,
+    "R": 0.005
+   },
+   "steps_taken": {
+    "L": 0,
+    "R": 0
+   },
+   "slip_m_per_foot": {
+    "L": 0.0047,
+    "R": 0.0085
+   },
+   "slip_mean_mm_s": 0.82,
+   "slip_peak_m_s": 0.024,
+   "travel_xy": [
+    -0.001,
+    -0.022
+   ],
+   "yaw_deg": -0.0,
+   "mean_speed": 0.003,
+   "frames_com_outside": 0,
+   "min_margin": 0.345,
+   "frames_foot_up": 0,
+   "peak_torque_ratio": 0.7,
+   "torque_share_p99": {
+    "hip_ab": 0.13,
+    "thigh": 0.05,
+    "shank": 0.55,
+    "foot": 0.25,
+    "foot_roll": 0.18
+   },
+   "hull_z_range": [
+    2.531,
+    2.542
+   ],
+   "top_speed_1s_m_s": 0.034,
+   "peak_speed_m_s": 0.118,
+   "froude": 0.0,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.3,
+   "grf_peak_foot_x_weight": 1.02,
+   "grf_peak_horizontal_x_weight": 0.31,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.998,
+   "stride_period_s": null,
+   "stride_length_m": null,
+   "pitch_deg": [
+    -1.1,
+    -0.9
+   ],
+   "roll_deg": [
+    -0.6,
+    -0.3
+   ],
+   "hull_vz_m_s": [
+    -0.06,
+    0.08
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 63.9,
+    "thigh": 26.6,
+    "shank": 142.5,
+    "strut": 0.0,
+    "foot": 29.2,
+    "foot_roll": 44.2
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.09,
+    "thigh": 0.04,
+    "shank": 0.19,
+    "strut": 0.2,
+    "foot": 0.15,
+    "foot_roll": 0.19
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 1.5,
+    "thigh": 0.8,
+    "shank": 13.1,
+    "strut": 0.0,
+    "foot": 4.4,
+    "foot_roll": 3.6
+   },
+   "power_total_peak_kW": 22.0,
+   "power_total_mean_when_fast_kW": 9.3,
+   "joint_range_deg": {
+    "hip_ab": [
+     1.3,
+     2.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     0.8,
+     1.2,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     0.7,
+     2.1,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -2.1,
+     -0.7,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -0.1,
+     0.4,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -1.9,
+     -0.8,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   }
+  },
+  "shove_side_08": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.945,
+   "slip_loaded_mean_mm_s": 0.77,
+   "slip_loaded_peak_mm_s": 24.2,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0054,
+    "R": 0.0066
+   },
+   "cmd_speed": [
+    0.0,
+    0.0
+   ],
+   "speed_forward_steady": 0.0,
+   "yaw_rate_steady": -0.0,
+   "speed_ratio": null,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 0,
+   "min_com_margin_exact": 0.345,
+   "cop_min_margin": 0.0,
+   "frames_cop_within_2cm_of_edge": 1,
+   "frames_single_support": 0,
+   "frames_no_support": 0,
+   "frames_edge_contact": 1,
+   "foot_lift_max_m": {
+    "L": -0.001,
+    "R": 0.012
+   },
+   "steps_taken": {
+    "L": 0,
+    "R": 0
+   },
+   "slip_m_per_foot": {
+    "L": 0.0058,
+    "R": 0.0161
+   },
+   "slip_mean_mm_s": 1.37,
+   "slip_peak_m_s": 0.084,
+   "travel_xy": [
+    0.002,
+    -0.016
+   ],
+   "yaw_deg": -0.0,
+   "mean_speed": 0.002,
+   "frames_com_outside": 0,
+   "min_margin": 0.345,
+   "frames_foot_up": 0,
+   "peak_torque_ratio": 0.81,
+   "torque_share_p99": {
+    "hip_ab": 0.16,
+    "thigh": 0.07,
+    "shank": 0.61,
+    "foot": 0.3,
+    "foot_roll": 0.29
+   },
+   "hull_z_range": [
+    2.532,
+    2.553
+   ],
+   "top_speed_1s_m_s": 0.051,
+   "peak_speed_m_s": 0.196,
+   "froude": 0.0,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.36,
+   "grf_peak_foot_x_weight": 1.16,
+   "grf_peak_horizontal_x_weight": 0.39,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.9,
+   "stride_period_s": null,
+   "stride_length_m": null,
+   "pitch_deg": [
+    -1.1,
+    -0.7
+   ],
+   "roll_deg": [
+    -0.8,
+    -0.3
+   ],
+   "hull_vz_m_s": [
+    -0.07,
+    0.14
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 81.5,
+    "thigh": 37.4,
+    "shank": 164.7,
+    "strut": 0.0,
+    "foot": 33.4,
+    "foot_roll": 75.1
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.11,
+    "thigh": 0.09,
+    "shank": 0.35,
+    "strut": 0.36,
+    "foot": 0.26,
+    "foot_roll": 0.23
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 3.2,
+    "thigh": 1.6,
+    "shank": 28.7,
+    "strut": 0.0,
+    "foot": 7.9,
+    "foot_roll": 5.0
+   },
+   "power_total_peak_kW": 49.6,
+   "power_total_mean_when_fast_kW": 17.0,
+   "joint_range_deg": {
+    "hip_ab": [
+     1.1,
+     2.2,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     0.4,
+     1.2,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -0.5,
+     2.1,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -2.1,
+     0.4,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -0.1,
+     1.0,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -2.1,
+     -0.6,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   }
+  },
+  "shove_front_04": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.951,
+   "slip_loaded_mean_mm_s": 0.95,
+   "slip_loaded_peak_mm_s": 17.8,
+   "slip_loaded_m_per_foot": {
+    "L": 0.007,
+    "R": 0.0081
+   },
+   "cmd_speed": [
+    0.0,
+    0.0
+   ],
+   "speed_forward_steady": 0.005,
+   "yaw_rate_steady": -0.0001,
+   "speed_ratio": null,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 3,
+   "min_com_margin_exact": -0.311,
+   "cop_min_margin": 0.001,
+   "frames_cop_within_2cm_of_edge": 10,
+   "frames_single_support": 0,
+   "frames_no_support": 0,
+   "frames_edge_contact": 4,
+   "foot_lift_max_m": {
+    "L": 0.014,
+    "R": 0.014
+   },
+   "steps_taken": {
+    "L": 0,
+    "R": 0
+   },
+   "slip_m_per_foot": {
+    "L": 0.0071,
+    "R": 0.0082
+   },
+   "slip_mean_mm_s": 0.96,
+   "slip_peak_m_s": 0.019,
+   "travel_xy": [
+    -0.009,
+    -0.019
+   ],
+   "yaw_deg": -0.0,
+   "mean_speed": 0.003,
+   "frames_com_outside": 3,
+   "min_margin": -0.311,
+   "frames_foot_up": 0,
+   "peak_torque_ratio": 0.69,
+   "torque_share_p99": {
+    "hip_ab": 0.25,
+    "thigh": 0.07,
+    "shank": 0.39,
+    "foot": 0.38,
+    "foot_roll": 0.13
+   },
+   "hull_z_range": [
+    2.531,
+    2.574
+   ],
+   "top_speed_1s_m_s": 0.075,
+   "peak_speed_m_s": 0.226,
+   "froude": 0.0,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.27,
+   "grf_peak_foot_x_weight": 0.85,
+   "grf_peak_horizontal_x_weight": 0.18,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 1.0,
+   "stride_period_s": null,
+   "stride_length_m": null,
+   "pitch_deg": [
+    -1.5,
+    -1.0
+   ],
+   "roll_deg": [
+    -0.4,
+    0.1
+   ],
+   "hull_vz_m_s": [
+    -0.09,
+    0.18
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 115.0,
+    "thigh": 52.6,
+    "shank": 141.4,
+    "strut": 0.0,
+    "foot": 40.4,
+    "foot_roll": 27.3
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.09,
+    "thigh": 0.08,
+    "shank": 0.4,
+    "strut": 0.42,
+    "foot": 0.32,
+    "foot_roll": 0.04
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 6.1,
+    "thigh": 4.0,
+    "shank": 44.8,
+    "strut": 0.0,
+    "foot": 7.6,
+    "foot_roll": 0.8
+   },
+   "power_total_peak_kW": 91.9,
+   "power_total_mean_when_fast_kW": 31.8,
+   "joint_range_deg": {
+    "hip_ab": [
+     1.0,
+     2.2,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -0.3,
+     1.2,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -3.0,
+     2.1,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -2.1,
+     2.9,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -1.3,
+     1.5,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -1.8,
+     -1.0,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   }
+  },
+  "shove_back_04": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.95,
+   "slip_loaded_mean_mm_s": 0.57,
+   "slip_loaded_peak_mm_s": 17.0,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0046,
+    "R": 0.0045
+   },
+   "cmd_speed": [
+    0.0,
+    0.0
+   ],
+   "speed_forward_steady": -0.002,
+   "yaw_rate_steady": -0.0,
+   "speed_ratio": null,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 0,
+   "min_com_margin_exact": 0.345,
+   "cop_min_margin": 0.0,
+   "frames_cop_within_2cm_of_edge": 6,
+   "frames_single_support": 0,
+   "frames_no_support": 0,
+   "frames_edge_contact": 0,
+   "foot_lift_max_m": {
+    "L": 0.002,
+    "R": 0.002
+   },
+   "steps_taken": {
+    "L": 0,
+    "R": 0
+   },
+   "slip_m_per_foot": {
+    "L": 0.0046,
+    "R": 0.0046
+   },
+   "slip_mean_mm_s": 0.58,
+   "slip_peak_m_s": 0.022,
+   "travel_xy": [
+    0.006,
+    -0.031
+   ],
+   "yaw_deg": -0.0,
+   "mean_speed": 0.004,
+   "frames_com_outside": 0,
+   "min_margin": 0.345,
+   "frames_foot_up": 0,
+   "peak_torque_ratio": 1.0,
+   "torque_share_p99": {
+    "hip_ab": 0.06,
+    "thigh": 0.1,
+    "shank": 0.34,
+    "foot": 1.0,
+    "foot_roll": 0.13
+   },
+   "hull_z_range": [
+    2.526,
+    2.537
+   ],
+   "top_speed_1s_m_s": 0.044,
+   "peak_speed_m_s": 0.179,
+   "froude": 0.0,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.58,
+   "grf_peak_foot_x_weight": 0.93,
+   "grf_peak_horizontal_x_weight": 0.16,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 1.0,
+   "stride_period_s": null,
+   "stride_length_m": null,
+   "pitch_deg": [
+    -1.2,
+    -0.8
+   ],
+   "roll_deg": [
+    -0.6,
+    -0.3
+   ],
+   "hull_vz_m_s": [
+    -0.14,
+    0.04
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 30.1,
+    "thigh": 38.7,
+    "shank": 115.2,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 31.6
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.022,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.06,
+    "thigh": 0.06,
+    "shank": 0.16,
+    "strut": 0.15,
+    "foot": 0.23,
+    "foot_roll": 0.04
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 1.0,
+    "thigh": 1.7,
+    "shank": 18.4,
+    "strut": 0.0,
+    "foot": 11.9,
+    "foot_roll": 1.1
+   },
+   "power_total_peak_kW": 38.7,
+   "power_total_mean_when_fast_kW": 8.8,
+   "joint_range_deg": {
+    "hip_ab": [
+     1.6,
+     2.5,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     1.1,
+     1.9,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     1.1,
+     2.7,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -2.7,
+     -1.1,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -1.0,
+     0.0,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -2.1,
+     -1.3,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   }
+  },
+  "shove_walk_05": {
+   "frames": 192,
+   "fell_at_s": null,
+   "cmd": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "frames_soles_overlap": 0,
+   "min_sole_gap_m": 0.363,
+   "slip_loaded_mean_mm_s": 10.13,
+   "slip_loaded_peak_mm_s": 108.2,
+   "slip_loaded_m_per_foot": {
+    "L": 0.0632,
+    "R": 0.0474
+   },
+   "cmd_speed": [
+    0.5,
+    0.0
+   ],
+   "speed_forward_steady": 0.436,
+   "yaw_rate_steady": 0.0005,
+   "speed_ratio": 0.87,
+   "yaw_ratio": null,
+   "frames_com_outside_exact": 88,
+   "min_com_margin_exact": -0.213,
+   "cop_min_margin": -0.0,
+   "frames_cop_within_2cm_of_edge": 36,
+   "frames_single_support": 93,
+   "frames_no_support": 0,
+   "frames_edge_contact": 25,
+   "foot_lift_max_m": {
+    "L": 0.141,
+    "R": 0.155
+   },
+   "steps_taken": {
+    "L": 2,
+    "R": 2
+   },
+   "slip_m_per_foot": {
+    "L": 0.0935,
+    "R": 0.1439
+   },
+   "slip_mean_mm_s": 19.48,
+   "slip_peak_m_s": 0.833,
+   "travel_xy": [
+    3.492,
+    0.005
+   ],
+   "yaw_deg": -0.5,
+   "mean_speed": 0.439,
+   "frames_com_outside": 74,
+   "min_margin": -0.206,
+   "frames_foot_up": 93,
+   "peak_torque_ratio": 1.0,
+   "torque_share_p99": {
+    "hip_ab": 0.97,
+    "thigh": 0.41,
+    "shank": 0.74,
+    "foot": 0.74,
+    "foot_roll": 0.89
+   },
+   "hull_z_range": [
+    2.49,
+    2.588
+   ],
+   "top_speed_1s_m_s": 0.587,
+   "peak_speed_m_s": 0.748,
+   "froude": 0.014,
+   "leg_length_m": 2.55,
+   "grf_peak_total_x_weight": 1.9,
+   "grf_peak_foot_x_weight": 1.44,
+   "grf_peak_horizontal_x_weight": 0.31,
+   "other_contact_peak_x_weight": 0.0,
+   "flight_fraction_when_fast": 0.0,
+   "duty_factor_when_fast": 0.726,
+   "stride_period_s": 1.535,
+   "stride_length_m": 0.9,
+   "pitch_deg": [
+    -5.8,
+    -2.6
+   ],
+   "roll_deg": [
+    -4.8,
+    3.4
+   ],
+   "hull_vz_m_s": [
+    -0.21,
+    0.21
+   ],
+   "torque_peak_kNm": {
+    "hip_ab": 298.3,
+    "thigh": 168.3,
+    "shank": 204.0,
+    "strut": 0.0,
+    "foot": 65.7,
+    "foot_roll": 132.2
+   },
+   "torque_limit_kNm": {
+    "hip_ab": 299.1,
+    "thigh": 297.9,
+    "shank": 204.4,
+    "strut": 0.0,
+    "foot": 78.6,
+    "foot_roll": 143.3
+   },
+   "torque_at_limit_share": {
+    "hip_ab": 0.005,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.0
+   },
+   "joint_speed_peak_rad_s": {
+    "hip_ab": 0.97,
+    "thigh": 1.41,
+    "shank": 1.07,
+    "strut": 1.1,
+    "foot": 1.5,
+    "foot_roll": 0.8
+   },
+   "joint_speed_limit_rad_s": {
+    "hip_ab": 1.5,
+    "thigh": 1.5,
+    "shank": 1.5,
+    "strut": 1.5,
+    "foot": 1.5,
+    "foot_roll": 1.5
+   },
+   "joint_speed_over_limit_share": {
+    "hip_ab": 0.0,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0001,
+    "foot_roll": 0.0
+   },
+   "joint_power_peak_kW": {
+    "hip_ab": 133.3,
+    "thigh": 198.3,
+    "shank": 103.3,
+    "strut": 0.0,
+    "foot": 63.5,
+    "foot_roll": 43.2
+   },
+   "power_total_peak_kW": 359.0,
+   "power_total_mean_when_fast_kW": 51.4,
+   "joint_range_deg": {
+    "hip_ab": [
+     -7.3,
+     7.3,
+     -7.0,
+     14.0
+    ],
+    "thigh": [
+     -13.6,
+     18.2,
+     -40.0,
+     55.0
+    ],
+    "shank": [
+     -8.5,
+     12.4,
+     -45.0,
+     50.0
+    ],
+    "strut": [
+     -12.4,
+     8.5,
+     -50.0,
+     45.0
+    ],
+    "foot": [
+     -15.7,
+     18.6,
+     -35.0,
+     35.0
+    ],
+    "foot_roll": [
+     -10.8,
+     11.8,
+     -10.0,
+     10.0
+    ]
+   },
+   "joint_at_limit_share": {
+    "hip_ab": 0.4504,
+    "thigh": 0.0,
+    "shank": 0.0,
+    "strut": 0.0,
+    "foot": 0.0,
+    "foot_roll": 0.3275
+   }
+  }
+ }
+}

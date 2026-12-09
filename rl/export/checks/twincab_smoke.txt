@@ -1,0 +1,1 @@
+SMOKE twincab: obs 55, act 12, feet ['L', 'R'], 8 worlds x 6 s of zero action: falls 0, nan 0, hull z 2.150 (rest 2.150), tilt max 0.07 deg, feet down 1.00, torque share max 0.42, reward/s 6.96

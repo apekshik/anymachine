@@ -1,0 +1,16 @@
+== twincab (commit 8060cd7)
+mass 36363 kg vs 36363 (-0.0 %); com error mm [-2. -0. -6.]
+hinges 12, actuators 12 (powered 10)
+fk vs rig  rest         bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+fk vs rig  crouch_lean  bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+fk vs rig  stride       bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.001 mm, 0.0000 deg; feet {'L': 0.001, 'R': 0.0} mm
+fk vs .blend A_TC_Walk f1: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shank': 0.0, 'shin': 0.0, 'foot': 0.0, 'foot_roll': 0.0} mm; feet {'L': 0.0, 'R': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+fk vs .blend A_TC_Walk f13: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.12, 'shank': 0.18, 'shin': 0.27, 'foot': 0.39, 'foot_roll': 0.41} mm; feet {'L': 0.45, 'R': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+fk vs .blend A_TC_Walk f31: bodies {'hull': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shank': 0.0, 'shin': 0.0, 'foot': 0.0, 'foot_roll': 0.0} mm; feet {'L': 0.0, 'R': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+rest support: com margin fore-aft 0.419 m, sideways 1.759 m
+stand 20 s: fell None, sag 0.6 mm, tilt 0.04 deg, drift 0.8 mm, torque share end 0.33 peak 0.33 (foot.R), joint error 0.04 deg
+one foot L: best margin of the centre of mass over the sole (m, + inside; sole half size [0.87 0.4 ]) by allowed hull tilt: 0 deg: -0.284, 5 deg: -0.074, 10 deg: +0.032, 20 deg: +0.288
+one foot R: best margin of the centre of mass over the sole (m, + inside; sole half size [0.87 0.4 ]) by allowed hull tilt: 0 deg: -0.332, 5 deg: -0.115, 10 deg: -0.009, 20 deg: +0.248

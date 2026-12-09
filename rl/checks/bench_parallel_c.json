@@ -1,0 +1,153 @@
+{
+ "config": "configs/ringcrab_earth.yaml",
+ "iters": 24,
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "started": "2026-12-07 17:29:43",
+ "cases": [
+  {
+   "procs": 1,
+   "worlds": 4096,
+   "iter_s": 1.203,
+   "collect_s": 1.107,
+   "update_s": 0.096,
+   "physics_steps_per_s_each": 1776039,
+   "physics_steps_per_s_total": 1776039,
+   "samples_per_s_each": 163365,
+   "samples_per_s_total": 163365,
+   "gpu_mem_mib_before": 4193.0,
+   "gpu_mem_mib_peak": 6225.0,
+   "gpu_mem_mib_added": 1864,
+   "gpu_mem_mib_each": 1864,
+   "other_heavy_gpu_processes": [
+    "dwm.exe (pid 2756): 4135 MiB",
+    "chrome.exe (pid 22152): 1143 MiB",
+    "EpicGamesLauncher.exe (pid 22440): 610 MiB"
+   ],
+   "gpu_util_pct": 49.6,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 7.7,
+   "wall_s": 40.7
+  },
+  {
+   "procs": 2,
+   "worlds": 4096,
+   "iter_s": 1.863,
+   "collect_s": 1.72,
+   "update_s": 0.143,
+   "physics_steps_per_s_each": 1143252,
+   "physics_steps_per_s_total": 2286504,
+   "samples_per_s_each": 105545,
+   "samples_per_s_total": 211090,
+   "gpu_mem_mib_before": 3991.0,
+   "gpu_mem_mib_peak": 7752.0,
+   "gpu_mem_mib_added": 3727,
+   "gpu_mem_mib_each": 1864,
+   "other_heavy_gpu_processes": [
+    "dwm.exe (pid 2756): 4092 MiB",
+    "chrome.exe (pid 22152): 1216 MiB",
+    "EpicGamesLauncher.exe (pid 22440): 610 MiB"
+   ],
+   "gpu_util_pct": 88.7,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 8.0,
+   "wall_s": 56.8
+  },
+  {
+   "procs": 3,
+   "worlds": 4096,
+   "iter_s": 2.837,
+   "collect_s": 2.606,
+   "update_s": 0.231,
+   "physics_steps_per_s_each": 754422,
+   "physics_steps_per_s_total": 2263267,
+   "samples_per_s_each": 69302,
+   "samples_per_s_total": 207905,
+   "gpu_mem_mib_before": 3989.0,
+   "gpu_mem_mib_peak": 10301.0,
+   "gpu_mem_mib_added": 5591,
+   "gpu_mem_mib_each": 1864,
+   "other_heavy_gpu_processes": [
+    "dwm.exe (pid 2756): 4092 MiB",
+    "chrome.exe (pid 22152): 1102 MiB",
+    "EpicGamesLauncher.exe (pid 22440): 610 MiB"
+   ],
+   "gpu_util_pct": 88.6,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 15.2,
+   "wall_s": 85.4
+  },
+  {
+   "procs": 4,
+   "worlds": 4096,
+   "iter_s": 3.704,
+   "collect_s": 3.435,
+   "update_s": 0.269,
+   "physics_steps_per_s_each": 572297,
+   "physics_steps_per_s_total": 2289187,
+   "samples_per_s_each": 53077,
+   "samples_per_s_total": 212310,
+   "gpu_mem_mib_before": 4674.0,
+   "gpu_mem_mib_peak": 11566.0,
+   "gpu_mem_mib_added": 7455,
+   "gpu_mem_mib_each": 1864,
+   "other_heavy_gpu_processes": [
+    "dwm.exe (pid 2756): 4092 MiB",
+    "chrome.exe (pid 22152): 1103 MiB",
+    "python.exe (pid 41132): 700 MiB",
+    "EpicGamesLauncher.exe (pid 22440): 610 MiB"
+   ],
+   "gpu_util_pct": 90.3,
+   "torch_mem_gb_each": 0.7,
+   "cpu_busy_pct_before": 86.6,
+   "wall_s": 104.5
+  },
+  {
+   "procs": 1,
+   "worlds": 8192,
+   "iter_s": 1.427,
+   "collect_s": 1.289,
+   "update_s": 0.138,
+   "physics_steps_per_s_each": 3050498,
+   "physics_steps_per_s_total": 3050498,
+   "samples_per_s_each": 275468,
+   "samples_per_s_total": 275468,
+   "gpu_mem_mib_before": 3743.0,
+   "gpu_mem_mib_peak": 6983.0,
+   "gpu_mem_mib_added": 2828,
+   "gpu_mem_mib_each": 2828,
+   "other_heavy_gpu_processes": [
+    "dwm.exe (pid 2756): 4092 MiB",
+    "chrome.exe (pid 22152): 935 MiB",
+    "EpicGamesLauncher.exe (pid 22440): 610 MiB"
+   ],
+   "gpu_util_pct": 56.9,
+   "torch_mem_gb_each": 1.41,
+   "cpu_busy_pct_before": 10.9,
+   "wall_s": 46.3
+  },
+  {
+   "procs": 1,
+   "worlds": 16384,
+   "iter_s": 1.932,
+   "collect_s": 1.682,
+   "update_s": 0.25,
+   "physics_steps_per_s_each": 4674698,
+   "physics_steps_per_s_total": 4674698,
+   "samples_per_s_each": 406973,
+   "samples_per_s_total": 406973,
+   "gpu_mem_mib_before": 3642.0,
+   "gpu_mem_mib_peak": 8105.0,
+   "gpu_mem_mib_added": 4496,
+   "gpu_mem_mib_each": 4496,
+   "other_heavy_gpu_processes": [
+    "dwm.exe (pid 2756): 4226 MiB",
+    "chrome.exe (pid 22152): 723 MiB",
+    "EpicGamesLauncher.exe (pid 22440): 610 MiB"
+   ],
+   "gpu_util_pct": 67.1,
+   "torch_mem_gb_each": 2.74,
+   "cpu_busy_pct_before": 57.0,
+   "wall_s": 58.7
+  }
+ ]
+}

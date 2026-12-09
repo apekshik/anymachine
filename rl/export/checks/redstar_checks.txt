@@ -1,0 +1,16 @@
+== redstar (commit 340ea9d)
+mass 15297 kg vs 15283 (+0.1 %); com error mm [-0. -0.  0.]
+hinges 12, actuators 12 (powered 12)
+fk vs rig  rest         bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+fk vs rig  crouch_lean  bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+fk vs rig  stride       bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+   rig solve() with the foot solver off, hull moved and turned: bodies 0.000 mm, 0.0000 deg; feet {'L': 0.0, 'R': 0.0} mm
+fk vs .blend A_RS_Walk f1: bodies {'hull': 0.0, 'hip_yaw': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shin': 0.0, 'foot': 0.0, 'foot_roll': 0.0} mm; feet {'L': 0.0, 'R': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+fk vs .blend A_RS_Walk f13: bodies {'hull': 0.0, 'hip_yaw': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shin': 0.0, 'foot': 0.0, 'foot_roll': 0.0} mm; feet {'L': 0.0, 'R': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+fk vs .blend A_RS_Walk f31: bodies {'hull': 0.0, 'hip_yaw': 0.0, 'hip_ab': 0.0, 'thigh': 0.0, 'shin': 0.0, 'foot': 0.0, 'foot_roll': 0.0} mm; feet {'L': 0.0, 'R': 0.0} mm; off-axis 0.000 deg, coupling 0.000 deg, beyond limit 0.00 deg; rig slide {}
+rest support: com margin fore-aft 0.214 m, sideways 1.136 m
+stand 20 s: fell None, sag 0.4 mm, tilt 0.01 deg, drift 0.5 mm, torque share end 0.33 peak 0.33 (foot.L), joint error 0.00 deg
+one foot L: best margin of the centre of mass over the sole (m, + inside; sole half size [0.52 0.48]) by allowed hull tilt: 0 deg: +0.147, 5 deg: +0.480, 10 deg: +0.480, 20 deg: +0.480
+one foot R: best margin of the centre of mass over the sole (m, + inside; sole half size [0.52 0.48]) by allowed hull tilt: 0 deg: +0.115, 5 deg: +0.474, 10 deg: +0.480, 20 deg: +0.480
